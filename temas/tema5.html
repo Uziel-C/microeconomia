@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tema 5 · Demanda, oferta y teoría del consumidor</title>
+<meta name="claude:search" content="Tema de microeconomía sobre la ley de la demanda y de la oferta, movimientos frente a desplazamientos, restricción presupuestaria, curvas de indiferencia, tasa marginal de sustitución y óptimo del consumidor, con simuladores interactivos de desplazamientos y de maximización de la utilidad.">
+<meta name="description" content="Tema de microeconomía sobre la ley de la demanda y de la oferta, movimientos frente a desplazamientos, restricción presupuestaria, curvas de indiferencia, tasa marginal de sustitución y óptimo del consumidor, con simuladores interactivos de desplazamientos y de maximización de la utilidad.">
+<meta name="theme-color" content="#0b5d63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../recursos/css/estilo.css">
+</head>
+<body>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Tema 5 · Semanas 5 y 6 (sesión de recordatorio)</div>
+      <h1>Demanda, oferta y cómo elige el consumidor</h1>
+      <p>Primero, qué mueve a compradores y vendedores y qué pasa con el precio cuando algo cambia. Después, cómo un consumidor con un presupuesto limitado elige la mejor canasta posible.</p>
+      <p class="goal">Aprenderás a distinguir un movimiento a lo largo de la curva de un desplazamiento, a analizar shocks con gráficos, a escribir la restricción presupuestaria y a calcular el óptimo del consumidor.</p>
+    </div>
+    <div class="fig"><div id="heroG"></div></div>
+  </div>
+</section>
+<nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
+  <a href="#demanda">Ley de la demanda</a><a href="#oferta">Ley de la oferta</a><a href="#mov">Movimiento o desplazamiento</a><a href="#shocks">Analizar un shock</a><a href="#sim">Simulador</a><a href="#presu">Restricción presupuestaria</a><a href="#indif">Curvas de indiferencia</a><a href="#optimo">Óptimo del consumidor</a><a href="#lab">Calculadora del óptimo</a><a href="#resumen">Resumen</a>
+</div></nav>
+
+<main class="wrap">
+<section id="demanda">
+  <h2>Ley de la demanda</h2>
+  <div class="grid2">
+    <div class="def"><b>Ley de la demanda.</b> Cuando el precio de un bien aumenta, la cantidad demandada de dicho bien disminuye (↑P → ↓Q). Cuando el precio disminuye, la cantidad demandada aumenta (↓P → ↑Q).</div>
+    <div class="def"><b>Ley de la oferta.</b> Cuando el precio de un bien aumenta, la cantidad ofrecida también aumenta (↑P → ↑Q). Cuando el precio disminuye, la cantidad ofrecida también disminuye (↓P → ↓Q).</div>
+  </div>
+  <p>La sesión empezó con el <strong>excedente del consumidor</strong>: si estabas dispuesto a pagar 100 € por algo y lo compras a 80 €, ganas 20 € de bienestar. Esa diferencia entre lo que estás dispuesto a pagar y lo que pagas reaparece en el tema 10.</p>
+</section>
+
+<section id="oferta">
+  <h2>Determinantes: qué desplaza cada curva</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Demanda</h3>
+      <div class="eq" style="font-size:18px">Q<sup>d</sup> = f( P<sub>x</sub><sup>(−)</sup>, P<sub>S</sub><sup>(+)</sup>, P<sub>C</sub><sup>(−)</sup>, Ingd<sup>(+)</sup>, N<sup>(+)</sup>, Pref<sup>(+)</sup>, Exp<sup>(+)</sup> )</div>
+      <div class="tw"><table class="small stack"><thead><tr><th class="t">Factor</th><th class="t">Si sube, la demanda…</th></tr></thead><tbody>
+        <tr><td>Precio del propio bien (P<sub>x</sub>)</td><td class="t"><strong>no se desplaza</strong>: es un movimiento a lo largo de la curva</td></tr>
+        <tr><td>Precio de un sustituto (P<sub>S</sub>)</td><td class="t">aumenta (se desplaza a la derecha)</td></tr>
+        <tr><td>Precio de un complementario (P<sub>C</sub>)</td><td class="t">disminuye (a la izquierda)</td></tr>
+        <tr><td>Ingreso disponible</td><td class="t">aumenta, si el bien es normal</td></tr>
+        <tr><td>Población o número de compradores (N)</td><td class="t">aumenta</td></tr>
+        <tr><td>Preferencias o gustos</td><td class="t">aumenta, si se vuelve más preferido</td></tr>
+        <tr><td>Expectativas (de precios futuros)</td><td class="t">aumenta hoy si se espera que suba</td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="card">
+      <h3>Oferta</h3>
+      <div class="eq" style="font-size:18px">Q<sup>S</sup> = f( P<sub>x</sub><sup>(+)</sup>, P<sub>I</sub><sup>(−)</sup>, Tec<sup>(+)</sup>, N<sup>(+)</sup>, SNat<sup>(+)</sup>, P<sub>esp</sub><sup>(−)</sup> )</div>
+      <div class="tw"><table class="small stack"><thead><tr><th class="t">Factor</th><th class="t">Si sube, la oferta…</th></tr></thead><tbody>
+        <tr><td>Precio del propio bien (P<sub>x</sub>)</td><td class="t"><strong>no se desplaza</strong>: movimiento a lo largo de la curva</td></tr>
+        <tr><td>Precio de los insumos (P<sub>I</sub>)</td><td class="t">disminuye (a la izquierda)</td></tr>
+        <tr><td>Tecnología</td><td class="t">aumenta (a la derecha)</td></tr>
+        <tr><td>Número de empresas (N)</td><td class="t">aumenta</td></tr>
+        <tr><td>Suceso natural favorable</td><td class="t">aumenta (uno desfavorable, como una helada o un huaico, la reduce)</td></tr>
+        <tr><td>Precios esperados futuros</td><td class="t">disminuye hoy: el productor guarda para vender después</td></tr>
+      </tbody></table></div>
+    </div>
+  </div>
+</section>
+
+<section id="mov">
+  <h2>Movimiento a lo largo de la curva o desplazamiento</h2>
+  <div class="grid2">
+    <figure class="card"><div id="gMov"></div><figcaption><strong>Movimiento:</strong> solo cambia el precio del propio bien. Se pasa del punto A al B sobre la <em>misma</em> curva.</figcaption></figure>
+    <figure class="card"><div id="gDes"></div><figcaption><strong>Desplazamiento:</strong> cambia cualquier otro factor. La curva entera se mueve: D₁ → D₂ (aumento) o D₁ → D₃ (disminución).</figcaption></figure>
+  </div>
+  <div class="note"><strong>Pregunta de PC1.</strong> «Cambios en el número de productores generan un movimiento en la curva de oferta». Es <strong>falso</strong>: el número de productores es un determinante distinto del precio, así que <strong>desplaza</strong> la curva de oferta. Solo el precio del propio bien produce un movimiento a lo largo de ella.</div>
+</section>
+
+<section id="shocks">
+  <h2>Cómo analizar un shock en cuatro pasos</h2>
+  <ol class="steps">
+    <li>¿El hecho afecta a la <strong>demanda</strong> (compradores) o a la <strong>oferta</strong> (vendedores)? Busca el determinante en las tablas de arriba.</li>
+    <li>¿La curva se desplaza a la <strong>derecha</strong> (aumenta) o a la <strong>izquierda</strong> (disminuye)?</li>
+    <li>Dibuja la curva nueva y ubica el <strong>nuevo equilibrio</strong>.</li>
+    <li>Compara precio y cantidad: ¿suben o bajan?</li>
+  </ol>
+  <div class="tw"><table class="stack"><thead><tr><th class="t">Cambio</th><th>Precio de equilibrio</th><th>Cantidad de equilibrio</th></tr></thead><tbody>
+    <tr><td>Aumenta la demanda (D → derecha)</td><td>sube ↑</td><td>sube ↑</td></tr>
+    <tr><td>Disminuye la demanda (D → izquierda)</td><td>baja ↓</td><td>baja ↓</td></tr>
+    <tr><td>Aumenta la oferta (S → derecha)</td><td>baja ↓</td><td>sube ↑</td></tr>
+    <tr><td>Disminuye la oferta (S → izquierda)</td><td>sube ↑</td><td>baja ↓</td></tr>
+  </tbody></table></div>
+
+  <div class="prob">
+    <h4>Ejemplos resueltos en clase y en las evaluaciones</h4>
+    <div class="viz" data-fig='{"t":"shifts","l":[{"c":"d","k":1,"title":"Sube el ingreso (autos)"},{"c":"s","k":1,"title":"Bajan los costos (autos)"},{"c":"s","k":-1,"title":"Sube el azúcar (helado)"},{"c":"d","k":-1,"title":"Menos turistas (hoteles)"}]}'></div>
+    <ul>
+      <li><strong>El ingreso medio subió durante la expansión de los noventa (mercado de autos).</strong> Ingreso ↑ → la demanda de autos aumenta → <span class="ans">P ↑ y Q ↑</span>.</li>
+      <li><strong>Cayeron los costos de producción en el sector automovilístico.</strong> Insumos más baratos → la oferta aumenta → <span class="ans">P ↓ y Q ↑</span>.</li>
+      <li><strong>Un evento climático destruye cultivos de caña y sube el precio del azúcar. ¿Qué pasa con el helado?</strong> El azúcar es insumo del helado → la oferta de helado se desplaza a la izquierda (O₁ → O₂) → <span class="ans">P ↑ y Q ↓</span>.</li>
+      <li><strong>Un estudio demuestra que el aceite de oliva reduce el riesgo cardíaco (Parcial, filas A y B).</strong> Cambian las preferencias → la demanda aumenta → <span class="ans">P ↑ y Q ↑</span>. La oferta no se mueve; hay un movimiento a lo largo de ella.</li>
+      <li><strong>Maquinaria que corta y cose 50 % más rápido (PC1, prendas de vestir).</strong> Tecnología → la oferta aumenta → <span class="ans">P ↓ y Q ↑</span>.</li>
+      <li><strong>España campeona del mundo y crece el interés por su camiseta.</strong> Preferencias → la demanda aumenta → <span class="ans">P ↑ y Q ↑</span>.</li>
+      <li><strong>Apagón prolongado: la gente no puede leer diarios en la web.</strong> El diario digital deja de estar disponible (sustituto) → aumenta la demanda de diarios físicos → <span class="ans">P ↑ y Q ↑</span>.</li>
+      <li><strong>Bajará el precio de los fertilizantes (mercado de tomates de Arequipa).</strong> Insumo más barato → la oferta aumenta → <span class="ans">P ↓ y Q ↑</span>.</li>
+      <li><strong>Cambian las preferencias estacionales y baja la ocupación de hoteles del Caribe.</strong> La demanda cae → <span class="ans">P ↓ y Q ↓</span>, con exceso de capacidad instalada.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="sim">
+  <div class="lab">
+    <h3>Simulador de desplazamientos</h3>
+    <p>Elige un acontecimiento y observa qué curva se mueve y cómo cambian el precio y la cantidad de equilibrio.</p>
+    <div class="ctrls"><label for="ev">Acontecimiento<select id="ev"></select></label></div>
+    <div class="grid2">
+      <div id="simG"></div>
+      <div class="out" id="simOut"></div>
+    </div>
+  </div>
+</section>
+
+<section id="presu">
+  <h2>Teoría del consumidor: la restricción presupuestaria</h2>
+  <p>Las elecciones de consumo están limitadas por dos cosas: el <strong>ingreso</strong> y los <strong>precios</strong> (Parkin, 2018).</p>
+  <div class="def"><b>Restricción presupuestaria.</b> El límite de las canastas de consumo que un consumidor se puede permitir.</div>
+  <div class="eq">I = P<sub>x</sub>·Q<sub>x</sub> + P<sub>y</sub>·Q<sub>y</sub></div>
+  <div class="grid2">
+    <div>
+      <ul>
+        <li><strong>Corte en el eje X</strong> (todo en X): Q<sub>x</sub> = I / P<sub>x</sub>.</li>
+        <li><strong>Corte en el eje Y</strong> (todo en Y): Q<sub>y</sub> = I / P<sub>y</sub>.</li>
+        <li><strong>Pendiente</strong>: −P<sub>x</sub> / P<sub>y</sub>.</li>
+        <li>Puntos sobre o debajo de la recta son <strong>asequibles</strong>; los de afuera, <strong>inasequibles</strong>.</li>
+      </ul>
+      <h3>Cómo cambia la recta</h3>
+      <ul>
+        <li><strong>Sube o baja el ingreso:</strong> la recta se desplaza en paralelo (afuera si sube, adentro si baja).</li>
+        <li><strong>Sube el precio de X:</strong> la recta gira hacia adentro sobre el eje Y (el corte I/P<sub>x</sub> se acerca al origen).</li>
+        <li><strong>Baja el precio de Y:</strong> la recta gira hacia afuera sobre el eje X (el corte I/P<sub>y</sub> sube).</li>
+      </ul>
+    </div>
+    <div><div id="gPres"></div></div>
+  </div>
+
+  <div class="prob">
+    <h4>Caso · Pastelería artesanal: alfajores (X) y tortas (Y)</h4>
+    <p>Presupuesto de S/ 1 200 para insumos. Caja de alfajores S/ 20, torta S/ 60. a) Ecuación de la restricción. b) El presupuesto baja a S/ 600. c) La torta baja a S/ 20 (presupuesto y alfajor igual).</p>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <p><strong>a)</strong> <span class="box">1 200 = 20Q<sub>x</sub> + 60Q<sub>y</sub></span>. Cortes: Q<sub>x</sub> = 1 200/20 = 60 cajas; Q<sub>y</sub> = 1 200/60 = 20 tortas.</p>
+      <p><strong>b)</strong> <span class="box">600 = 20Q<sub>x</sub> + 60Q<sub>y</sub></span>. Cortes: 30 cajas y 10 tortas. La recta se desplaza <strong>en paralelo hacia adentro</strong>: puede comprar menos de todo.</p>
+      <p><strong>c)</strong> <span class="box">1 200 = 20Q<sub>x</sub> + 20Q<sub>y</sub></span>. El corte en X sigue en 60, pero el de Y sube a 60 tortas. La recta <strong>gira hacia afuera</strong> sobre el eje X.</p>
+      <div id="gPast"></div>
+    </div></details>
+  </div>
+  <div class="grid2">
+    <div class="prob">
+      <h4>Para practicar · Consultora tributaria</h4>
+    <div class="viz" data-fig='{"t":"budget","b":[[6000,100,300,"a)"],[3000,100,300,"b)"],[6000,100,150,"c)"]]}'></div>
+      <p>Presupuesto S/ 6 000. Hora de X: S/ 100; hora de Y: S/ 300. a) Ecuación. b) Presupuesto baja a S/ 3 000. c) Y baja a S/ 150.</p>
+      <details class="sol"><summary>Ver respuesta</summary><div><p>a) 6 000 = 100X + 300Y (cortes 60 y 20). b) 3 000 = 100X + 300Y (cortes 30 y 10, paralela hacia adentro). c) 6 000 = 100X + 150Y (el corte en Y sube a 40, gira hacia afuera).</p></div></details>
+    </div>
+    <div class="prob">
+      <h4>Para practicar · Firma de auditoría</h4>
+    <div class="viz" data-fig='{"t":"budget","b":[[4800,120,80,"a)"],[6000,120,80,"b)"],[4800,150,80,"c)"]]}'></div>
+      <p>Presupuesto S/ 4 800. Hora de prueba de control (X): S/ 120; de cumplimiento (Y): S/ 80. a) Ecuación. b) Presupuesto sube a S/ 6 000. c) La prueba de control sube a S/ 150.</p>
+      <details class="sol"><summary>Ver respuesta</summary><div><p>a) 4 800 = 120X + 80Y (cortes 40 y 60). b) 6 000 = 120X + 80Y (cortes 50 y 75, paralela hacia afuera). c) 4 800 = 150X + 80Y (el corte en X baja a 32, gira hacia adentro).</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section id="indif">
+  <h2>Curvas de indiferencia</h2>
+  <div class="def"><b>Curva de indiferencia.</b> Muestra las canastas de consumo que le proporcionan al consumidor el mismo nivel de satisfacción.</div>
+  <div class="grid2">
+    <div>
+      <h3>Propiedades (Mankiw, 2004)</h3>
+      <ol>
+        <li>Las curvas de indiferencia más altas son preferidas a las más bajas.</li>
+        <li>Tienen pendiente negativa: para tener más de un bien hay que ceder del otro.</li>
+        <li>No se cruzan.</li>
+        <li>Son convexas (abombadas hacia el origen).</li>
+      </ol>
+      <div class="def"><b>Tasa marginal de sustitución (TMS).</b> Tasa a la que el consumidor está dispuesto a dejar de consumir un bien por otro. Es la pendiente (en valor absoluto) de la curva de indiferencia.</div>
+      <div class="eq">TMS = <span class="f"><span>UMg<sub>x</sub></span><span>UMg<sub>y</sub></span></span> &nbsp;&nbsp; donde &nbsp; UMg<sub>x</sub> = <span class="f"><span>∂U</span><span>∂X</span></span></div>
+    </div>
+    <div><div id="gInd"></div></div>
+  </div>
+</section>
+
+<section id="optimo">
+  <h2>El óptimo del consumidor (maximización de la utilidad)</h2>
+  <div class="def"><b>Óptimo del consumidor.</b> Es el punto de la curva de indiferencia más alta que toca la restricción presupuestaria. Ahí la curva de indiferencia es tangente a la recta de presupuesto.</div>
+  <div class="eq">TMS = <span class="f"><span>UMg<sub>x</sub></span><span>UMg<sub>y</sub></span></span> = <span class="f"><span>P<sub>x</sub></span><span>P<sub>y</sub></span></span> &nbsp;&nbsp; y &nbsp;&nbsp; I = P<sub>x</sub>X + P<sub>y</sub>Y</div>
+  <h3>Procedimiento (el que pide el profesor)</h3>
+  <ol class="steps">
+    <li>Plantea: Max U(x, y) sujeto a I = P<sub>x</sub>X + P<sub>y</sub>Y.</li>
+    <li>Deriva la utilidad respecto de X y de Y para obtener UMg<sub>x</sub> y UMg<sub>y</sub>.</li>
+    <li>Iguala <span class="f"><span>UMg<sub>x</sub></span><span>UMg<sub>y</sub></span></span> = <span class="f"><span>P<sub>x</sub></span><span>P<sub>y</sub></span></span> y simplifica hasta tener Y en función de X.</li>
+    <li>Reemplaza esa relación en la restricción y despeja X; luego halla Y.</li>
+    <li>Reemplaza X e Y en la función de utilidad para obtener la utilidad máxima.</li>
+    <li>Grafica: recta de presupuesto, curva de indiferencia tangente y el punto óptimo.</li>
+  </ol>
+
+  <div class="prob">
+    <h4>Caso de clase · Café (X) y empanadas (Y)</h4>
+    <div class="viz" data-fig='{"t":"opt","c":[[1,1,1,40,2,4,""]],"xl":"Café","yl":"Empanadas"}'></div>
+    <p>U = X·Y. Presupuesto S/ 40; café S/ 2; empanada S/ 4. ¿Cuál es la canasta óptima?</p>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li>UMg<sub>x</sub> = Y; &nbsp; UMg<sub>y</sub> = X.</li>
+        <li><span class="f"><span>Y</span><span>X</span></span> = <span class="f"><span>2</span><span>4</span></span> → X = 2Y.</li>
+        <li>40 = 2(2Y) + 4Y = 8Y → <strong>Y = 5</strong>, <strong>X = 10</strong>.</li>
+        <li>U = 10 × 5 = 50.</li>
+      </ol>
+      <p class="ans">La solución óptima es comprar 10 tazas de café y 5 empanadas.</p>
+    </div></details>
+  </div>
+
+  <div class="prob">
+    <h4>Examen Parcial, fila A · Empresa contable</h4>
+    <div class="viz" data-fig='{"t":"opt","c":[[20,3,1,12000,150,50,""]]}'></div>
+    <p>Presupuesto $ 12 000; U = 20X³Y; P<sub>x</sub> = 150; P<sub>y</sub> = 50. a) Cantidades óptimas. b) Utilidad óptima.</p>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li>UMg<sub>x</sub> = 60X²Y; &nbsp; UMg<sub>y</sub> = 20X³.</li>
+        <li><span class="f"><span>60X²Y</span><span>20X³</span></span> = <span class="f"><span>3Y</span><span>X</span></span> = <span class="f"><span>150</span><span>50</span></span> = 3 → 3Y = 3X → <strong>Y = X</strong>.</li>
+        <li>12 000 = 150X + 50X = 200X → <strong>X = 60</strong>, <strong>Y = 60</strong>.</li>
+        <li>U = 20(60)³(60) = <strong>259 200 000</strong>.</li>
+      </ol>
+      <div class="note"><strong>Cuidado.</strong> En una solución manuscrita se escribió «1 200 = 200X»; el presupuesto es <strong>12 000</strong>. Con 1 200 saldría X = 6, no 60. Copia bien los datos.</div>
+    </div></details>
+  </div>
+
+  <div class="prob">
+    <h4>Examen Parcial, fila B · Firma de auditoría</h4>
+    <div class="viz" data-fig='{"t":"opt","c":[[5,2,1,24000,200,400,""]]}'></div>
+    <p>Presupuesto $ 24 000; U = 5X²Y; P<sub>x</sub> = 200; P<sub>y</sub> = 400.</p>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li>UMg<sub>x</sub> = 10XY; &nbsp; UMg<sub>y</sub> = 5X².</li>
+        <li><span class="f"><span>10XY</span><span>5X²</span></span> = <span class="f"><span>2Y</span><span>X</span></span> = <span class="f"><span>200</span><span>400</span></span> = 0,5 → <strong>X = 4Y</strong>.</li>
+        <li>24 000 = 200(4Y) + 400Y = 1 200Y → <strong>Y = 20</strong>, <strong>X = 80</strong>.</li>
+        <li>U = 5(80)²(20) = <strong>640 000</strong>.</li>
+      </ol>
+    </div></details>
+  </div>
+
+  <div class="ok"><strong>Atajo para funciones tipo U = A·X<sup>a</sup>Y<sup>b</sup> (Cobb-Douglas).</strong> El consumidor gasta en cada bien una fracción fija de su ingreso: X = <span class="f"><span>a</span><span>a + b</span></span>·<span class="f"><span>I</span><span>P<sub>x</sub></span></span> y Y = <span class="f"><span>b</span><span>a + b</span></span>·<span class="f"><span>I</span><span>P<sub>y</sub></span></span>. Con U = 20X³Y: X = ¾ · 12 000 / 150 = 60 y Y = ¼ · 12 000 / 50 = 60. Úsalo para comprobar tu resultado.</div>
+  <div class="note"><strong>Sustitutos perfectos (U = aX + bY).</strong> No hay tangencia: se compara UMg/P de cada bien y se gasta todo el presupuesto en el que da más utilidad por sol. Ver el ejercicio de SAP y NIIF en <a href="../secciones/practicas.html#s6">Prácticas, semana 6</a>.</div>
+</section>
+
+<section id="lab">
+  <div class="lab">
+    <h3>Calculadora del óptimo del consumidor</h3>
+    <p>Para U = A·X<sup>a</sup>·Y<sup>b</sup>. Vienen cargados los datos del parcial (fila A).</p>
+    <div class="ctrls">
+      <label for="cA">A<input type="number" id="cA" value="20" step="any"></label>
+      <label for="ca">exponente a de X<input type="number" id="ca" value="3" step="any"></label>
+      <label for="cb">exponente b de Y<input type="number" id="cb" value="1" step="any"></label>
+      <label for="cI">Ingreso I<input type="number" id="cI" value="12000" step="any"></label>
+      <label for="cpx">Precio de X<input type="number" id="cpx" value="150" step="any"></label>
+      <label for="cpy">Precio de Y<input type="number" id="cpy" value="50" step="any"></label>
+    </div>
+    <div class="kpis" id="ck"></div>
+    <div id="cG"></div>
+    <p class="out" id="cOut"></p>
+  </div>
+</section>
+
+<section id="resumen">
+  <h2>Resumen del tema</h2>
+  <ol class="steps">
+    <li>Ley de la demanda: si el precio de un bien sube, su cantidad demandada baja. Ley de la oferta: si el precio sube, la cantidad ofrecida sube.</li>
+    <li>El precio del propio bien produce un movimiento a lo largo de la curva; cualquier otro determinante la desplaza.</li>
+    <li>El equilibrio es el precio al que la cantidad ofrecida equivale a la demandada; cambia cuando se desplaza alguna curva.</li>
+    <li>El óptimo del consumidor es el punto de la curva de indiferencia más alta que alcanza su restricción presupuestaria: TMS = P<sub>x</sub>/P<sub>y</sub>.</li>
+  </ol>
+</section>
+</main>
+
+<script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/base.js"></script>
+<script src="../recursos/js/figuras.js"></script>
+<script>
+{
+  const T = 'var(--teal)', R = 'var(--red)', B = 'var(--blue)', O = 'var(--ochre)';
+  const D = (s) => p => 10 + s - p, S = (s) => p => p - 2 + s;
+  Graf.plot('heroG', { x: [0, 12], y: [0, 10], xt: [], yt: [], alt: 'Aumento de la demanda: el equilibrio pasa de E1 a E2 con mayor precio y cantidad',
+    fy: [{ g: D(0), c: R, lab: 'D₁' }, { g: D(3), c: R, dash: true, lab: 'D₂' }, { g: S(0), c: B, lab: 'S' }],
+    pts: [{ x: 4, y: 6, lab: 'E₁', guide: true }, { x: 5.5, y: 7.5, lab: 'E₂', guide: true }],
+    texts: [{ x: 7.6, y: 4.3, t: 'la demanda aumenta →', c: R, b: true }] });
+  Graf.plot('gMov', { x: [0, 10], y: [0, 10], xt: [], yt: [], h: 240, fy: [{ g: p => 10 - p, c: R, lab: 'D' }], pts: [{ x: 3, y: 7, lab: 'A', guide: true }, { x: 6, y: 4, lab: 'B', guide: true }] });
+  Graf.plot('gDes', { x: [0, 12], y: [0, 10], xt: [], yt: [], h: 240, fy: [{ g: p => 8 - p, c: R, lab: 'D₁' }, { g: p => 10.5 - p, c: R, dash: true, lab: 'D₂' }, { g: p => 5.5 - p, c: 'var(--mut)', dash: true, lab: 'D₃' }] });
+
+  const ev = [
+    ['Sube el ingreso de los consumidores (bien normal)', 'd', 1, 'El ingreso es un determinante de la demanda.'],
+    ['Sube el precio de un bien sustituto', 'd', 1, 'Si el sustituto se encarece, la gente se pasa a este bien.'],
+    ['Sube el precio de un bien complementario', 'd', -1, 'Si el complemento se encarece, se compra menos de ambos.'],
+    ['Un estudio muestra beneficios del producto (preferencias)', 'd', 1, 'Mejoran las preferencias de los compradores.'],
+    ['Aumenta la población o el número de compradores', 'd', 1, 'Más compradores a cada precio.'],
+    ['Cambian los gustos en contra del producto', 'd', -1, 'Caen las preferencias.'],
+    ['Sube el precio de un insumo', 's', -1, 'Producir cuesta más: se ofrece menos a cada precio.'],
+    ['Mejora la tecnología de producción', 's', 1, 'Producir cuesta menos: se ofrece más a cada precio.'],
+    ['Entran nuevas empresas al mercado', 's', 1, 'Más vendedores a cada precio.'],
+    ['Un fenómeno natural destruye parte de la cosecha', 's', -1, 'Suceso natural desfavorable.'],
+    ['Se espera que el precio suba en el futuro (vendedores)', 's', -1, 'Los productores guardan mercadería para vender después.'],
+    ['Solo baja el precio del propio bien', 'm', 0, 'No hay desplazamiento: es un movimiento a lo largo de la curva de demanda (y de oferta).']
+  ];
+  const sel = document.getElementById('ev');
+  sel.innerHTML = ev.map((e, i) => `<option value="${i}">${e[0]}</option>`).join('');
+  function sim() {
+    const e = ev[+sel.value], k = 2.5 * e[2];
+    const dS = e[1] === 'd' ? k : 0, sS = e[1] === 's' ? k : 0;
+    const P0 = 6, Q0 = 4, P1 = (12 + dS - sS) / 2, Q1 = 10 + dS - P1;
+    const fy = [{ g: D(0), c: R, lab: 'D₁' }, { g: S(0), c: B, lab: 'S₁' }];
+    if (dS) fy.push({ g: D(dS), c: R, dash: true, lab: 'D₂' });
+    if (sS) fy.push({ g: S(sS), c: B, dash: true, lab: 'S₂' });
+    const pts = [{ x: Q0, y: P0, lab: 'E₁', guide: true }];
+    if (e[1] === 'm') pts.push({ x: 5.5, y: 4.5, lab: 'B (más Qd)', c: R, guide: true });
+    else pts.push({ x: Q1, y: P1, lab: 'E₂', guide: true, c: e[1] === 'd' ? R : B });
+    Graf.plot('simG', { x: [0, 12], y: [0, 10], xt: [], yt: [], alt: 'Simulación del desplazamiento elegido', fy, pts });
+    const ar = (a, b) => b > a + 1e-9 ? 'sube ↑' : b < a - 1e-9 ? 'baja ↓' : 'no cambia';
+    document.getElementById('simOut').innerHTML = e[1] === 'm'
+      ? `<p><b>Movimiento, no desplazamiento.</b> ${e[3]}</p><p>Al bajar el precio, la cantidad demandada aumenta (de A a B) y la cantidad ofrecida disminuye. Mientras el precio esté por debajo del de equilibrio habrá escasez.</p>`
+      : `<p><b>Curva afectada:</b> ${e[1] === 'd' ? 'demanda' : 'oferta'}, que se desplaza a la <b>${e[2] > 0 ? 'derecha (aumenta)' : 'izquierda (disminuye)'}</b>.</p><p>${e[3]}</p><p><b>Precio de equilibrio:</b> ${ar(P0, P1)}<br><b>Cantidad de equilibrio:</b> ${ar(Q0, Q1)}</p>`;
+  }
+  sel.addEventListener('input', sim); sim();
+
+  Graf.plot('gPres', { x: [0, 12], y: [0, 12], xl: 'X', yl: 'Y', h: 280, xt: [], yt: [], alt: 'Cambios en la recta de presupuesto',
+    fn: [{ f: x => 10 - x, c: T, lab: 'Inicial' }, { f: x => 12 - 1.2 * x, c: T, dash: true, lab: 'Sube I', from: 0, to: 10 }, { f: x => 10 - 2 * x, c: R, dash: true, lab: 'Sube Px', lpos: 'end', from: 0, to: 5 }],
+    areas: [{ pts: [[0, 0], [0, 10], [10, 0]], c: T, op: .1, lab: 'Asequible', lx: 2.6, ly: 2.6 }] });
+  Graf.plot('gPast', { x: [0, 65], y: [0, 65], xl: 'Alfajores (X)', yl: 'Tortas (Y)', h: 280,
+    fn: [{ f: x => (1200 - 20 * x) / 60, c: T, lab: 'a) I = 1 200', from: 0, to: 60 }, { f: x => (600 - 20 * x) / 60, c: R, dash: true, lab: 'b) I = 600', from: 0, to: 30 }, { f: x => (1200 - 20 * x) / 20, c: B, dash: true, lab: 'c) Py = 20', from: 0, to: 60, lpos: 'start', ldx: 8, ldy: 4 }] });
+  const ic = k => ({ f: x => k / x, from: k / 11.5, to: 11.5 });
+  Graf.plot('gInd', { x: [0, 12], y: [0, 12], xl: 'X', yl: 'Y', h: 300, xt: [], yt: [], alt: 'Curvas de indiferencia y recta de presupuesto tangente',
+    fn: [{ ...ic(9), c: 'var(--mut)', lab: 'U₁' }, { ...ic(25), c: T, lab: 'U₂' }, { ...ic(49), c: 'var(--mut)', lab: 'U₃' }, { f: x => 10 - x, c: R, lab: 'Presupuesto', from: 0, to: 10 }],
+    pts: [{ x: 5, y: 5, lab: 'Óptimo', guide: true }] });
+
+  const $ = i => document.getElementById(i), f = Graf.fmt;
+  function opt() {
+    const A = +$('cA').value, a = +$('ca').value, b = +$('cb').value, I = +$('cI').value, px = +$('cpx').value, py = +$('cpy').value;
+    if (!(a > 0 && b > 0 && I > 0 && px > 0 && py > 0)) { $('cOut').textContent = 'Usa valores positivos.'; return; }
+    const X = a / (a + b) * I / px, Y = b / (a + b) * I / py, U = A * X ** a * Y ** b;
+    $('ck').innerHTML = [['X óptimo', f(X)], ['Y óptimo', f(Y)], ['Utilidad máxima', f(U)], ['TMS = Px/Py', f(px / py)]].map(k => `<div class="kpi"><small>${k[0]}</small><strong>${k[1]}</strong></div>`).join('');
+    $('cOut').innerHTML = `UMg<sub>x</sub>/UMg<sub>y</sub> = ${f(a)}Y / (${f(b)}X) = ${f(px)}/${f(py)} → Y = ${f(b * px / (a * py))}·X. Reemplazando en ${f(I)} = ${f(px)}X + ${f(py)}Y: X = <b>${f(X)}</b>, Y = <b>${f(Y)}</b>.`;
+    const xm = I / px, ym = I / py, lvl = X ** a * Y ** b;
+    Graf.plot('cG', { x: [0, xm * 1.1], y: [0, ym * 1.1], xl: 'X', yl: 'Y', alt: 'Óptimo del consumidor',
+      fn: [{ f: x => (I - px * x) / py, c: R, lab: 'Presupuesto', from: 0, to: xm }, { f: x => (lvl / x ** a) ** (1 / b), c: T, lab: 'Curva de indiferencia', from: X * 0.35, to: xm * 1.1 }],
+      pts: [{ x: X, y: Y, lab: `(${f(X)}; ${f(Y)})`, guide: true }] });
+  }
+  ['cA', 'ca', 'cb', 'cI', 'cpx', 'cpy'].forEach(i => $(i).addEventListener('input', opt)); opt();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

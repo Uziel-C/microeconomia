@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tema 2 · Modelos, oferta, demanda y equilibrio</title>
+<meta name="claude:search" content="Tema de microeconomía sobre modelos económicos, gráficas, ecuación lineal, curvas de oferta y demanda y equilibrio de mercado, con casos resueltos paso a paso y una calculadora interactiva de equilibrio, exceso y escasez.">
+<meta name="description" content="Tema de microeconomía sobre modelos económicos, gráficas, ecuación lineal, curvas de oferta y demanda y equilibrio de mercado, con casos resueltos paso a paso y una calculadora interactiva de equilibrio, exceso y escasez.">
+<meta name="theme-color" content="#0b5d63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../recursos/css/estilo.css">
+</head>
+<body>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Tema 2 · Semana 2</div>
+      <h1>Modelos microeconómicos y el equilibrio de mercado</h1>
+      <p>Un modelo simplifica la realidad para poder calcularla. Con dos ecuaciones, una de demanda y otra de oferta, encontramos el precio al que el mercado se pone de acuerdo.</p>
+      <p class="goal">Aprenderás a leer gráficas económicas, a sacar la ecuación de una recta a partir de una tabla y a calcular el precio y la cantidad de equilibrio, además del exceso o la escasez.</p>
+    </div>
+    <div class="fig"><div id="heroG"></div></div>
+  </div>
+</section>
+<nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
+  <a href="#modelo">Qué es un modelo</a><a href="#graficas">Gráficas</a><a href="#lineal">Ecuación lineal</a><a href="#equilibrio">Equilibrio</a><a href="#tabla">De la tabla a la ecuación</a><a href="#casos">Casos resueltos</a><a href="#lab">Calculadora</a><a href="#resumen">Resumen</a>
+</div></nav>
+
+<main class="wrap">
+<section id="modelo">
+  <h2>¿Qué es un modelo económico?</h2>
+  <div class="def"><b>Modelo (Case y Fair, 2012).</b> Enunciado formal de una teoría. Por lo general, es la expresión matemática de una supuesta relación entre dos o más variables.</div>
+  <div class="def"><b>Modelo económico (Parkin, 2018).</b> Descripción simplificada y reducida de una economía o de uno de sus componentes; puede expresarse como ecuaciones o como curvas de una gráfica.</div>
+  <p>Los modelos microeconómicos centran su atención en los factores que influyen en el comportamiento económico (Aroop, 2014). Para aislar el efecto de una sola variable usamos un supuesto clave:</p>
+  <div class="ok"><strong>Ceteris paribus</strong> significa «todo lo demás constante». Cuando decimos que si sube el precio baja la cantidad demandada, suponemos que el ingreso, los gustos y los otros precios no cambian (Parkin, 2018).</div>
+</section>
+
+<section id="graficas">
+  <h2>Modelación gráfica</h2>
+  <p>En economía, el <strong>precio</strong> va en el eje vertical (Y) y la <strong>cantidad</strong> en el eje horizontal (X). Por ejemplo, con las entradas al cine: el precio de la entrada (P) en el eje Y y la cantidad de entradas (Q) en el eje X.</p>
+  <p>Un <strong>diagrama de dispersión</strong> compara dos variables y describe su relación. Si el ingreso aumenta y el gasto también, la relación es positiva y estrecha (Parkin, 2018). Estas son las formas que debes reconocer:</p>
+  <div class="grid3">
+    <figure class="card"><div id="g1"></div><figcaption><strong>Positiva lineal:</strong> cuando X sube, Y sube a ritmo constante.</figcaption></figure>
+    <figure class="card"><div id="g2"></div><figcaption><strong>Positiva con pendiente creciente:</strong> Y sube cada vez más rápido.</figcaption></figure>
+    <figure class="card"><div id="g3"></div><figcaption><strong>Positiva con pendiente decreciente:</strong> Y sube cada vez más lento.</figcaption></figure>
+    <figure class="card"><div id="g4"></div><figcaption><strong>Negativa lineal:</strong> cuando X sube, Y baja (como la demanda).</figcaption></figure>
+    <figure class="card"><div id="g5"></div><figcaption><strong>Con un máximo (punto A):</strong> sube y luego baja.</figcaption></figure>
+    <figure class="card"><div id="g6"></div><figcaption><strong>Con un mínimo (punto B):</strong> baja y luego sube.</figcaption></figure>
+  </div>
+</section>
+
+<section id="lineal">
+  <h2>Modelación matemática: la ecuación lineal</h2>
+  <div class="eq">y = a + b · x</div>
+  <ul>
+    <li><strong>a</strong> = constante (donde la recta corta el eje Y).</li>
+    <li><strong>b</strong> = pendiente: cuánto cambia y cuando x aumenta en una unidad.</li>
+    <li><strong>x, y</strong> = variables.</li>
+  </ul>
+  <div class="grid2">
+    <div class="card">
+      <h3>Curva de demanda</h3>
+      <div class="eq">Q<sub>d</sub> = a − b·P</div>
+      <p>Pendiente <strong>negativa</strong>: a mayor precio, menor cantidad demandada.</p>
+    </div>
+    <div class="card">
+      <h3>Curva de oferta</h3>
+      <div class="eq">Q<sub>s</sub> = c + d·P</div>
+      <p>Pendiente <strong>positiva</strong>: a mayor precio, mayor cantidad ofrecida.</p>
+    </div>
+  </div>
+  <p>Las mismas curvas pueden escribirse «al revés», con el precio en función de la cantidad (forma inversa): demanda <span class="v">P = a − b·Q</span> y oferta <span class="v">P = a + b·Q</span>. Esa es la forma que conviene cuando se dibuja, porque P va en el eje Y.</p>
+</section>
+
+<section id="equilibrio">
+  <h2>El equilibrio de mercado</h2>
+  <p>El equilibrio es el punto donde las dos curvas se cruzan. Solo ahí se cumplen a la vez:</p>
+  <div class="eq">Q<sub>d</sub> = Q<sub>s</sub> &nbsp;&nbsp;y&nbsp;&nbsp; P<sub>d</sub> = P<sub>s</sub></div>
+  <ol class="steps">
+    <li><strong>Iguala</strong> la demanda con la oferta: Q<sub>d</sub> = Q<sub>s</sub>.</li>
+    <li><strong>Despeja P</strong>: pasa los términos con P a un lado y los números al otro. Ese es el precio de equilibrio P*.</li>
+    <li><strong>Reemplaza P*</strong> en la demanda (o en la oferta; deben dar lo mismo). Ese es Q*.</li>
+    <li><strong>Grafica</strong>: marca P* en el eje vertical, Q* en el horizontal y el punto E = (Q*, P*).</li>
+  </ol>
+  <h3>¿Y si el precio no es el de equilibrio?</h3>
+  <div class="grid2">
+    <div class="card"><h3>Precio por encima de P*</h3><p>Q<sub>s</sub> &gt; Q<sub>d</sub>: hay <strong>exceso de oferta</strong> (excedente). Los vendedores tienen sobrantes y el precio tiende a bajar.</p><div class="eq">Exceso = Q<sub>s</sub> − Q<sub>d</sub></div></div>
+    <div class="card"><h3>Precio por debajo de P*</h3><p>Q<sub>d</sub> &gt; Q<sub>s</sub>: hay <strong>escasez</strong> (exceso de demanda). Faltan productos y el precio tiende a subir.</p><div class="eq">Escasez = Q<sub>d</sub> − Q<sub>s</sub></div></div>
+  </div>
+</section>
+
+<section id="tabla">
+  <h2>De la tabla a la ecuación</h2>
+  <p>A veces te dan una tabla y te piden la ecuación. Toma dos puntos <span class="v">(P₁, Q₁)</span> y <span class="v">(P₂, Q₂)</span> y sigue el método de clase:</p>
+  <ol class="steps">
+    <li>Calcula la pendiente de P respecto de Q: <div class="eq">b = <span class="f"><span>P₂ − P₁</span><span>Q₂ − Q₁</span></span></div></li>
+    <li>Reemplaza un punto en <span class="v">P = a + b·Q</span> y despeja <span class="v">a</span>.</li>
+    <li>Despeja Q para escribirla como <span class="v">Q = … − … P</span> (demanda) o <span class="v">Q = … + … P</span> (oferta).</li>
+  </ol>
+</section>
+
+<section id="casos">
+  <h2>Casos resueltos de la sesión</h2>
+
+  <div class="prob">
+    <h4>Caso 1 · Servicio de impresión de la Facultad</h4>
+    <div class="tw"><table class="small"><thead><tr><th>Precio por hoja (S/)</th><th>Q demandada (impresiones/día)</th><th>Q ofrecida (impresiones/día)</th></tr></thead><tbody>
+      <tr><td>0,20</td><td>450</td><td>150</td></tr><tr><td>0,25</td><td>400</td><td>250</td></tr><tr class="mark"><td>0,30</td><td>350</td><td>350</td></tr><tr><td>0,35</td><td>300</td><td>450</td></tr><tr><td>0,40</td><td>250</td><td>550</td></tr><tr><td>0,45</td><td>200</td><td>650</td></tr>
+    </tbody></table></div>
+    <p>Se pide: graficar las curvas, hallar el equilibrio y determinar las ecuaciones de demanda y oferta.</p>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <p><strong>Equilibrio.</strong> En la tabla, a S/ 0,30 la cantidad demandada (350) es igual a la ofrecida (350). <span class="ans">P* = S/ 0,30 y Q* = 350 impresiones.</span></p>
+      <p><strong>Ecuación de la demanda</strong> con (P₁, Q₁) = (0,20; 450) y (P₂, Q₂) = (0,25; 400):</p>
+      <div class="eq left">b = <span class="f"><span>0,25 − 0,20</span><span>400 − 450</span></span> = −0,001 &nbsp;→&nbsp; P = a − 0,001Q<br>0,20 = a − 0,001(450) &nbsp;→&nbsp; a = 0,65<br><span class="box">P = 0,65 − 0,001Q</span> &nbsp;⇔&nbsp; <span class="box">Q<sub>d</sub> = 650 − 1 000P</span></div>
+      <p><strong>Ecuación de la oferta</strong> con (0,20; 150) y (0,25; 250):</p>
+      <div class="eq left">b = <span class="f"><span>0,25 − 0,20</span><span>250 − 150</span></span> = 0,0005 &nbsp;→&nbsp; P = a + 0,0005Q<br>0,20 = a + 0,0005(150) &nbsp;→&nbsp; a = 0,125<br><span class="box">P = 0,125 + 0,0005Q</span> &nbsp;⇔&nbsp; <span class="box">Q<sub>s</sub> = −250 + 2 000P</span></div>
+      <p><strong>Comprobación:</strong> con P = 0,30 → Q<sub>d</sub> = 650 − 300 = 350 y Q<sub>s</sub> = −250 + 600 = 350. ✔</p>
+      <div class="note"><strong>Nota.</strong> En una diapositiva la pendiente de oferta aparece como 0,00005; el valor correcto es 0,05 / 100 = <strong>0,0005</strong>, que es el que da a = 0,125.</div>
+      <div id="gImp"></div>
+    </div></details>
+  </div>
+
+  <div class="prob">
+    <h4>Caso 2 · Asesorías de estudiantes de Contabilidad</h4>
+    <div class="viz" data-fig='{"t":"eq","d":[160,2],"s":[0,2]}'></div>
+    <div class="tw"><table class="small"><thead><tr><th>Precio por asesoría (S/)</th><th>Q demandada</th><th>Q ofrecida</th></tr></thead><tbody>
+      <tr><td>20</td><td>120</td><td>40</td></tr><tr><td>30</td><td>100</td><td>60</td></tr><tr class="mark"><td>40</td><td>80</td><td>80</td></tr><tr><td>50</td><td>60</td><td>100</td></tr><tr><td>60</td><td>40</td><td>120</td></tr><tr><td>70</td><td>20</td><td>140</td></tr>
+    </tbody></table></div>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <p>La fila donde Q<sub>d</sub> = Q<sub>s</sub> es P = 40. <span class="ans">P* = S/ 40, Q* = 80 asesorías.</span></p>
+      <p>Por cada S/ 10 que sube el precio, la demanda cae 20 y la oferta sube 20, así que las ecuaciones son <strong>Q<sub>d</sub> = 160 − 2P</strong> y <strong>Q<sub>s</sub> = 2P</strong>. Comprueba: 160 − 2(40) = 80 = 2(40).</p>
+    </div></details>
+  </div>
+
+  <div class="prob">
+    <h4>Caso 3 · Asesoría contable en una ciudad universitaria</h4>
+    <div class="eq">Q<sub>d</sub> = 200 − 10P &nbsp;&nbsp;&nbsp; Q<sub>s</sub> = 20 + 5P</div>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <div class="eq left">200 − 10P = 20 + 5P<br>180 = 15P &nbsp;→&nbsp; <span class="box">P* = 12</span><br>Q<sub>d</sub> = 200 − 10(12) = <span class="box">80</span></div>
+      <p class="ans">Equilibrio E* = (80; 12): 80 asesorías a S/ 12.</p>
+      <p>Para graficar ubica los cortes: la demanda corta el eje P en 20 (cuando Q = 0) y el eje Q en 200; la oferta empieza en Q = 20 cuando P = 0.</p>
+      <div id="gAse"></div>
+    </div></details>
+  </div>
+
+  <div class="prob">
+    <h4>Caso 4 · Software contable para pequeñas empresas</h4>
+    <div class="eq">Q<sub>d</sub> = 600 − 30P &nbsp;&nbsp;&nbsp; Q<sub>s</sub> = 120 + 30P</div>
+    <p>a) Precio y cantidad de equilibrio. b) Gráfica. c) Situación del mercado si P = S/ 12. d) Situación si P = S/ 6.</p>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <div class="eq left">600 − 30P = 120 + 30P<br>480 = 60P &nbsp;→&nbsp; <span class="box">P* = 8</span><br>Q<sub>d</sub> = 600 − 30(8) = <span class="box">360</span></div>
+      <div class="grid2">
+        <div><strong>Si P = 12 (encima de 8):</strong><br>Q<sub>d</sub> = 600 − 30(12) = 240<br>Q<sub>s</sub> = 120 + 30(12) = 480<br><span class="ans">Exceso de oferta = 480 − 240 = 240 unidades.</span></div>
+        <div><strong>Si P = 6 (debajo de 8):</strong><br>Q<sub>d</sub> = 600 − 30(6) = 420<br>Q<sub>s</sub> = 120 + 30(6) = 300<br><span class="ans">Escasez = 420 − 300 = 120 unidades.</span></div>
+      </div>
+      <div id="gSoft"></div>
+    </div></details>
+  </div>
+</section>
+
+<section id="lab">
+  <div class="lab">
+    <h3>Calculadora de equilibrio</h3>
+    <p>Escribe tus ecuaciones con la forma Q<sub>d</sub> = a − b·P y Q<sub>s</sub> = c + d·P. Mueve el precio para ver si hay exceso o escasez. Vienen cargados los datos del caso del software.</p>
+    <div class="ctrls">
+      <label for="ea">a (demanda)<input type="number" id="ea" value="600" step="any"></label>
+      <label for="eb">b (demanda)<input type="number" id="eb" value="30" step="any"></label>
+      <label for="ec">c (oferta)<input type="number" id="ec" value="120" step="any"></label>
+      <label for="ed">d (oferta)<input type="number" id="ed" value="30" step="any"></label>
+    </div>
+    <label for="ep" style="font-weight:600;font-size:14px">Precio de mercado: <span id="epv"></span></label>
+    <input type="range" id="ep" min="0" max="20" step="0.1" value="12">
+    <div class="btns">
+      <button class="btn alt" type="button" data-p="600,30,120,30">Software</button>
+      <button class="btn alt" type="button" data-p="200,10,20,5">Asesoría</button>
+      <button class="btn alt" type="button" data-p="1600,300,1400,700">Chocolates</button>
+      <button class="btn alt" type="button" data-p="40000,1000,0,1000">Consultoría (PC1)</button>
+    </div>
+    <div class="kpis" id="eqk"></div>
+    <div id="eqG"></div>
+    <p class="out" id="eqOut"></p>
+  </div>
+</section>
+
+<section id="resumen">
+  <h2>Resumen del tema</h2>
+  <ol class="steps">
+    <li>Los modelos microeconómicos centran su atención en los factores que influyen en el comportamiento económico, usando el supuesto ceteris paribus.</li>
+    <li>El diagrama de dispersión compara dos variables y describe su relación (positiva, negativa, con máximo o con mínimo).</li>
+    <li>La demanda se expresa como Q<sub>d</sub> = a − b·P, la oferta como Q<sub>s</sub> = c + d·P y el equilibrio como Q<sub>d</sub> = Q<sub>s</sub>.</li>
+    <li>Si el precio está sobre el de equilibrio hay exceso de oferta; si está debajo, escasez.</li>
+  </ol>
+</section>
+</main>
+
+<script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/base.js"></script>
+<script src="../recursos/js/figuras.js"></script>
+<script>
+{
+  const T = 'var(--teal)', R = 'var(--red)', B = 'var(--blue)';
+  Graf.plot('heroG', { x: [0, 600], y: [0, 20], xl: 'Q', yl: 'P', alt: 'Demanda y oferta del software con equilibrio en 360 unidades y S/ 8',
+    fy: [{ g: p => 600 - 30 * p, c: R, lab: 'Demanda' }, { g: p => 120 + 30 * p, c: B, lab: 'Oferta' }],
+    pts: [{ x: 360, y: 8, lab: 'E (360; 8)', guide: true }] });
+  const mini = (id, f, o = {}) => Graf.plot(id, { x: [0, 10], y: [0, 10], xl: 'X', yl: 'Y', h: 170, xt: [], yt: [], ml: 20, mr: 14, fn: [{ f, c: T }], ...o });
+  mini('g1', x => 1 + 0.8 * x);
+  mini('g2', x => 0.09 * x * x + 0.5);
+  mini('g3', x => 3 * Math.sqrt(x));
+  mini('g4', x => 9 - 0.8 * x);
+  mini('g5', x => 9 - 0.3 * (x - 5) ** 2, { pts: [{ x: 5, y: 9, lab: 'A' }] });
+  mini('g6', x => 1.5 + 0.3 * (x - 5) ** 2, { pts: [{ x: 5, y: 1.5, lab: 'B', dy: 18 }] });
+  Graf.plot('gImp', { x: [0, 700], y: [0, 0.5], xl: 'Impresiones', yl: 'S/ por hoja', alt: 'Impresiones: equilibrio en 350 y S/ 0,30',
+    fy: [{ g: p => 650 - 1000 * p, c: R, lab: 'D', dots: false }, { g: p => -250 + 2000 * p, c: B, lab: 'S' }],
+    pts: [{ x: 350, y: 0.3, lab: 'E (350; 0,30)', guide: true }] });
+  Graf.plot('gAse', { x: [0, 220], y: [0, 22], alt: 'Asesorías: equilibrio en 80 y S/ 12',
+    fy: [{ g: p => 200 - 10 * p, c: R, lab: 'D' }, { g: p => 20 + 5 * p, c: B, lab: 'S' }],
+    pts: [{ x: 80, y: 12, lab: 'E* (80; 12)', guide: true }] });
+  Graf.plot('gSoft', { x: [0, 600], y: [0, 20], alt: 'Software: exceso a S/ 12 y escasez a S/ 6',
+    fy: [{ g: p => 600 - 30 * p, c: R, lab: 'D' }, { g: p => 120 + 30 * p, c: B, lab: 'S' }],
+    hl: [{ y: 12, c: 'var(--ochre)', dash: true, lab: 'P = 12: exceso de 240' }, { y: 6, c: 'var(--ok)', dash: true, lab: 'P = 6: escasez de 120' }],
+    pts: [{ x: 360, y: 8, lab: 'E (360; 8)' }, { x: 240, y: 12, r: 4 }, { x: 480, y: 12, r: 4 }, { x: 300, y: 6, r: 4 }, { x: 420, y: 6, r: 4 }] });
+
+  const $ = i => document.getElementById(i);
+  const f = v => Graf.fmt(v);
+  function calc() {
+    const a = +$('ea').value, b = +$('eb').value, c = +$('ec').value, d = +$('ed').value;
+    const P = (a - c) / (b + d), Q = a - b * P;
+    const pmax = Math.max(a / b, P * 1.6, 1);
+    const sl = $('ep');
+    sl.max = (pmax).toFixed(2); sl.step = (pmax / 200).toFixed(4);
+    const p = Math.min(+sl.value, pmax);
+    $('epv').textContent = 'S/ ' + f(p);
+    const qd = a - b * p, qs = c + d * p;
+    $('eqk').innerHTML = [['Precio de equilibrio P*', f(P)], ['Cantidad de equilibrio Q*', f(Q)], ['Q demandada al precio elegido', f(qd)], ['Q ofrecida al precio elegido', f(qs)]]
+      .map(k => `<div class="kpi"><small>${k[0]}</small><strong>${k[1]}</strong></div>`).join('');
+    let msg;
+    if (Math.abs(qs - qd) < 1e-6 * Math.max(1, Q)) msg = 'El precio elegido es el de equilibrio: no hay exceso ni escasez.';
+    else if (qs > qd) msg = `Como el precio está <b>por encima</b> de P*, hay <b>exceso de oferta</b> de ${f(qs - qd)} unidades. El precio tenderá a bajar.`;
+    else msg = `Como el precio está <b>por debajo</b> de P*, hay <b>escasez</b> de ${f(qd - qs)} unidades. El precio tenderá a subir.`;
+    $('eqOut').innerHTML = `Pasos: ${f(a)} − ${f(b)}P = ${f(c)} + ${f(d)}P → ${f(a - c)} = ${f(b + d)}P → P* = ${f(P)}; Q* = ${f(a)} − ${f(b)}(${f(P)}) = ${f(Q)}. ` + msg;
+    const qmax = Math.max(a, c + d * pmax, Q * 1.4);
+    Graf.plot('eqG', { x: [0, qmax], y: [0, pmax], alt: 'Curvas de la calculadora',
+      fy: [{ g: q => a - b * q, c: R, lab: 'D' }, { g: q => c + d * q, c: B, lab: 'S' }],
+      hl: [{ y: p, c: 'var(--ochre)', dash: true, lab: 'Precio elegido' }],
+      pts: [{ x: Q, y: P, lab: 'E', guide: true }, { x: qd, y: p, r: 4, c: R }, { x: qs, y: p, r: 4, c: B }] });
+  }
+  ['ea', 'eb', 'ec', 'ed', 'ep'].forEach(i => $(i).addEventListener('input', calc));
+  document.querySelectorAll('[data-p]').forEach(bt => bt.addEventListener('click', () => {
+    const v = bt.dataset.p.split(','); ['ea', 'eb', 'ec', 'ed'].forEach((i, k) => $(i).value = v[k]);
+    const a = +v[0], b = +v[1], c = +v[2], d = +v[3]; $('ep').value = ((a - c) / (b + d)) * 1.3; calc();
+  }));
+  calc();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

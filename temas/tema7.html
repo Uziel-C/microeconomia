@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tema 7 · Producción y productividad</title>
+<meta name="claude:search" content="Tema de microeconomía sobre la función de producción, corto y largo plazo, etapas de la producción, eficiencia técnica y económica, producto total, medio y marginal, rendimientos y valor del producto marginal, con una calculadora de tablas de producción.">
+<meta name="description" content="Tema de microeconomía sobre la función de producción, corto y largo plazo, etapas de la producción, eficiencia técnica y económica, producto total, medio y marginal, rendimientos y valor del producto marginal, con una calculadora de tablas de producción.">
+<meta name="theme-color" content="#0b5d63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../recursos/css/estilo.css">
+</head>
+<body>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Tema 7 · Semanas 9 y 10</div>
+      <h1>Producción: cuánto aporta cada trabajador</h1>
+      <p>La empresa transforma insumos en productos. Si sigue contratando trabajadores con la misma maquinaria, al principio la producción se dispara, luego crece cada vez menos y al final hasta cae.</p>
+      <p class="goal">Aprenderás a calcular el producto medio y marginal, a ubicar el óptimo técnico y el máximo nivel de producción, a elegir el método técnica y económicamente eficiente y a decidir cuántos trabajadores contratar.</p>
+    </div>
+    <div class="fig"><div id="heroG"></div></div>
+  </div>
+</section>
+<nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
+  <a href="#funcion">Función de producción</a><a href="#plazos">Corto y largo plazo</a><a href="#eficiencia">Eficiencia técnica y económica</a><a href="#productos">PT, PMe y PMg</a><a href="#etapas">Etapas</a><a href="#rend">Rendimientos</a><a href="#vpmg">VPMg</a><a href="#lab">Calculadora</a><a href="#resumen">Resumen</a>
+</div></nav>
+
+<main class="wrap">
+<section id="funcion">
+  <h2>La función de producción</h2>
+  <p>La producción ocurre en las empresas, que se agrupan en ramas productivas y estas en sectores económicos. El proceso es: <strong>recursos productivos → transformación → rentabilidad</strong> (Méndez, 2020).</p>
+  <p>El objetivo de la empresa es lograr la <strong>máxima utilidad</strong>, y para eso decide: qué cantidad producir, qué tecnología usar y cuánto demandar de cada insumo.</p>
+  <div class="def"><b>Función de producción.</b> Máxima producción que se puede obtener con una cantidad determinada de insumos (Krugman, 2006). Relación entre la cantidad de insumos utilizada y la cantidad producida (Mankiw, 2006).</div>
+  <div class="eq">Q = f(T, K, L) &nbsp;&nbsp; T = tierra, K = capital, L = trabajo</div>
+  <p>En el curso trabajamos con un bien X, dos factores (trabajo en horas-hombre y capital en horas-máquina) y la misma materia prima. Un <strong>método de producción</strong> es la combinación de factores necesaria para producir una unidad.</p>
+</section>
+
+<section id="plazos">
+  <h2>Corto plazo y largo plazo</h2>
+  <div class="grid2">
+    <div class="card"><h3>Corto plazo</h3><p>Periodo en el que <strong>no es posible alterar</strong> uno o más factores. Algún factor es <strong>fijo</strong> (tierra, capital, habilidad empresarial). Normalmente el capital está fijo y solo varía el trabajo.</p></div>
+    <div class="card"><h3>Largo plazo</h3><p>Periodo necesario para que <strong>todos</strong> los factores sean variables. La empresa puede modificar su planta, y esas decisiones no se revierten con facilidad.</p></div>
+  </div>
+</section>
+
+<section id="eficiencia">
+  <h2>Eficiencia técnica y eficiencia económica</h2>
+  <div class="grid2">
+    <div class="def"><b>Eficiencia técnica (tecnológica).</b> Se da cuando la empresa genera una producción determinada usando la <strong>menor cantidad de insumos</strong> (Parkin, 2017). Un método es técnicamente ineficiente si otro usa menos de ambos factores, o menos de uno y lo mismo del otro.</div>
+    <div class="def"><b>Eficiencia económica.</b> Ocurre cuando la empresa genera una producción determinada al <strong>costo más bajo</strong> (Parkin, 2017). Depende de los precios relativos de los recursos.</div>
+  </div>
+  <ol class="steps">
+    <li><strong>Eficiencia técnica:</strong> compara los métodos de dos en dos. Si uno usa menos (o igual) de L <em>y</em> de K que otro, el otro es ineficiente.</li>
+    <li><strong>Eficiencia económica:</strong> solo entre los técnicamente eficientes, calcula el costo: <span class="v">CT = P<sub>L</sub>·L + P<sub>K</sub>·K</span>. El de menor costo es el económicamente eficiente.</li>
+  </ol>
+  <div class="prob">
+    <h4>Caso de clase · Dos unidades del bien X, P<sub>K</sub> = 7 y P<sub>L</sub> = 5</h4>
+    <div class="viz" data-fig='{"t":"methods","m":[["A",7,5],["B",9,3],["C",6,4],["D",10,2]],"w":5,"r":7}'></div>
+    <div class="tw"><table class="small"><thead><tr><th>Método</th><th>Capital (K)</th><th>Trabajo (L)</th><th>Costo de K</th><th>Costo de L</th><th>Costo total</th><th class="t">Eficiencia técnica</th></tr></thead><tbody>
+      <tr><td>A</td><td>5</td><td>7</td><td>35</td><td>35</td><td>70</td><td class="t">Ineficiente (C usa menos de ambos)</td></tr>
+      <tr><td>B</td><td>3</td><td>9</td><td>21</td><td>45</td><td>66</td><td class="t">Eficiente</td></tr>
+      <tr class="mark"><td>C</td><td>4</td><td>6</td><td>28</td><td>30</td><td>58</td><td class="t">Eficiente</td></tr>
+      <tr><td>D</td><td>2</td><td>10</td><td>14</td><td>50</td><td>64</td><td class="t">Eficiente</td></tr>
+    </tbody></table></div>
+    <p>B, C y D usan más de un factor pero menos del otro, así que los tres son técnicamente eficientes. <span class="ans">El método C tiene el costo mínimo (58): es técnica y económicamente eficiente.</span></p>
+  </div>
+</section>
+
+<section id="productos">
+  <h2>Producto total, medio y marginal</h2>
+  <div class="grid3">
+    <div class="def"><b>Producto total (PT).</b> Cantidad total de producción que se obtiene, en unidades físicas (Samuelson y Nordhaus, 2010).</div>
+    <div class="def"><b>Producto medio (PMe).</b> Cuánto produce en promedio cada trabajador (Rodríguez, 2022). <span class="v">PMe = PT / L</span></div>
+    <div class="def"><b>Producto marginal (PMg).</b> Aumento del PT al incorporar un trabajador adicional (Rodríguez, 2022). <span class="v">PMg = ΔPT / ΔL</span></div>
+  </div>
+  <p>Si te dan una función continua, el PMg es la <strong>derivada</strong>: <span class="v">PMg = ∂PT/∂L</span>.</p>
+  <div class="grid2">
+    <div class="ok"><strong>Óptimo técnico.</strong> Punto donde el PMe es máximo. Ahí se cumple <strong>PMe = PMg</strong>: la curva de PMg corta a la de PMe en su punto más alto.</div>
+    <div class="ok"><strong>Máximo nivel de producción.</strong> Punto donde el PT es máximo. Ahí se cumple <strong>PMg = 0</strong>: el trabajador adicional ya no aporta nada.</div>
+  </div>
+  <div class="prob">
+    <h4>Caso de clase · Emparedados por hora</h4>
+    <div class="viz" data-fig='{"t":"prod","pt":[10,25,35,40,42,42]}'></div>
+    <div class="tw"><table class="small"><thead><tr><th>Trabajadores</th><th>PT</th><th>PMg = ΔPT/ΔL</th><th>PMe = PT/L</th></tr></thead><tbody>
+      <tr><td>0</td><td>0</td><td>–</td><td>–</td></tr><tr><td>1</td><td>10</td><td>10</td><td>10,0</td></tr><tr><td>2</td><td>25</td><td>15</td><td>12,5</td></tr><tr><td>3</td><td>35</td><td>10</td><td>11,7</td></tr><tr><td>4</td><td>40</td><td>5</td><td>10,0</td></tr><tr><td>5</td><td>42</td><td>2</td><td>8,4</td></tr><tr class="mark"><td>6</td><td>42</td><td>0</td><td>7,0</td></tr>
+    </tbody></table></div>
+    <p>El PMg es máximo con 1 a 2 trabajadores (15), el PMe máximo es 12,5 con 2 trabajadores (óptimo técnico aproximado) y el PT llega a su máximo de 42 con 6 trabajadores, donde el PMg es 0.</p>
+  </div>
+  <div class="prob">
+    <h4>Caso de clase · Con capital fijo K = 10</h4>
+    <div class="tw"><table class="small"><thead><tr><th>L</th><th>K</th><th>PT (q)</th><th>PMe (q/L)</th><th>PMg (Δq/ΔL)</th></tr></thead><tbody>
+      <tr><td>0</td><td>10</td><td>0</td><td>–</td><td>–</td></tr><tr><td>1</td><td>10</td><td>10</td><td>10</td><td>10</td></tr><tr><td>2</td><td>10</td><td>30</td><td>15</td><td>20</td></tr><tr><td>3</td><td>10</td><td>60</td><td>20</td><td>30</td></tr><tr class="mark"><td>4</td><td>10</td><td>80</td><td>20</td><td>20</td></tr><tr><td>5</td><td>10</td><td>95</td><td>19</td><td>15</td></tr><tr><td>6</td><td>10</td><td>108</td><td>18</td><td>13</td></tr><tr><td>7</td><td>10</td><td>112</td><td>16</td><td>4</td></tr><tr class="mark"><td>8</td><td>10</td><td>112</td><td>14</td><td>0</td></tr><tr><td>9</td><td>10</td><td>108</td><td>12</td><td>−4</td></tr><tr><td>10</td><td>10</td><td>100</td><td>10</td><td>−8</td></tr>
+    </tbody></table></div>
+    <p class="ans">Óptimo técnico con L = 4: PMe = PMg = 20. Máximo nivel de producción con L = 8: PT = 112 y PMg = 0.</p>
+    <div id="gK10" class="viz"></div>
+  </div>
+</section>
+
+<section id="etapas">
+  <h2>Las tres etapas de la producción</h2>
+  <div class="grid3">
+    <div class="card"><span class="tag">Etapa I</span><h3>Cada trabajador adicional incrementa la producción</h3><p>Desde 0 hasta el óptimo técnico (máximo PMe). El PMe sube. Conviene seguir contratando porque el factor fijo está subutilizado.</p></div>
+    <div class="card"><span class="tag">Etapa II · zona eficiente</span><h3>Cada trabajador adicional aún aumenta la producción, pero menos</h3><p>Desde el máximo PMe hasta el máximo PT (PMg = 0). Es la zona <strong>eficiente</strong>, donde se combinan bien K y L. Aquí debe producir una empresa racional.</p></div>
+    <div class="card"><span class="tag">Etapa III</span><h3>Cada trabajador adicional disminuye la producción</h3><p>Después del máximo PT. El PMg es negativo: sobran trabajadores para la maquinaria disponible.</p></div>
+  </div>
+  <div class="prob">
+    <h4>Con función continua · Práctica final: PT = 60L² − L³ (precio S/ 50)</h4>
+    <div class="viz" data-fig='{"t":"stages"}'></div>
+    <p>Determinar el número de trabajadores de la zona de producción eficiente.</p>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li>PMg = ∂PT/∂L = 120L − 3L². &nbsp; PMe = PT/L = 60L − L².</li>
+        <li><strong>Inicio de la etapa II (máximo PMe):</strong> ∂PMe/∂L = 60 − 2L = 0 → <strong>L = 30</strong>. Comprueba que PMg = PMe: 120(30) − 3(900) = 900 = 60(30) − 900. ✔</li>
+        <li><strong>Fin de la etapa II (máximo PT, PMg = 0):</strong> 120L − 3L² = 0 → 3L(40 − L) = 0 → <strong>L = 40</strong>.</li>
+      </ol>
+      <p class="ans">La zona de producción eficiente va de 30 a 40 trabajadores. El máximo nivel de producción se alcanza con 40 (PT = 60·1 600 − 64 000 = 32 000).</p>
+      <p>En la resolución en Excel de clase se reporta «40 trabajadores», que es el límite superior de esa zona (donde el PT es máximo).</p>
+    </div></details>
+  </div>
+</section>
+
+<section id="rend">
+  <h2>Rendimientos marginales y rendimientos a escala</h2>
+  <div class="grid2">
+    <div class="def"><b>Rendimientos marginales crecientes.</b> Cuando el PMg de un trabajador adicional <strong>excede</strong> el PMg del trabajador anterior (Parkin, 2018).</div>
+    <div class="def"><b>Rendimientos marginales decrecientes.</b> Cuando el PMg de un trabajador adicional es <strong>menor</strong> que el del trabajador anterior (Parkin, 2018). Si el PMg llega a ser negativo, el rendimiento es negativo.</div>
+  </div>
+  <p><strong>Rendimientos a escala</strong>: efecto de aumentar <em>todos</em> los insumos en la misma proporción (Samuelson y Nordhaus, 2010). Es una idea de largo plazo.</p>
+  <div class="grid3">
+    <div class="card"><h3>Constantes</h3><p>Duplicar todos los insumos duplica la producción.</p></div>
+    <div class="card"><h3>Crecientes</h3><p>Duplicar los insumos <strong>más que duplica</strong> la producción.</p></div>
+    <div class="card"><h3>Decrecientes</h3><p>Duplicar los insumos <strong>menos que duplica</strong> la producción.</p></div>
+  </div>
+</section>
+
+<section id="vpmg">
+  <h2>Valor del producto marginal del trabajo (VPMg<sub>L</sub>)</h2>
+  <div class="def"><b>VPMg<sub>L</sub>.</b> Producto marginal de un insumo multiplicado por el precio del bien producido (Mankiw, 2012). Es el valor de la producción adicional que genera una unidad más del factor (Krugman, 2012).</div>
+  <div class="eq">VPMg<sub>L</sub> = P · PMg<sub>L</sub> &nbsp;&nbsp;&nbsp; Regla de contratación: P · PMg<sub>L</sub> = W (salario)</div>
+  <p>Conviene contratar un trabajador más mientras lo que aporta en soles (VPMg) sea <strong>mayor o igual</strong> que lo que cuesta (salario). Se deja de contratar cuando el VPMg cae por debajo del salario.</p>
+  <div class="prob">
+    <h4>Caso de clase · Cajas a $ 10 cada una, salario $ 500</h4>
+    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,5.5],"y":[0,1100],"xl":"Trabajadores","yl":"$","h":250,"ml":56,"lines":[{"pts":[[1,1000],[2,800],[3,600],[4,400],[5,200]],"c":"var(--teal)","dots":true,"lab":"VPMg"}],"hl":[{"y":500,"c":"var(--red)","lab":"Salario 500"}],"vl":[{"x":3,"c":"var(--ok)","dash":true,"lab":"contratar 3"}]},"cap":"Se contrata mientras el VPMg está por encima del salario."}'></div>
+    <div class="tw"><table class="small"><thead><tr><th>Trabajadores</th><th>Producción</th><th>PMg</th><th>VPMg = P × PMg</th><th>Salario</th><th class="t">¿Contratar?</th></tr></thead><tbody>
+      <tr><td>1</td><td>100</td><td>100</td><td>1 000</td><td>500</td><td class="t">Sí</td></tr>
+      <tr><td>2</td><td>180</td><td>80</td><td>800</td><td>500</td><td class="t">Sí</td></tr>
+      <tr class="mark"><td>3</td><td>240</td><td>60</td><td>600</td><td>500</td><td class="t">Sí (el último que conviene)</td></tr>
+      <tr><td>4</td><td>280</td><td>40</td><td>400</td><td>500</td><td class="t">No: aporta menos de lo que cuesta</td></tr>
+      <tr><td>5</td><td>300</td><td>20</td><td>200</td><td>500</td><td class="t">No</td></tr>
+    </tbody></table></div>
+    <p class="ans">La empresa contrata 3 trabajadores.</p>
+  </div>
+</section>
+
+<section id="lab">
+  <div class="lab">
+    <h3>Calculadora de tablas de producción</h3>
+    <p>Escribe la producción total para 1, 2, 3… trabajadores, separada por comas. Se calculan PMg, PMe, VPMg, el tipo de rendimiento, el óptimo técnico, el máximo de producción y cuántos trabajadores contratar.</p>
+    <div class="ctrls">
+      <label for="pd">Ejemplo<select id="pd">
+        <option value="4,10,15,18,18,16|20|80">PC2 · operarios y lotes</option>
+        <option value="15,34,48,56,56,50|50|0">Práctica final · repostería</option>
+        <option value="12,28,45,60,70|2|10">Reforzamiento · alfajores de Ana</option>
+        <option value="100,210,330,405,475,500,490,470|0|0">Semana 10 · problema 1</option>
+        <option value="4,16,24,28,30|0|0">Semana 10 · pescador</option>
+        <option value="8,20,35,45,52,57,60|0|0">Semana 10 · taller</option>
+        <option value="10,30,60,80,95,108,112,112,108,100|0|0">Clase · capital fijo K = 10</option>
+      </select></label>
+      <label for="pt" style="grid-column:span 2">PT (separado por comas)<input type="text" id="pt" value="4,10,15,18,18,16" style="font:16px var(--sans);padding:9px 10px;border:1px solid var(--rule);border-radius:8px;min-height:44px;background:var(--bg);color:var(--ink)"></label>
+      <label for="pp">Precio del producto<input type="number" id="pp" value="20" step="any"></label>
+      <label for="pw">Salario<input type="number" id="pw" value="80" step="any"></label>
+    </div>
+    <div class="tw"><table class="small stack" id="pTab"></table></div>
+    <div class="grid2"><div id="pG1"></div><div id="pG2"></div></div>
+    <p class="out" id="pOut"></p>
+  </div>
+</section>
+
+<section id="resumen">
+  <h2>Resumen del tema</h2>
+  <ol class="steps">
+    <li>El producto total es la cantidad total producida; el medio es la producción por trabajador; el marginal es lo que añade un trabajador más.</li>
+    <li>Óptimo técnico: PMe máximo (PMe = PMg). Máximo nivel de producción: PT máximo (PMg = 0). Entre ambos está la etapa II, la zona eficiente.</li>
+    <li>Eficiencia técnica: usar la menor cantidad de insumos; eficiencia económica: el menor costo entre los técnicamente eficientes.</li>
+    <li>Los rendimientos a escala pueden ser constantes, crecientes o decrecientes. Se contrata mientras VPMg ≥ salario.</li>
+  </ol>
+</section>
+</main>
+
+<script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/base.js"></script>
+<script src="../recursos/js/figuras.js"></script>
+<script>
+{
+  const T = 'var(--teal)', R = 'var(--red)', B = 'var(--blue)';
+  Graf.plot('heroG', { x: [0, 48], y: [0, 36000], xl: 'L', yl: 'PT', ml: 60, alt: 'Producto total PT = 60L² − L³ con las tres etapas de la producción',
+    areas: [{ pts: [[30, 0], [30, 36000], [40, 36000], [40, 0]], c: T, op: .14, lab: 'Etapa II', lx: 35, ly: 34000, tc: 'var(--teal)' }],
+    fn: [{ f: L => 60 * L * L - L ** 3, c: T, from: 0, to: 46, lab: 'PT' }],
+    pts: [{ x: 30, y: 27000, lab: 'Óptimo técnico (L = 30)', anchor: 'end', dx: -8 }, { x: 40, y: 32000, lab: 'Máximo (L = 40)', anchor: 'end', dx: -8, dy: -10 }],
+    texts: [{ x: 15, y: 34000, t: 'Etapa I', b: true }, { x: 44.5, y: 34000, t: 'Etapa III', b: true }] });
+  const pk = [0, 10, 30, 60, 80, 95, 108, 112, 112, 108, 100];
+  Graf.plot('gK10', { x: [0, 10.5], y: [0, 32], xl: 'L', yl: 'Producción por trabajador', h: 260,
+    lines: [{ pts: pk.slice(1).map((v, i) => [i + 1, v / (i + 1)]), c: T, dots: true, lab: 'PMe' }, { pts: pk.slice(1).map((v, i) => [i + 1, v - pk[i]]), c: R, dots: true, lab: 'PMg', lpos: 'end' }],
+    hl: [{ y: 0, c: 'var(--mut)' }], pts: [{ x: 4, y: 20, lab: 'Óptimo técnico', guide: true }, { x: 8, y: 0, lab: 'PT máximo', dy: -10 }] });
+
+  const $ = i => document.getElementById(i), f = Graf.fmt;
+  function run() {
+    const pt = [0, ...$('pt').value.split(/[,;\s]+/).filter(Boolean).map(Number)];
+    if (pt.some(isNaN) || pt.length < 3) { $('pOut').textContent = 'Escribe al menos dos valores numéricos separados por comas.'; return; }
+    const P = +$('pp').value, W = +$('pw').value;
+    const rows = []; let prev = null;
+    for (let L = 1; L < pt.length; L++) {
+      const pmg = pt[L] - pt[L - 1], pme = pt[L] / L;
+      let r = pmg < 0 ? 'Negativo' : pmg === 0 ? 'Nulo (PT máximo)' : prev === null || pmg > prev ? 'Creciente' : pmg < prev ? 'Decreciente' : 'Constante';
+      rows.push({ L, pt: pt[L], pmg, pme, v: P * pmg, r }); prev = pmg;
+    }
+    const mx = Math.max(...rows.map(r => r.pme));
+    const cand = rows.filter(r => mx - r.pme < 1e-9 * Math.max(1, mx));
+    const ot = cand.reduce((a, b) => Math.abs(b.pmg - b.pme) < Math.abs(a.pmg - a.pme) ? b : a);
+    const ptmax = Math.max(...rows.map(r => r.pt)); const mp = rows.filter(r => r.pt === ptmax).pop();
+    let hire = 0; if (P > 0 && W > 0) for (const r of rows) { if (r.v >= W) hire = r.L; else break; }
+    const show = P > 0;
+    $('pTab').innerHTML = `<thead><tr><th>L</th><th>PT</th><th>PMg</th><th>PMe</th>${show ? '<th>VPMg</th>' : ''}<th class="t">Rendimiento</th></tr></thead><tbody>` +
+      rows.map(r => `<tr${r === ot || r === mp ? ' class="mark"' : ''}><td>${r.L}</td><td>${f(r.pt)}</td><td>${f(r.pmg)}</td><td>${f(r.pme)}</td>${show ? `<td>${f(r.v)}</td>` : ''}<td class="t">${r.r}</td></tr>`).join('') + '</tbody>';
+    $('pOut').innerHTML = `<b>Óptimo técnico:</b> L = ${ot.L} (PMe máximo = ${f(ot.pme)}, PMg = ${f(ot.pmg)}). <b>Máximo nivel de producción:</b> L = ${mp.L} (PT = ${f(mp.pt)}). ` +
+      (show && W > 0 ? `<b>Contratación:</b> con P = ${f(P)} y salario ${f(W)}, conviene contratar <b>${hire}</b> trabajador(es), porque hasta ahí VPMg ≥ ${f(W)}.` : 'Escribe un precio y un salario para ver cuántos trabajadores contratar.');
+    const n = pt.length - 1;
+    Graf.plot('pG1', { x: [0, n + 0.5], y: [0, ptmax * 1.15], xl: 'L', yl: 'PT', h: 240, lines: [{ pts: pt.map((v, i) => [i, v]), c: T, dots: true, lab: 'PT' }], pts: [{ x: mp.L, y: mp.pt, lab: 'Máximo', guide: true }] });
+    const lo = Math.min(0, ...rows.map(r => r.pmg)), hi = Math.max(...rows.map(r => Math.max(r.pmg, r.pme)));
+    Graf.plot('pG2', { x: [0, n + 0.5], y: [lo, hi * 1.15], xl: 'L', yl: 'PMg y PMe', h: 240, hl: lo < 0 ? [{ y: 0, c: 'var(--mut)' }] : [],
+      lines: [{ pts: rows.map(r => [r.L, r.pme]), c: T, dots: true, lab: 'PMe' }, { pts: rows.map(r => [r.L, r.pmg]), c: R, dots: true, lab: 'PMg', lpos: 'end' }], pts: [{ x: ot.L, y: ot.pme, lab: 'Óptimo técnico' }] });
+  }
+  $('pd').addEventListener('input', () => { const [a, b, c] = $('pd').value.split('|'); $('pt').value = a; $('pp').value = b; $('pw').value = c; run(); });
+  ['pt', 'pp', 'pw'].forEach(i => $(i).addEventListener('input', run)); run();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

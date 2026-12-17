@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tema 10 · Monopolio y discriminación de precios</title>
+<meta name="claude:search" content="Tema de microeconomía sobre el monopolio, sus características y barreras de entrada, el monopolio natural, la competencia monopolística, la maximización con IMg = CMg, la discriminación de precios, el excedente del consumidor y la pérdida irrecuperable de eficiencia, con casos resueltos y una calculadora del monopolista.">
+<meta name="description" content="Tema de microeconomía sobre el monopolio, sus características y barreras de entrada, el monopolio natural, la competencia monopolística, la maximización con IMg = CMg, la discriminación de precios, el excedente del consumidor y la pérdida irrecuperable de eficiencia, con casos resueltos y una calculadora del monopolista.">
+<meta name="theme-color" content="#0b5d63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../recursos/css/estilo.css">
+</head>
+<body>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Tema 10 · Semana 14</div>
+      <h1>Monopolio: menos producción, precio más alto</h1>
+      <p>Cuando una sola empresa vende un bien sin sustitutos cercanos, ya no toma el precio: lo fija. Para vender más debe bajar el precio a todos, por eso produce menos que un mercado competitivo y la sociedad pierde bienestar.</p>
+      <p class="goal">Aprenderás a hallar la cantidad y el precio del monopolista con IMg = CMg, su beneficio, el excedente del consumidor, la pérdida irrecuperable de eficiencia y el efecto de discriminar precios.</p>
+    </div>
+    <div class="fig"><div id="heroG"></div></div>
+  </div>
+</section>
+<nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
+  <a href="#def">Definición</a><a href="#img">Ingreso marginal</a><a href="#max">Maximización</a><a href="#beneficio">Beneficio y EC</a><a href="#discr">Discriminación</a><a href="#pie">Pérdida de eficiencia</a><a href="#casos">Casos resueltos</a><a href="#comp">Competencia monopolística</a><a href="#lab">Calculadora</a><a href="#resumen">Resumen</a>
+</div></nav>
+
+<main class="wrap">
+<section id="def">
+  <h2>¿Qué es un monopolio?</h2>
+  <div class="def"><b>Monopolio.</b> Es una empresa que es la única productora de un bien que no tiene sustitutos cercanos.</div>
+  <div class="grid2">
+    <div class="card"><h3>Características</h3><ul><li>Un vendedor y muchos compradores.</li><li>Control del precio.</li><li>Control de la producción del mercado.</li><li>Barreras de entrada.</li></ul></div>
+    <div class="card"><h3>Barreras de entrada</h3><ul><li><strong>Restricciones legales:</strong> patentes, licencias, concesiones del Estado.</li><li><strong>Altos costos de entrada:</strong> se necesita una inversión enorme para competir.</li><li><strong>Monopolio natural:</strong> por economías de escala, una sola empresa abastece todo el mercado a menor costo que varias (agua potable, redes eléctricas).</li></ul></div>
+  </div>
+  <p>El monopolio <strong>restringe la producción y aumenta el precio</strong> respecto de lo que ocurriría en competencia perfecta.</p>
+</section>
+
+<section id="img">
+  <h2>El ingreso marginal del monopolista</h2>
+  <p>El monopolista enfrenta toda la demanda del mercado, que tiene pendiente negativa. Para vender una unidad más tiene que bajar el precio de <em>todas</em> las unidades. Por eso su ingreso marginal es <strong>menor que el precio</strong>.</p>
+  <div class="eq left">Si la demanda es &nbsp; P = a − bQ<br>IT = P·Q = aQ − bQ²<br>IMg = <span class="f"><span>dIT</span><span>dQ</span></span> = <span class="box">a − 2bQ</span> &nbsp;&nbsp;(misma intersección, doble pendiente)</div>
+  <div class="note"><strong>Si te dan la demanda como Q = 100 − P</strong>, primero despeja P = 100 − Q y recién después multiplica por Q. Así IT = 100Q − Q² e IMg = 100 − 2Q.</div>
+</section>
+
+<section id="max">
+  <h2>Maximización del beneficio</h2>
+  <ol class="steps">
+    <li>Escribe IT = P·Q usando la demanda inversa y deriva: IMg.</li>
+    <li>Deriva el costo total: CMg = ∂CT/∂Q.</li>
+    <li><strong>Condición: IMg = CMg</strong>. Despeja Q*.</li>
+    <li>Reemplaza Q* en la <strong>demanda</strong> (no en el IMg ni en el CMg) para obtener el precio P*.</li>
+    <li>Beneficio = IT − CT = P*·Q* − CT(Q*).</li>
+  </ol>
+  <div class="ok"><strong>Diferencia clave con la competencia perfecta.</strong> En competencia, P = CMg. En monopolio, IMg = CMg y el precio queda <em>por encima</em> del CMg. Esa brecha es el poder de mercado.</div>
+</section>
+
+<section id="beneficio">
+  <h2>Beneficio del monopolio y excedente del consumidor</h2>
+  <div class="grid2">
+    <div>
+      <p>El beneficio es el rectángulo entre el precio y el costo total promedio, hasta Q*: <span class="v">Beneficio = IT − CT = (P − CTP)·Q</span>.</p>
+      <p>El <strong>excedente del consumidor (EC)</strong> es el triángulo entre la demanda y el precio pagado: lo que los consumidores estaban dispuestos a pagar por encima de lo que pagan.</p>
+      <div class="eq">EC = <span class="f"><span>(P<sub>máx</sub> − P*) · Q*</span><span>2</span></span></div>
+      <p>P<sub>máx</sub> es donde la demanda corta el eje de precios (Q = 0).</p>
+    </div>
+    <div class="prob">
+      <h4>Ejemplo de clase · P = 100 − Q; precio único 60; CT = 20Q</h4>
+      <p>Al precio 60 se venden Q = 100 − 60 = 40 unidades.</p>
+      <ul><li>IT = 60 × 40 = 2 400</li><li>CT = 20 × 40 = 800</li><li><span class="ans">Beneficio = 2 400 − 800 = 1 600 soles</span></li><li>EC = (100 − 60) × 40 / 2 = <strong>800</strong></li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="discr">
+  <h2>Discriminación de precios</h2>
+  <div class="def"><b>Discriminación de precios (Mankiw, 2011).</b> Las empresas venden el mismo producto a clientes diferentes y a diversos precios.</div>
+  <p>Sin discriminar, todos pagan el mismo precio y el consumidor se queda con un triángulo grande de excedente. Al discriminar, la empresa <strong>cobra un precio mayor por cada tramo de unidades</strong> y convierte parte del excedente del consumidor en ingreso propio.</p>
+  <div class="eq">IT = p₁Q₁ + p₂(Q₂ − Q₁) + p₃(Q₃ − Q₂)</div>
+  <div class="grid2">
+    <div class="prob">
+      <h4>Ejemplo de clase · P = 100 − Q; P₁ = 80, P₂ = 60, P₃ = 40; CT = 20Q</h4>
+      <p>Cantidades: a 80 se venden 20; a 60, hasta 40; a 40, hasta 60. Cada tramo tiene 20 unidades.</p>
+      <ul>
+        <li>IT = 80(20) + 60(20) + 40(20) = <strong>3 600 soles</strong></li>
+        <li>CT = 20 × 60 = <strong>1 200 soles</strong></li>
+        <li><span class="ans">Beneficio = 3 600 − 1 200 = 2 400 soles</span> (antes era 1 600)</li>
+        <li>EC = tres triángulos de 20 × 20 / 2 = 200 cada uno = <strong>600</strong> (antes era 800)</li>
+      </ul>
+    </div>
+    <div><div id="gDis"></div></div>
+  </div>
+</section>
+
+<section id="pie">
+  <h2>Pérdida irrecuperable de eficiencia (PIE)</h2>
+  <div class="def"><b>Pérdida irrecuperable de eficiencia (Mankiw, 2011).</b> Es la reducción del bienestar social total cuando el monopolista fija un precio mayor al precio de competencia perfecta.</div>
+  <ol class="steps">
+    <li>Halla el equilibrio de <strong>monopolio</strong>: IMg = CMg → Q<sub>m</sub>, P<sub>m</sub>.</li>
+    <li>Halla el equilibrio de <strong>competencia</strong>: P = CMg (demanda = CMg) → Q<sub>c</sub>, P<sub>c</sub>.</li>
+    <li>Calcula el CMg en Q<sub>m</sub>.</li>
+    <li>PIE = área del triángulo entre la demanda y el CMg, de Q<sub>m</sub> a Q<sub>c</sub>: <div class="eq">PIE = <span class="f"><span>(Q<sub>c</sub> − Q<sub>m</sub>) · (P<sub>m</sub> − CMg(Q<sub>m</sub>))</span><span>2</span></span></div></li>
+  </ol>
+  <div class="note"><strong>Atención con la altura del triángulo.</strong> Es P<sub>m</sub> menos el <strong>CMg en Q<sub>m</sub></strong>, no menos el CTP. En una resolución en Excel de la práctica final se usó el CTP (20,25) y salió PIE = 119,5; con el CMg (60) el resultado correcto es <strong>40</strong> (ver el caso 3).</div>
+</section>
+
+<section id="casos">
+  <h2>Casos resueltos</h2>
+  <div class="prob">
+    <h4>Caso 1 · Venta de chips: CT = 100 + 4Q²; P = 50 − Q</h4>
+    <p>a) Cantidad óptima. b) Beneficio o pérdida. c) Excedente del consumidor. d) Pérdida irrecuperable.</p>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li>IT = 50Q − Q² → IMg = 50 − 2Q. &nbsp; CMg = dCT/dQ = 8Q.</li>
+        <li>IMg = CMg: 50 − 2Q = 8Q → <strong>Q* = 5</strong>; P* = 50 − 5 = <strong>45</strong>.</li>
+        <li>IT = 45 × 5 = 225; CT = 100 + 4(25) = 200 → <span class="ans">Beneficio = 25 dólares</span>.</li>
+        <li>EC = (50 − 45) × 5 / 2 = <span class="ans">12,5</span>.</li>
+        <li>Competencia: 50 − Q = 8Q → Q<sub>c</sub> = 5,56; CMg(5) = 40. PIE = (5,56 − 5)(45 − 40)/2 = <span class="ans">1,39</span>.</li>
+      </ol>
+      <div id="gChips"></div>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Caso 2 · Software de auditoría tributaria: P = 140 − 2Q; CMg = 20 + 2Q</h4>
+    <div class="viz" data-fig='{"t":"mono","a":140,"b":2,"c":1,"d":20}'></div>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li>IT = 140Q − 2Q² → IMg = 140 − 4Q.</li>
+        <li>140 − 4Q = 20 + 2Q → 120 = 6Q → <strong>Q<sub>m</sub> = 20</strong>; P<sub>m</sub> = 140 − 40 = <strong>100</strong>.</li>
+        <li>Competencia: 140 − 2Q = 20 + 2Q → <strong>Q<sub>c</sub> = 30</strong>; P<sub>c</sub> = 80.</li>
+        <li>CMg(20) = 60. PIE = (30 − 20)(100 − 60)/2 = <span class="ans">200</span>.</li>
+      </ol>
+      <p>Es el gráfico de la portada de este tema.</p>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Caso 3 · Práctica final y semana 13–14: CT = 2Q² − 20Q + 5; Q = 100 − P</h4>
+    <div class="viz" data-fig='{"t":"mono","a":100,"b":1,"c":2,"d":-20}'></div>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li>CMg = 4Q − 20. &nbsp; P = 100 − Q → IT = 100Q − Q² → IMg = 100 − 2Q.</li>
+        <li>IMg = CMg: 100 − 2Q = 4Q − 20 → <strong>Q* = 20</strong>; P* = 100 − 20 = <strong>80</strong>.</li>
+        <li>IT = 80 × 20 = 1 600; CT = 2(400) − 20(20) + 5 = 405 → <span class="ans">Beneficio = 1 195</span>.</li>
+        <li>Puntos del gráfico: P = 80 (precio), CMg(20) = 60, CTP(20) = 2(20) − 20 + 5/20 = 20,25.</li>
+        <li>EC = (100 − 80) × 20 / 2 = <strong>200</strong>.</li>
+        <li>Competencia: 100 − Q = 4Q − 20 → Q<sub>c</sub> = 24. PIE = (24 − 20)(80 − 60)/2 = <span class="ans">40</span>.</li>
+      </ol>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Caso 4 · Semana 13–14: CMg = 10 + Q; P = 100 − Q</h4>
+    <div class="viz" data-fig='{"t":"mono","a":100,"b":1,"c":0.5,"d":10}'></div>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <p>IMg = 100 − 2Q = 10 + Q → <strong>Q = 30</strong>; P = <strong>70</strong>. Como P (70) &gt; CMg(30) = 40, la empresa gana con cada unidad vendida por encima de su costo marginal.</p>
+      <p>Para el beneficio hace falta el costo total. Si no hay costo fijo, CT = 10Q + 0,5Q² = 300 + 450 = 750 e IT = 70 × 30 = 2 100: <span class="ans">beneficio económico de 1 350</span>. Con un costo fijo CF, el beneficio sería 1 350 − CF.</p>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Caso 5 · Semana 13–14: gráfico con P = 500 − Q, IMg = 500 − 2Q y CMg = 100</h4>
+    <div class="viz" data-fig='{"t":"mono","a":500,"b":1,"c":0,"d":100}'></div>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <ul>
+        <li>Monopolio: 500 − 2Q = 100 → Q<sub>m</sub> = 200; P<sub>m</sub> = 300.</li>
+        <li>Competencia: 500 − Q = 100 → Q<sub>c</sub> = 400; P<sub>c</sub> = 100.</li>
+        <li><span class="ans">PIE = (400 − 200)(300 − 100)/2 = 20 000</span></li>
+        <li><span class="ans">EC = (500 − 300) × 200 / 2 = 20 000</span></li>
+        <li><span class="ans">Beneficio = (300 − 100) × 200 = 40 000</span> (con costo medio constante igual a 100 y sin costo fijo).</li>
+      </ul>
+    </div></details>
+  </div>
+</section>
+
+<section id="comp">
+  <h2>Competencia monopolística</h2>
+  <p>Está entre la competencia perfecta y el monopolio: <strong>muchas empresas</strong> que venden <strong>productos diferenciados</strong> (marca, calidad, ubicación, servicio). Cada una tiene una pequeña curva de demanda con pendiente negativa, así que se comporta como un pequeño monopolista: produce donde <strong>IMg = CMg</strong> y cobra el precio de su demanda.</p>
+  <ul>
+    <li><strong>Corto plazo:</strong> puede tener beneficio económico, igual que un monopolio.</li>
+    <li><strong>Largo plazo:</strong> como la entrada es libre, llegan competidores con productos parecidos, la demanda de cada empresa se reduce y el beneficio económico tiende a cero (P = CTP).</li>
+  </ul>
+</section>
+
+<section id="lab">
+  <div class="lab">
+    <h3>Calculadora del monopolista</h3>
+    <p>Demanda inversa P = a − b·Q y costo total CT = c·Q² + d·Q + CF (entonces CMg = 2c·Q + d).</p>
+    <div class="ctrls">
+      <label for="me">Ejemplo<select id="me">
+        <option value="140,2,1,20,0">Software: P = 140 − 2Q; CMg = 20 + 2Q</option>
+        <option value="50,1,4,0,100">Chips: P = 50 − Q; CT = 100 + 4Q²</option>
+        <option value="100,1,2,-20,5">Final: Q = 100 − P; CT = 2Q² − 20Q + 5</option>
+        <option value="500,1,0,100,0">Semana 14: P = 500 − Q; CMg = 100</option>
+      </select></label>
+      <label for="ma">a<input type="number" id="ma" value="140" step="any"></label>
+      <label for="mb">b<input type="number" id="mb" value="2" step="any"></label>
+      <label for="mc">c (Q²)<input type="number" id="mc" value="1" step="any"></label>
+      <label for="md">d (Q)<input type="number" id="md" value="20" step="any"></label>
+      <label for="mf">CF<input type="number" id="mf" value="0" step="any"></label>
+    </div>
+    <div class="kpis" id="mk"></div>
+    <div id="mG"></div>
+    <p class="out" id="mOut"></p>
+  </div>
+</section>
+
+<section id="resumen">
+  <h2>Resumen del tema</h2>
+  <ol class="steps">
+    <li>El monopolio es el único productor de un bien sin sustitutos cercanos, protegido por barreras de entrada.</li>
+    <li>Maximiza su beneficio donde IMg = CMg y cobra el precio que indica la demanda en esa cantidad.</li>
+    <li>Discriminar precios aumenta el ingreso del monopolista y reduce el excedente del consumidor.</li>
+    <li>El monopolio produce menos y cobra más que la competencia perfecta; la sociedad pierde la PIE.</li>
+  </ol>
+</section>
+</main>
+
+<script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/base.js"></script>
+<script src="../recursos/js/figuras.js"></script>
+<script>
+{
+  const T = 'var(--teal)', R = 'var(--red)', B = 'var(--blue)', O = 'var(--ochre)', f = Graf.fmt;
+  function mono(id, a, b, c, d, opt = {}) {
+    const Qm = (a - d) / (2 * b + 2 * c), Pm = a - b * Qm, Qc = (a - d) / (b + 2 * c), Pc = a - b * Qc, cm = 2 * c * Qm + d;
+    Graf.plot(id, Object.assign({ x: [0, (a / b) * 1.02], y: [0, a * 1.05], alt: 'Monopolio: demanda, ingreso marginal, costo marginal, excedente del consumidor y pérdida irrecuperable',
+      areas: [{ pts: [[0, a], [0, Pm], [Qm, Pm]], c: O, op: .35, lab: 'EC', lx: Qm / 3, ly: Pm + (a - Pm) / 3 }, { pts: [[Qm, Pm], [Qm, cm], [Qc, Pc]], c: 'var(--mut)', op: .4 }],
+      fn: [{ f: q => a - b * q, c: R, lab: 'D', from: 0, to: a / b }, { f: q => a - 2 * b * q, c: B, lab: 'IMg', from: 0, to: a / (2 * b), lpos: 'end', ldx: 4 }, { f: q => 2 * c * q + d, c: T, lab: 'CMg', from: 0, to: a / b }],
+      pts: [{ x: Qm, y: Pm, lab: `Monopolio (${f(Qm)}; ${f(Pm)})`, guide: true }, { x: Qc, y: Pc, lab: `Competencia (${f(Qc)}; ${f(Pc)})`, guide: true, dy: -10 }, { x: Qm, y: cm, r: 4, lab: 'CMg = ' + f(cm), dy: 16 }],
+      texts: [{ x: Qm + (Qc - Qm) * 0.45, y: (Pm + cm + Pc) / 3, t: 'PIE', b: true }] }, opt));
+    return { Qm, Pm, Qc, Pc, cm };
+  }
+  mono('heroG', 140, 2, 1, 20);
+  mono('gChips', 50, 1, 4, 0, { y: [30, 52], x: [0, 8] });
+  Graf.plot('gDis', { x: [0, 100], y: [0, 105], h: 300, alt: 'Discriminación de precios en tres tramos',
+    areas: [{ pts: [[0, 100], [0, 80], [20, 80]], c: O, op: .5 }, { pts: [[20, 80], [20, 60], [40, 60]], c: O, op: .5 }, { pts: [[40, 60], [40, 40], [60, 40]], c: O, op: .5, lab: 'EC = 600', lx: 62, ly: 62 },
+      { pts: [[0, 0], [0, 80], [20, 80], [20, 60], [40, 60], [40, 40], [60, 40], [60, 0]], c: T, op: .15, lab: 'IT = 3 600', lx: 30, ly: 25 }],
+    fn: [{ f: q => 100 - q, c: R, lab: 'd', from: 0, to: 100 }], hl: [{ y: 20, c: B, lab: 'CMg = 20', dash: true }] });
+
+  const $ = i => document.getElementById(i);
+  function run() {
+    const a = +$('ma').value, b = +$('mb').value, c = +$('mc').value, d = +$('md').value, F = +$('mf').value;
+    if (!(a > 0 && b > 0) || 2 * b + 2 * c <= 0 || a <= d) { $('mOut').textContent = 'Revisa los datos: la demanda debe tener a > 0, b > 0 y estar por encima del CMg al inicio.'; return; }
+    const r = mono('mG', a, b, c, d);
+    const IT = r.Pm * r.Qm, CT = c * r.Qm ** 2 + d * r.Qm + F, B2 = IT - CT, EC = (a - r.Pm) * r.Qm / 2, PIE = (r.Qc - r.Qm) * (r.Pm - r.cm) / 2;
+    $('mk').innerHTML = [['Q monopolio', f(r.Qm)], ['P monopolio', f(r.Pm)], ['Beneficio', f(B2)], ['Excedente del consumidor', f(EC)], ['Q y P competencia', f(r.Qc) + ' ; ' + f(r.Pc)], ['PIE', f(PIE)]].map(x => `<div class="kpi"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join('');
+    $('mOut').innerHTML = `IMg = ${f(a)} − ${f(2 * b)}Q; CMg = ${f(2 * c)}Q ${d < 0 ? '− ' + f(-d) : '+ ' + f(d)}. IMg = CMg → Q = <b>${f(r.Qm)}</b>; P = ${f(a)} − ${f(b)}(${f(r.Qm)}) = <b>${f(r.Pm)}</b>. IT = ${f(IT)}, CT = ${f(CT)}, beneficio = <b>${f(B2)}</b>. Competencia (P = CMg): Q = ${f(r.Qc)}, P = ${f(r.Pc)}. PIE = (${f(r.Qc)} − ${f(r.Qm)})(${f(r.Pm)} − ${f(r.cm)})/2 = <b>${f(PIE)}</b>.`;
+  }
+  $('me').addEventListener('input', () => { const v = $('me').value.split(','); ['ma', 'mb', 'mc', 'md', 'mf'].forEach((i, k) => $(i).value = v[k]); run(); });
+  ['ma', 'mb', 'mc', 'md', 'mf'].forEach(i => $(i).addEventListener('input', run)); run();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

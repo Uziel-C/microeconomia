@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tema 4 · Mercados, mano invisible y Estado</title>
+<meta name="claude:search" content="Tema de microeconomía sobre el mercado, sus tipos (competencia perfecta, monopolística, oligopolio, monopolio), la mano invisible de Adam Smith, las fallas de mercado, las externalidades y el papel del Estado, con ejemplos peruanos y un ejercicio para clasificar externalidades.">
+<meta name="description" content="Tema de microeconomía sobre el mercado, sus tipos (competencia perfecta, monopolística, oligopolio, monopolio), la mano invisible de Adam Smith, las fallas de mercado, las externalidades y el papel del Estado, con ejemplos peruanos y un ejercicio para clasificar externalidades.">
+<meta name="theme-color" content="#0b5d63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../recursos/css/estilo.css">
+</head>
+<body>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Tema 4 · Semana 4</div>
+      <h1>Los mercados, la mano invisible y el papel del Estado</h1>
+      <p>El mercado reúne a compradores y vendedores y fija los precios. Cuando funciona bien, el interés de cada uno termina beneficiando a todos; cuando falla, el Estado interviene.</p>
+      <p class="goal">Aprenderás qué es un mercado, cómo se clasifican, qué propuso Adam Smith, cuáles son las fallas del mercado y con qué instrumentos actúa el Estado.</p>
+    </div>
+    <div class="fig">
+      <svg viewBox="0 0 560 330" role="img" aria-label="Espectro de estructuras de mercado, de muchas empresas a una sola">
+        <g font-family="Inter,Arial" fill="currentColor">
+          <text x="280" y="28" text-anchor="middle" font-size="15" font-weight="700">Del más competitivo al menos competitivo</text>
+          <defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#0b5d63"/><stop offset="1" stop-color="#b42318"/></linearGradient></defs>
+          <rect x="20" y="48" width="520" height="14" rx="7" fill="url(#gr)"/>
+          <g font-size="13">
+            <rect x="20" y="80" width="122" height="230" rx="10" fill="#e3eeee"/>
+            <text x="81" y="104" text-anchor="middle" font-weight="700" fill="#0b5d63">Competencia</text><text x="81" y="120" text-anchor="middle" font-weight="700" fill="#0b5d63">perfecta</text>
+            <g fill="#0b5d63">
+              <circle cx="40" cy="150" r="7"/><circle cx="60" cy="150" r="7"/><circle cx="80" cy="150" r="7"/><circle cx="100" cy="150" r="7"/><circle cx="120" cy="150" r="7"/>
+              <circle cx="40" cy="170" r="7"/><circle cx="60" cy="170" r="7"/><circle cx="80" cy="170" r="7"/><circle cx="100" cy="170" r="7"/><circle cx="120" cy="170" r="7"/>
+            </g>
+            <text x="81" y="205" text-anchor="middle" fill="#14161a">Muchas empresas</text><text x="81" y="222" text-anchor="middle" fill="#14161a">producto idéntico</text><text x="81" y="239" text-anchor="middle" fill="#14161a">sin poder de precio</text>
+            <rect x="152" y="80" width="122" height="230" rx="10" fill="#e3eeee"/>
+            <text x="213" y="104" text-anchor="middle" font-weight="700" fill="#0b5d63">Competencia</text><text x="213" y="120" text-anchor="middle" font-weight="700" fill="#0b5d63">monopolística</text>
+            <g><rect x="170" y="143" width="14" height="14" fill="#0b5d63"/><circle cx="202" cy="150" r="7" fill="#2f5fa8"/><path d="M222,157 l8,-14 l8,14z" fill="#8a6400"/><rect x="170" y="163" width="14" height="14" fill="#8a6400"/><circle cx="202" cy="170" r="7" fill="#0b5d63"/><path d="M222,177 l8,-14 l8,14z" fill="#2f5fa8"/></g>
+            <text x="213" y="205" text-anchor="middle" fill="#14161a">Muchas empresas</text><text x="213" y="222" text-anchor="middle" fill="#14161a">productos</text><text x="213" y="239" text-anchor="middle" fill="#14161a">diferenciados</text>
+            <rect x="286" y="80" width="122" height="230" rx="10" fill="#fdeceb"/>
+            <text x="347" y="112" text-anchor="middle" font-weight="700" fill="#b42318">Oligopolio</text>
+            <g fill="#b42318"><circle cx="322" cy="160" r="13"/><circle cx="352" cy="160" r="13"/><circle cx="382" cy="160" r="13"/></g>
+            <text x="347" y="205" text-anchor="middle" fill="#14161a">Pocas empresas</text><text x="347" y="222" text-anchor="middle" fill="#14161a">grandes, barreras</text><text x="347" y="239" text-anchor="middle" fill="#14161a">altas, pueden coludir</text>
+            <rect x="418" y="80" width="122" height="230" rx="10" fill="#fdeceb"/>
+            <text x="479" y="112" text-anchor="middle" font-weight="700" fill="#b42318">Monopolio</text>
+            <circle cx="479" cy="160" r="24" fill="#b42318"/>
+            <text x="479" y="205" text-anchor="middle" fill="#14161a">Una empresa</text><text x="479" y="222" text-anchor="middle" fill="#14161a">sin sustitutos</text><text x="479" y="239" text-anchor="middle" fill="#14161a">fija el precio</text>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+<nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
+  <a href="#mercado">El mercado</a><a href="#tipos">Tipos de mercado</a><a href="#smith">Mano invisible</a><a href="#fallas">Fallas del mercado</a><a href="#ext">Externalidades</a><a href="#estado">El Estado</a><a href="#practica">Practica tú</a><a href="#resumen">Resumen</a>
+</div></nav>
+
+<main class="wrap">
+<section id="mercado">
+  <h2>¿Qué es un mercado?</h2>
+  <div class="def"><b>Mercado (Mankiw, 2010).</b> Mercado en el que hay múltiples compradores y vendedores y, por tanto, individualmente ninguno de ellos tiene un impacto significativo en el precio de mercado.</div>
+  <p>Puede ser un lugar <strong>físico</strong> (un mercado de abastos) o <strong>virtual</strong> (una tienda en línea). Su función principal es <strong>determinar el precio</strong> de los bienes.</p>
+  <div class="grid2">
+    <div class="def"><b>Equilibrio de mercado (Samuelson y Nordhaus, 2010).</b> Representa el balance entre todos los compradores y vendedores.</div>
+    <div class="def"><b>Economía de mercado (Mankiw, 2010).</b> Asigna sus recursos mediante las decisiones descentralizadas de numerosos hogares y empresas que interactúan en el mercado. Se mueve por tres fuerzas: <strong>utilidades</strong>, <strong>competencia</strong> y <strong>oferta y demanda</strong>.</div>
+  </div>
+</section>
+
+<section id="tipos">
+  <h2>Tipos de mercado</h2>
+  <div class="grid3">
+    <div class="card"><h3>Competencia perfecta</h3><ul><li>Numerosas pequeñas empresas venden productos <strong>idénticos</strong>.</li><li>Ninguna tiene poder para influir en el precio.</li><li>Muchos competidores.</li><li>Facilidad de entrada y salida.</li></ul><p><a href="tema9.html">Se estudia a fondo en el tema 9 →</a></p></div>
+    <div class="card"><h3>Competencia monopolística</h3><ul><li>Numerosas empresas con productos <strong>diferenciados</strong> (marca, calidad, ubicación).</li><li>Tienen cierto poder para fijar precios gracias a esa diferenciación.</li></ul><p>Ejemplos: restaurantes, peluquerías, marcas de ropa.</p></div>
+    <div class="card"><h3>Oligopolio</h3><ul><li>Dominado por <strong>pocas grandes empresas</strong>.</li><li>Barreras de entrada altas.</li><li>Mayor rentabilidad por la capacidad de <strong>coludir</strong> (ponerse de acuerdo).</li></ul><p>Ejemplo: telefonía móvil, cemento, bancos.</p></div>
+  </div>
+  <p>El extremo opuesto a la competencia perfecta es el <strong>monopolio</strong>: una sola empresa sin sustitutos cercanos. Lo verás en el <a href="tema10.html">tema 10</a>.</p>
+</section>
+
+<section id="smith">
+  <h2>Adam Smith y la mano invisible</h2>
+  <p>En 1776 Adam Smith publicó su investigación sobre la naturaleza y las causas de la riqueza de las naciones. Su idea central:</p>
+  <div class="ok"><strong>La mano invisible.</strong> En un sistema de <strong>libre competencia</strong>, cada persona busca su propio interés, pero el mercado, como guiado por una mano invisible, termina <strong>promoviendo el interés común</strong>. El panadero no hornea pan por bondad, sino para ganar; y así todos tienen pan.</div>
+  <p>Sin embargo, ninguna economía se ajusta por completo al mundo ideal de la mano invisible: todas las economías de mercado tienen imperfecciones (Samuelson y Nordhaus, 2010). Esas imperfecciones son las <strong>fallas del mercado</strong>.</p>
+</section>
+
+<section id="fallas">
+  <h2>Fallas del mercado</h2>
+  <div class="grid3">
+    <div class="card"><h3>Competencia imperfecta</h3><p>Se da cuando un comprador o un vendedor puede afectar el precio de un bien (Mankiw, 2010).</p><p><strong>Caso peruano:</strong> el cártel farmacéutico sancionado por Indecopi por prácticas anticompetitivas (concertar precios).</p></div>
+    <div class="card"><h3>Externalidades</h3><p>Cuando una actividad influye en el bienestar de un tercero al que no se le paga ni se le compensa por ese efecto (Mankiw, 2010).</p></div>
+    <div class="card"><h3>Información imperfecta</h3><p>Cuando una de las partes sabe más que la otra (por ejemplo, el vendedor de un auto usado conoce sus fallas y el comprador no). El mercado deja de asignar bien.</p></div>
+  </div>
+</section>
+
+<section id="ext">
+  <h2>Externalidades positivas y negativas</h2>
+  <div class="grid2">
+    <div class="card"><h3>Externalidad negativa</h3><p>El impacto sobre el tercero es dañino. El mercado tiende a producir <strong>más</strong> de lo que le conviene a la sociedad.</p><ul><li>El humo de las fábricas reduce la calidad del aire y afecta la salud.</li><li>Acumular desperdicios en la vía pública atrae plagas.</li><li>El volumen alto de discotecas afecta el descanso y rendimiento de los vecinos.</li><li>Un relave minero que contamina el río de una comunidad (PC1: <strong>verdadero</strong>).</li></ul></div>
+    <div class="card"><h3>Externalidad positiva</h3><p>El impacto sobre el tercero es beneficioso: una actividad beneficia a personas que no participan en la compra o venta.</p><ul><li>Las innovaciones tecnológicas de una empresa generan conocimiento que otros aprovechan.</li><li>Una población más educada fomenta el desarrollo tecnológico del país.</li><li>Un vecino que arregla su fachada mejora el valor de las casas de al lado.</li></ul></div>
+  </div>
+</section>
+
+<section id="estado">
+  <h2>La participación del Estado</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Función 1: aumentar la eficiencia</h3>
+      <p>El Estado aumenta la eficiencia cuando <strong>promueve la competencia</strong>, <strong>reduce externalidades</strong> como la contaminación y <strong>provee bienes públicos</strong>.</p>
+      <p><strong>Instrumentos:</strong></p>
+      <ul>
+        <li><strong>Marco jurídico (leyes):</strong> el causante de la externalidad está obligado por ley a pagar los daños. Ejemplo: el OEFA multó a Repsol con más de 5 millones de soles por el derrame de petróleo.</li>
+        <li><strong>Impuestos sobre las emisiones:</strong> la empresa paga un impuesto igual al daño externo que ocasiona. Ejemplo: el impuesto al consumo de bolsas de plástico (ICBPER), que se eleva cada año desde 2019.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Función 2: estabilizar y hacer crecer la economía</h3>
+      <p>Mediante la <strong>política macroeconómica</strong>:</p>
+      <ul>
+        <li><strong>Política fiscal:</strong> el gobierno usa los impuestos y su poder de gasto.</li>
+        <li><strong>Política monetaria:</strong> se determina la oferta de dinero y las tasas de interés, que influyen en la inversión en bienes de capital (en el Perú, a cargo del BCRP).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="practica">
+  <div class="lab">
+    <h3>Practica tú: ¿externalidad positiva o negativa?</h3>
+    <div id="ex"></div>
+    <p class="out" id="exOut">Aciertos: 0 de 0</p>
+  </div>
+</section>
+
+<section id="resumen">
+  <h2>Resumen del tema</h2>
+  <ol class="steps">
+    <li>Un mercado es el lugar físico o virtual donde se encuentran compradores y vendedores; individualmente, ninguno determina el precio.</li>
+    <li>Tipos de mercado: competencia perfecta, competencia monopolística y oligopolio (y, en el extremo, el monopolio).</li>
+    <li>Las fallas del mercado son: competencia imperfecta, externalidades e información imperfecta.</li>
+    <li>El Estado mejora la eficiencia cuando promueve la competencia, reduce externalidades y aplica políticas macroeconómicas para el crecimiento.</li>
+  </ol>
+</section>
+</main>
+
+<script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/base.js"></script>
+<script>
+{
+  const it = [
+    ['Una empresa minera vierte relaves en el río de una comunidad.', 0, 'Daña a terceros que no reciben compensación.'],
+    ['Una universidad forma profesionales que luego crean empresas en su región.', 1, 'Beneficia a personas que no pagaron por esa educación.'],
+    ['Un vecino pone música a todo volumen hasta la madrugada.', 0, 'Afecta el descanso de otros sin compensarlos.'],
+    ['Una familia se vacuna contra la influenza.', 1, 'Reduce el contagio de personas que no pagaron la vacuna.'],
+    ['Una fábrica de ladrillos emite humo negro.', 0, 'Reduce la calidad del aire y la salud de los vecinos.'],
+    ['Una empresa de software publica herramientas gratuitas que usan otras empresas.', 1, 'Genera conocimiento aprovechado por terceros.']
+  ];
+  const op = ['Negativa', 'Positiva'], box = document.getElementById('ex'), out = document.getElementById('exOut');
+  let ok = 0, n = 0;
+  box.innerHTML = it.map((x, i) => `<div class="q"><p>${x[0]}</p><div class="opts">${op.map((o, j) => `<button type="button" data-i="${i}" data-j="${j}">${o}</button>`).join('')}</div><div class="why">${x[2]}</div></div>`).join('');
+  box.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return; const q = b.closest('.q'); if (q.classList.contains('done')) return;
+    const i = +b.dataset.i, j = +b.dataset.j; q.classList.add('done'); n++;
+    if (j === it[i][1]) { b.classList.add('right'); ok++; } else { b.classList.add('wrong'); q.querySelector(`[data-j="${it[i][1]}"]`).classList.add('right'); }
+    out.textContent = `Aciertos: ${ok} de ${n}`;
+  });
+}
+</script>
+</body>
+</html>

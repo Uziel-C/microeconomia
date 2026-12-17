@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tema 3 · FPP, costo de oportunidad y costo marginal</title>
+<meta name="claude:search" content="Tema de microeconomía sobre la frontera de posibilidades de producción, el costo de oportunidad, el costo marginal y el beneficio marginal, con casos resueltos y un explorador interactivo que clasifica puntos como eficientes, ineficientes o inalcanzables.">
+<meta name="description" content="Tema de microeconomía sobre la frontera de posibilidades de producción, el costo de oportunidad, el costo marginal y el beneficio marginal, con casos resueltos y un explorador interactivo que clasifica puntos como eficientes, ineficientes o inalcanzables.">
+<meta name="theme-color" content="#0b5d63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../recursos/css/estilo.css">
+</head>
+<body>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Tema 3 · Semana 3 (y repaso de la semana 4)</div>
+      <h1>Frontera de posibilidades, costo de oportunidad y lo marginal</h1>
+      <p>Con recursos limitados no se puede producir todo. La frontera de posibilidades de producción (FPP) dibuja ese límite, y su pendiente nos dice cuánto cuesta realmente producir una unidad más.</p>
+      <p class="goal">Aprenderás a construir una FPP, a reconocer puntos eficientes, ineficientes e inalcanzables, a calcular el costo de oportunidad y a encontrar la cantidad eficiente donde el beneficio marginal iguala al costo marginal.</p>
+    </div>
+    <div class="fig"><div id="heroG"></div></div>
+  </div>
+</section>
+<nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
+  <a href="#fpp">FPP</a><a href="#puntos">Tipos de puntos</a><a href="#despl">Desplazamientos</a><a href="#co">Costo de oportunidad</a><a href="#cmg">Costo marginal</a><a href="#bmg">Beneficio marginal</a><a href="#casos">Casos resueltos</a><a href="#lab">Explorador</a><a href="#resumen">Resumen</a>
+</div></nav>
+
+<main class="wrap">
+<section id="fpp">
+  <h2>La frontera de posibilidades de producción</h2>
+  <div class="def"><b>FPP (Parkin, 2018).</b> Es el límite entre las combinaciones de bienes y servicios que se pueden producir y las que no.</div>
+  <p>Se construye bajo tres condiciones:</p>
+  <ul>
+    <li>Los recursos se usan con <strong>eficiencia</strong>.</li>
+    <li>Se dan por fijos los <strong>factores de producción y la tecnología</strong> disponibles.</li>
+    <li>Los recursos son <strong>escasos</strong>.</li>
+  </ul>
+  <p>La curva tiene forma cóncava (abombada hacia afuera) porque los recursos no son igual de buenos para producir los dos bienes: a medida que produces más de uno, tienes que sacrificar cada vez más del otro.</p>
+</section>
+
+<section id="puntos">
+  <h2>Tres tipos de puntos</h2>
+  <div class="grid3">
+    <div class="card"><h3>Sobre la curva</h3><p><strong>Eficiente (óptimo).</strong> Se usan todos los recursos. Para producir más de un bien hay que producir menos del otro.</p></div>
+    <div class="card"><h3>Dentro de la curva</h3><p><strong>Ineficiente (punto U).</strong> Hay capacidad productiva, pero hay recursos desempleados o mal usados. Se podría producir más de ambos bienes.</p></div>
+    <div class="card"><h3>Fuera de la curva</h3><p><strong>Inalcanzable (punto T).</strong> Con los recursos y la tecnología actuales, esa combinación no se puede producir.</p></div>
+  </div>
+</section>
+
+<section id="despl">
+  <h2>¿Qué desplaza la FPP hacia afuera?</h2>
+  <div class="grid3">
+    <figure class="card"><div id="d1"></div><figcaption><strong>Cambio tecnológico</strong> que mejora la producción de ambos bienes: toda la curva se expande.</figcaption></figure>
+    <figure class="card"><div id="d2"></div><figcaption><strong>Más capital o mayor productividad</strong> en un solo bien (eje Y): la curva crece solo por ese lado.</figcaption></figure>
+    <figure class="card"><div id="d3"></div><figcaption><strong>Más fuerza laboral o su productividad</strong> en el otro bien (eje X): crece por el lado horizontal.</figcaption></figure>
+  </div>
+  <div class="note"><strong>En la PC1:</strong> «La apertura de tecnología no genera un desplazamiento de la curva de FPP» es <strong>falso</strong>. La tecnología sí desplaza la FPP hacia afuera.</div>
+</section>
+
+<section id="co">
+  <h2>Costo de oportunidad</h2>
+  <div class="def"><b>Costo de oportunidad (Pindyck y Rubinfeld, 2020).</b> Es el costo que se pierde por no destinar los recursos de la empresa al mejor uso alternativo.</div>
+  <p><strong>Ejemplo de clase.</strong> Una empresa tiene un edificio con sus oficinas y salones de eventos. Este mes decidió cederlo a un evento corporativo institucional. ¿Cuál es su costo de oportunidad? <strong>Haber alquilado el espacio de oficina a otra empresa</strong>: el ingreso que dejó de ganar en su mejor alternativa.</p>
+  <p>En una FPP, el costo de oportunidad de ganar unidades de X es lo que se pierde de Y:</p>
+  <div class="eq">Costo de oportunidad de X = <span class="f"><span>− ΔY (lo que se sacrifica)</span><span>ΔX (lo que se gana)</span></span></div>
+  <div class="ok"><strong>Truco.</strong> El costo de oportunidad siempre se expresa en unidades del <em>otro</em> bien. «Producir 2 espectáculos más cuesta 3 comidas».</div>
+</section>
+
+<section id="cmg">
+  <h2>Costo marginal</h2>
+  <div class="def"><b>Costo marginal (Parkin, 2018).</b> Es el costo de oportunidad de producir una unidad adicional de un bien. Es el incremento en los costos totales que ocasiona una unidad extra de producción.</div>
+  <div class="eq">CMg = <span class="f"><span>ΔCT</span><span>ΔQ</span></span> &nbsp;&nbsp;(en la FPP: &nbsp;CMg = <span class="f"><span>ΔY sacrificado</span><span>ΔX ganado</span></span>)</div>
+  <p>Ejemplo de Parkin: bebidas de cola (millones de latas) y pizzas (millones).</p>
+  <div class="grid2">
+    <div class="tw"><table class="small"><thead><tr><th>Punto</th><th>Pizzas</th><th>Bebidas</th><th>Se sacrifica</th><th>CMg por pizza</th></tr></thead><tbody>
+      <tr><td>A</td><td>0</td><td>15</td><td></td><td></td></tr>
+      <tr><td>B</td><td>1</td><td>14</td><td>1</td><td>1 (en 0,5)</td></tr>
+      <tr><td>C</td><td>2</td><td>12</td><td>2</td><td>2 (en 1,5)</td></tr>
+      <tr><td>D</td><td>3</td><td>9</td><td>3</td><td>3 (en 2,5)</td></tr>
+      <tr><td>E</td><td>4</td><td>5</td><td>4</td><td>4 (en 3,5)</td></tr>
+      <tr><td>F</td><td>5</td><td>0</td><td>5</td><td>5 (en 4,5)</td></tr>
+    </tbody></table></div>
+    <div><div id="gCmg"></div><p style="font-size:14px;color:var(--mut)">El CMg se dibuja en el punto medio de cada tramo (0,5; 1,5; 2,5…). Es <strong>creciente</strong>: cada pizza extra cuesta más bebidas.</p></div>
+  </div>
+</section>
+
+<section id="bmg">
+  <h2>Beneficio marginal y eficiencia en la asignación</h2>
+  <div class="def"><b>Beneficio marginal (Parkin, 2018).</b> Es el beneficio que se obtiene al consumir una unidad más de un bien. Depende de las preferencias. La disposición de una persona a pagar por un bien se basa en ese beneficio marginal (Mankiw, 2004).</div>
+  <p>El beneficio marginal es <strong>decreciente</strong>: mientras más pizzas tienes, menos latas de cola estás dispuesto a ceder por una pizza adicional.</p>
+  <div class="grid2">
+    <div class="tw"><table class="small"><thead><tr><th>Posibilidad</th><th>Pizzas (millones)</th><th>Disposición a pagar (latas por pizza)</th></tr></thead><tbody>
+      <tr><td>A</td><td>0,5</td><td>5</td></tr><tr><td>B</td><td>1,5</td><td>4</td></tr><tr class="mark"><td>C</td><td>2,5</td><td>3</td></tr><tr><td>D</td><td>3,5</td><td>2</td></tr><tr><td>E</td><td>4,5</td><td>1</td></tr>
+    </tbody></table></div>
+    <div><div id="gEf"></div></div>
+  </div>
+  <div class="ok"><strong>Regla de eficiencia.</strong> Se produce la cantidad eficiente cuando <strong>BMg = CMg</strong>. Con 1,5 millones de pizzas el BMg (4) supera al CMg (2): conviene producir más. Con 3,5 millones el CMg (4) supera al BMg (2): se producen demasiadas. El punto eficiente es <strong>2,5 millones de pizzas</strong>, donde ambos valen 3.</div>
+</section>
+
+<section id="casos">
+  <h2>Casos resueltos</h2>
+
+  <div class="prob">
+    <h4>Caso 1 · Empresa con 50 horas de trabajo (entretenimiento y comidas)</h4>
+    <div class="viz" data-fig='{"t":"fpp","pts":[[0,15],[2,14],[4,12],[6,9],[8,5],[10,0]],"xl":"Espectáculos","yl":"Comidas","cmg":true,"mark":[{"x":4,"y":14,"lab":"(4; 14) inalcanzable","c":"r"},{"x":4,"y":9,"lab":"(4; 9) ineficiente","c":"o","dy":18},{"x":6,"y":9,"lab":"D","dx":8}]}'></div>
+    <div class="tw"><table class="small"><thead><tr><th>Trabajo (horas)</th><th>Espectáculos por semana</th><th>Comidas por semana</th><th>Punto</th></tr></thead><tbody>
+      <tr><td>0</td><td>0</td><td>15</td><td>A</td></tr><tr><td>10</td><td>2</td><td>14</td><td>B</td></tr><tr><td>20</td><td>4</td><td>12</td><td>C</td></tr><tr><td>30</td><td>6</td><td>9</td><td>D</td></tr><tr><td>40</td><td>8</td><td>5</td><td>E</td></tr><tr><td>50</td><td>10</td><td>0</td><td>F</td></tr>
+    </tbody></table></div>
+    <p>a) Elaborar la FPP. b) ¿Puede producir 4 espectáculos y 14 comidas? c) Si produce 4 espectáculos y 9 comidas, ¿es eficiente? d) Si produce 4 espectáculos y 12 comidas, ¿cuál es el costo de oportunidad de 2 espectáculos adicionales?</p>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <p><strong>a)</strong> Se grafican los puntos A(0, 15), B(2, 14), C(4, 12), D(6, 9), E(8, 5) y F(10, 0) y se unen: esa curva es la FPP (portada de este tema).</p>
+      <p><strong>b)</strong> Con 4 espectáculos lo máximo son 12 comidas (punto C). El punto (4, 14) está <strong>fuera</strong> de la FPP: <span class="ans">no es alcanzable.</span></p>
+      <p><strong>c)</strong> El punto (4, 9) está <strong>dentro</strong> de la FPP: <span class="ans">la empresa tiene capacidad productiva, pero no es eficiente</span> (podría hacer 12 comidas con esos 4 espectáculos).</p>
+      <p><strong>d)</strong> Pasar de C(4, 12) a D(6, 9): ΔX = +2 espectáculos, ΔY = −3 comidas. <span class="ans">Para producir 2 espectáculos adicionales se sacrifican 3 comidas</span> (1,5 comidas por espectáculo).</p>
+    </div></details>
+  </div>
+
+  <div class="prob">
+    <h4>Caso 2 · País que produce etanol y alimentos</h4>
+    <div class="tw"><table class="small"><thead><tr><th>Etanol (barriles diarios)</th><th>Alimentos (toneladas diarias)</th></tr></thead><tbody>
+      <tr><td>70</td><td>0</td></tr><tr><td>64</td><td>1</td></tr><tr><td>54</td><td>2</td></tr><tr><td>40</td><td>3</td></tr><tr><td>22</td><td>4</td></tr><tr><td>0</td><td>5</td></tr>
+    </tbody></table></div>
+    <p>a) Elaborar la FPP. b) Si produce 40 barriles de etanol, ¿cuántos alimentos para ser eficiente? c) Si aumenta el etanol de 40 a 54 barriles, ¿cuál es el costo de oportunidad?</p>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <p><strong>b)</strong> En la FPP, 40 barriles corresponden a <span class="ans">3 toneladas de alimentos</span>. Producir menos sería ineficiente.</p>
+      <p><strong>c)</strong> De (40; 3) a (54; 2): se ganan 14 barriles y se pierde 1 tonelada. <span class="ans">El costo de oportunidad es 1 tonelada de alimentos</span>, es decir, 1/14 ≈ 0,071 toneladas por barril.</p>
+      <div id="gEta"></div>
+    </div></details>
+  </div>
+
+  <div class="prob">
+    <h4>Caso 3 · Algodón (vestido) y maíz (alimento)</h4>
+    <div class="viz" data-fig='{"t":"fpp","pts":[[0,40],[2,38],[4,34],[6,26],[8,16],[10,0]],"xl":"Algodón","yl":"Maíz","cmg":true,"cap":"Arriba la FPP; abajo el costo de oportunidad por unidad de algodón, que crece."}'></div>
+    <div class="tw"><table class="small"><thead><tr><th>Combinación</th><th>Algodón</th><th>Maíz</th><th>Costo de oportunidad (maíz sacrificado)</th></tr></thead><tbody>
+      <tr><td>A</td><td>0</td><td>40</td><td></td></tr><tr><td>B</td><td>2</td><td>38</td><td>40 − 38 = 2</td></tr><tr><td>C</td><td>4</td><td>34</td><td>38 − 34 = 4</td></tr><tr><td>D</td><td>6</td><td>26</td><td>34 − 26 = 8</td></tr><tr><td>E</td><td>8</td><td>16</td><td>26 − 16 = 10</td></tr><tr><td>F</td><td>10</td><td>0</td><td>16 − 0 = 16</td></tr>
+    </tbody></table></div>
+    <p>Cada 2 unidades extra de algodón cuestan cada vez más maíz (2, 4, 8, 10, 16): primero se siembra algodón en las tierras más aptas para él y al final en las mejores tierras de maíz. Es la <strong>ley del costo de oportunidad creciente</strong>.</p>
+  </div>
+
+  <div class="prob">
+    <h4>Caso 4 · Consultora: declaraciones tributarias (X) y análisis financieros (Y)</h4>
+    <div class="tw"><table class="small"><thead><tr><th>Punto</th><th>Declaraciones (X)</th><th>Análisis (Y)</th><th>Declaraciones adicionales</th><th>Análisis sacrificados</th><th>CMg = ΔY/ΔX</th></tr></thead><tbody>
+      <tr><td>A</td><td>0</td><td>21</td><td></td><td></td><td></td></tr>
+      <tr><td>B</td><td>2</td><td>20</td><td>2</td><td>1</td><td>0,5</td></tr>
+      <tr><td>C</td><td>4</td><td>18</td><td>2</td><td>2</td><td>1,0</td></tr>
+      <tr><td>D</td><td>6</td><td>15</td><td>2</td><td>3</td><td>1,5</td></tr>
+      <tr><td>E</td><td>8</td><td>11</td><td>2</td><td>4</td><td>2,0</td></tr>
+      <tr><td>F</td><td>10</td><td>6</td><td>2</td><td>5</td><td>2,5</td></tr>
+      <tr><td>G</td><td>12</td><td>0</td><td>2</td><td>6</td><td>3,0</td></tr>
+    </tbody></table></div>
+    <p>El costo marginal sube 0,5 análisis por cada nueva declaración. Por ejemplo, en la séptima declaración el CMg es 2,0 análisis financieros.</p>
+    <div id="gCons" class="viz"></div>
+  </div>
+
+  <div class="prob">
+    <h4>Caso 5 · María y sus horas de estudio (repaso de la semana 4)</h4>
+    <div class="viz" data-fig='{"t":"fpp","pts":[[0,100],[250,0]],"xl":"Páginas de sociología","yl":"Páginas de economía","mark":[{"x":100,"y":60,"lab":"100 de sociología → se pierden 40 de economía","guide":true}]}'></div>
+    <p>María puede leer 20 páginas de economía o 50 de sociología en una hora, y dedica 5 horas al día a estudiar. a) Traza su FPP. b) ¿Cuál es su costo de oportunidad de leer 100 páginas de sociología?</p>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <p><strong>a)</strong> Si dedica las 5 horas a economía lee 5 × 20 = <strong>100 páginas</strong>; si las dedica a sociología, 5 × 50 = <strong>250 páginas</strong>. Como cada hora rinde lo mismo, la FPP es una <strong>recta</strong> de (0; 100) a (250; 0).</p>
+      <p><strong>b)</strong> 100 páginas de sociología toman 100 / 50 = 2 horas; en 2 horas leería 2 × 20 = 40 páginas de economía. <span class="ans">Costo de oportunidad: 40 páginas de economía</span> (0,4 páginas de economía por cada página de sociología).</p>
+    </div></details>
+  </div>
+</section>
+
+<section id="lab">
+  <div class="lab">
+    <h3>Explorador de la FPP</h3>
+    <p>Elige un caso y escribe una combinación. El explorador te dice si es eficiente, ineficiente o inalcanzable, y calcula el costo de oportunidad entre dos niveles de X.</p>
+    <div class="ctrls">
+      <label for="fc">Caso<select id="fc">
+        <option value="0">Espectáculos (X) y comidas (Y)</option>
+        <option value="1">Alimentos (X) y etanol (Y)</option>
+        <option value="2">Pescado (X) y arroz (Y)</option>
+        <option value="3">Pizzas (X) y bebidas (Y)</option>
+      </select></label>
+      <label for="fx">X propuesto<input type="number" id="fx" value="4" step="any"></label>
+      <label for="fy">Y propuesto<input type="number" id="fy" value="14" step="any"></label>
+      <label for="fx1">Costo de oportunidad: desde X =<input type="number" id="fx1" value="4" step="any"></label>
+      <label for="fx2">hasta X =<input type="number" id="fx2" value="6" step="any"></label>
+    </div>
+    <div id="fG"></div>
+    <p class="out" id="fOut"></p>
+  </div>
+</section>
+
+<section id="resumen">
+  <h2>Resumen del tema</h2>
+  <ol class="steps">
+    <li>La FPP es el límite entre las combinaciones de bienes y servicios que se pueden producir y las que no.</li>
+    <li>El costo de oportunidad es lo que se pierde por no destinar los recursos al mejor uso alternativo; en la FPP se mide con lo que se sacrifica del otro bien.</li>
+    <li>El costo marginal es el costo de oportunidad de producir una unidad adicional; es creciente.</li>
+    <li>El beneficio marginal es la disposición a pagar por una unidad más; es decreciente. La cantidad eficiente está donde BMg = CMg.</li>
+  </ol>
+</section>
+</main>
+
+<script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/base.js"></script>
+<script src="../recursos/js/figuras.js"></script>
+<script>
+{
+  const T = 'var(--teal)', R = 'var(--red)', B = 'var(--blue)';
+  const esp = [[0, 15], [2, 14], [4, 12], [6, 9], [8, 5], [10, 0]];
+  Graf.plot('heroG', { x: [0, 11], y: [0, 17], xl: 'Espectáculos', yl: 'Comidas', alt: 'FPP de espectáculos y comidas con un punto inalcanzable y uno ineficiente',
+    lines: [{ pts: esp, c: T, dots: true, lab: 'FPP' }],
+    areas: [{ pts: [[0, 0], ...esp], c: T, op: .1 }],
+    pts: [{ x: 4, y: 14, c: R, lab: 'F (4; 14) inalcanzable' }, { x: 4, y: 9, c: 'var(--ochre)', lab: 'U (4; 9) ineficiente', dy: 18 }, { x: 4, y: 12, lab: 'C (4; 12)', dx: -8, anchor: 'end' }] });
+  const arc = (r1, r2) => { const p = []; for (let i = 0; i <= 40; i++) { const t = i / 40 * Math.PI / 2; p.push([r1 * Math.sin(t), r2 * Math.cos(t)]); } return p; };
+  const small = (id, a, b) => Graf.plot(id, { x: [0, 10], y: [0, 10], xl: 'X', yl: 'Y', h: 180, xt: [], yt: [], ml: 20, mr: 14, lines: [{ pts: arc(6, 6), c: 'var(--mut)' }, { pts: arc(a, b), c: T, w: 3 }] });
+  small('d1', 8.5, 8.5); small('d2', 6, 8.7); small('d3', 8.7, 6);
+  Graf.plot('gCmg', { x: [0, 5.5], y: [0, 6], xl: 'Pizzas', yl: 'CMg (latas)', h: 250, xt: [0, 1, 2, 3, 4, 5],
+    lines: [{ pts: [[0.5, 1], [1.5, 2], [2.5, 3], [3.5, 4], [4.5, 5]], c: R, dots: true, lab: 'CMg' }] });
+  Graf.plot('gEf', { x: [0, 5.5], y: [0, 6], xl: 'Pizzas', yl: 'Latas por pizza', h: 260, xt: [0, 1, 1.5, 2.5, 3.5, 5],
+    lines: [{ pts: [[0.5, 1], [1.5, 2], [2.5, 3], [3.5, 4], [4.5, 5]], c: R, lab: 'CMg' }, { pts: [[0.5, 5], [1.5, 4], [2.5, 3], [3.5, 2], [4.5, 1]], c: T, lab: 'BMg' }],
+    pts: [{ x: 2.5, y: 3, lab: 'Eficiente: BMg = CMg', guide: true }] });
+  const eta = [[0, 70], [1, 64], [2, 54], [3, 40], [4, 22], [5, 0]];
+  Graf.plot('gEta', { x: [0, 5.5], y: [0, 75], xl: 'Alimentos (t)', yl: 'Etanol', lines: [{ pts: eta, c: T, dots: true, lab: 'FPP' }],
+    pts: [{ x: 3, y: 40, lab: '(3; 40)' }, { x: 2, y: 54, lab: '(2; 54)' }] });
+  Graf.plot('gCons', { x: [0, 13], y: [0, 23], xl: 'Declaraciones', yl: 'Análisis', h: 260, lines: [{ pts: [[0, 21], [2, 20], [4, 18], [6, 15], [8, 11], [10, 6], [12, 0]], c: T, dots: true, lab: 'FPP' }] });
+
+  const sets = [
+    { d: esp, xl: 'Espectáculos', yl: 'Comidas' },
+    { d: eta, xl: 'Alimentos (t)', yl: 'Etanol (barriles)' },
+    { d: [[0, 1000], [300, 800], [500, 600], [600, 400], [650, 200], [675, 0]], xl: 'Pescado (kg)', yl: 'Arroz (kg)' },
+    { d: [[0, 15], [1, 14], [2, 12], [3, 9], [4, 5], [5, 0]], xl: 'Pizzas', yl: 'Bebidas' }
+  ];
+  const $ = i => document.getElementById(i), f = Graf.fmt;
+  const yAt = (d, x) => { if (x < d[0][0] || x > d[d.length - 1][0]) return NaN; for (let k = 1; k < d.length; k++) if (x <= d[k][0]) { const [a, b] = [d[k - 1], d[k]]; return a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]); } };
+  let last = -1;
+  function run() {
+    const s = sets[+$('fc').value];
+    if (last !== +$('fc').value) { last = +$('fc').value; const d = s.d; $('fx').value = d[2][0]; $('fy').value = d[1][1]; $('fx1').value = d[2][0]; $('fx2').value = d[3][0]; }
+    const x = +$('fx').value, y = +$('fy').value, ym = yAt(s.d, x);
+    let msg;
+    if (isNaN(ym) || x < 0 || y < 0) msg = 'Ese valor de X está fuera del rango de la frontera.';
+    else if (Math.abs(y - ym) < 1e-9 * Math.max(1, ym)) msg = `<b>Eficiente:</b> el punto (${f(x)}; ${f(y)}) está sobre la FPP.`;
+    else if (y < ym) msg = `<b>Ineficiente:</b> con X = ${f(x)} se podrían producir hasta ${f(ym)} de Y. Sobran recursos.`;
+    else msg = `<b>Inalcanzable:</b> con X = ${f(x)} el máximo de Y es ${f(ym)}. El punto está fuera de la FPP.`;
+    const x1 = +$('fx1').value, x2 = +$('fx2').value, y1 = yAt(s.d, x1), y2 = yAt(s.d, x2);
+    let co = '';
+    if (!isNaN(y1) && !isNaN(y2) && x1 !== x2) co = ` Pasar de X = ${f(x1)} a X = ${f(x2)} cambia Y de ${f(y1)} a ${f(y2)}: el costo de oportunidad es <b>${f(Math.abs(y1 - y2))} de Y</b> por ${f(Math.abs(x2 - x1))} de X, o sea <b>${f(Math.abs((y1 - y2) / (x2 - x1)))} de Y por unidad de X</b>.`;
+    $('fOut').innerHTML = msg + co;
+    const mx = s.d[s.d.length - 1][0], my = s.d[0][1];
+    Graf.plot('fG', { x: [0, mx * 1.1], y: [0, my * 1.15], xl: s.xl, yl: s.yl, lines: [{ pts: s.d, c: T, dots: true, lab: 'FPP' }], areas: [{ pts: [[0, 0], ...s.d], c: T, op: .1 }],
+      pts: [{ x, y, c: R, lab: 'Tu punto', guide: true }] });
+  }
+  ['fc', 'fx', 'fy', 'fx1', 'fx2'].forEach(i => $(i).addEventListener('input', run));
+  run();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

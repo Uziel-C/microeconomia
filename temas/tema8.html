@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tema 8 · Costos y minimización (Lagrange)</title>
+<meta name="claude:search" content="Tema de microeconomía sobre costos explícitos e implícitos, beneficio contable y económico, costos fijos, variables, totales, promedio y marginal, decisión de aceptar pedidos y minimización de costos con el método de Lagrange, con calculadoras de tablas de costos y de combinación óptima de factores.">
+<meta name="description" content="Tema de microeconomía sobre costos explícitos e implícitos, beneficio contable y económico, costos fijos, variables, totales, promedio y marginal, decisión de aceptar pedidos y minimización de costos con el método de Lagrange, con calculadoras de tablas de costos y de combinación óptima de factores.">
+<meta name="theme-color" content="#0b5d63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../recursos/css/estilo.css">
+</head>
+<body>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Tema 8 · Semanas 11 y 12</div>
+      <h1>Costos de la empresa y cómo minimizarlos</h1>
+      <p>Para un contador, el costo es lo que se paga. Para un economista, también cuenta lo que se deja de ganar. Luego veremos cómo se comportan los costos al producir más y cómo elegir la combinación de trabajo y capital más barata.</p>
+      <p class="goal">Aprenderás a separar costos explícitos e implícitos, a completar tablas de CF, CV, CT, CFP, CVP, CTP y CMg, a decidir si aceptar un pedido y a minimizar costos con el método de Lagrange.</p>
+    </div>
+    <div class="fig"><div id="heroG"></div></div>
+  </div>
+</section>
+<nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
+  <a href="#expl">Explícitos e implícitos</a><a href="#tipos">Tipos de costos</a><a href="#rel">Relación CMg y CTP</a><a href="#tabla">Completar tablas</a><a href="#pedido">¿Aceptar un pedido?</a><a href="#lagrange">Lagrange</a><a href="#lab1">Calculadora de costos</a><a href="#lab2">Calculadora de Lagrange</a><a href="#resumen">Resumen</a>
+</div></nav>
+
+<main class="wrap">
+<section id="expl">
+  <h2>Costos explícitos e implícitos</h2>
+  <div class="grid2">
+    <div class="def"><b>Costos explícitos (Mankiw, 2011).</b> Costos de los insumos que requieren que la empresa desembolse dinero: sueldos, insumos, luz, agua.</div>
+    <div class="def"><b>Costos implícitos (Mankiw, 2011).</b> Costos de los insumos que no requieren desembolso: lo que se deja de ganar por usar recursos propios (costo de oportunidad).</div>
+  </div>
+  <div class="eq left">Costo contable = costos explícitos<br>Costo económico = costos explícitos + costos implícitos<br>Beneficio contable = ingresos − costo contable<br>Beneficio económico = ingresos − costo económico</div>
+  <div class="prob">
+    <h4>Caso de clase · El negocio de catering de Daniel</h4>
+    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,4],"y":[0,560000],"xl":" ","yl":"Soles","h":250,"ml":66,"xt":[],"areas":[{"pts":[[0.3,0],[0.3,500000],[1.1,500000],[1.1,0]],"c":"var(--teal)","op":0.5,"lab":"Ingresos 500 000","lx":0.7,"ly":520000},{"pts":[[1.5,0],[1.5,275000],[2.3,275000],[2.3,0]],"c":"var(--blue)","op":0.5,"lab":"Contable 275 000","lx":1.9,"ly":295000},{"pts":[[2.7,0],[2.7,450000],[3.5,450000],[3.5,0]],"c":"var(--red)","op":0.5,"lab":"Económico 450 000","lx":3.1,"ly":470000}]},"cap":"Beneficio contable 225 000; beneficio económico 50 000."}'></div>
+    <p>Ingresos: 500 000; suministros: 150 000; electricidad y agua: 15 000; salarios de empleados: 50 000; salario de Daniel: 60 000. Podría cerrar y alquilar su local por 100 000 al año. Tiene ofertas de trabajo de otra empresa de catering (45 000) y de un restaurante de lujo (75 000), y solo puede tener un trabajo a la vez. a) Costo contable. b) Costo económico. c) Beneficio contable y económico.</p>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li><strong>Costos explícitos:</strong> 150 000 + 15 000 + 50 000 + 60 000 = <strong>275 000</strong>. Ese es el costo contable.</li>
+        <li><strong>Costos implícitos:</strong> el alquiler que deja de cobrar (100 000) y el mejor salario alternativo (75 000; solo se cuenta el más alto porque solo puede tener un trabajo) = <strong>175 000</strong>.</li>
+        <li><strong>Costo económico:</strong> 275 000 + 175 000 = <strong>450 000</strong>.</li>
+        <li><strong>Beneficio contable:</strong> 500 000 − 275 000 = <span class="ans">225 000</span>. <strong>Beneficio económico:</strong> 500 000 − 450 000 = <span class="ans">50 000</span>.</li>
+      </ol>
+      <p>Como el beneficio económico es positivo, a Daniel le conviene seguir con su negocio: gana más que en su mejor alternativa.</p>
+    </div></details>
+  </div>
+</section>
+
+<section id="tipos">
+  <h2>Costos fijos, variables, totales, promedio y marginal</h2>
+  <div class="tw"><table class="stack"><thead><tr><th class="t">Costo</th><th class="t">Definición (Mankiw, 2011)</th><th class="t">Fórmula</th></tr></thead><tbody>
+    <tr><td>Costo fijo (CF)</td><td class="t">No varía con la cantidad producida (alquiler, seguros). Existe aunque Q = 0.</td><td class="t">constante</td></tr>
+    <tr><td>Costo variable (CV)</td><td class="t">Varía con la cantidad producida (materia prima, mano de obra directa).</td><td class="t">CV = w·L, o la parte de CT que lleva Q</td></tr>
+    <tr><td>Costo total (CT)</td><td class="t">Costo de cada nivel de producción (Samuelson y Nordhaus, 2010).</td><td class="t">CT = CF + CV</td></tr>
+    <tr><td>Costo fijo promedio (CFP)</td><td class="t">Costo fijo dividido entre la cantidad producida.</td><td class="t">CFP = CF / Q</td></tr>
+    <tr><td>Costo variable promedio (CVP)</td><td class="t">Costo variable dividido entre la cantidad producida.</td><td class="t">CVP = CV / Q</td></tr>
+    <tr><td>Costo total promedio (CTP)</td><td class="t">Costo total dividido entre la cantidad producida.</td><td class="t">CTP = CT / Q = CFP + CVP</td></tr>
+    <tr><td>Costo marginal (CMg)</td><td class="t">Costo adicional de producir una unidad más.</td><td class="t">CMg = ΔCT / ΔQ = ∂CT/∂Q</td></tr>
+  </tbody></table></div>
+  <div class="ok"><strong>Si te dan una función de costo total</strong>, por ejemplo CT = 4Q³ + 2Q² + Q + 12: el <strong>CF</strong> es el número que no lleva Q (12) y el <strong>CV</strong> es todo lo que lleva Q (4Q³ + 2Q² + Q). Reemplaza Q = 1, 2, 3… para llenar la tabla.</div>
+</section>
+
+<section id="rel">
+  <h2>Cómo se relacionan las curvas</h2>
+  <ul>
+    <li>El <strong>CFP</strong> siempre baja: el mismo costo fijo se reparte entre más unidades.</li>
+    <li>El <strong>CVP</strong> y el <strong>CTP</strong> tienen forma de U. La distancia vertical entre ellos es el CFP, que se achica.</li>
+    <li>El <strong>CMg corta al CVP y al CTP en sus puntos mínimos</strong>. Mientras el CMg está por debajo del CTP, lo jala hacia abajo; cuando lo supera, lo jala hacia arriba.</li>
+    <li>El mínimo del CTP es la <strong>escala eficiente</strong> de la empresa.</li>
+  </ul>
+  <div class="prob">
+    <h4>Tabla de clase · Producción de café (en dólares)</h4>
+    <div class="viz" data-fig='{"t":"costs","q":[1,2,3,4,5,6,7,8,9,10],"cv":[0.3,0.8,1.5,2.4,3.5,4.8,6.3,8,9.9,12],"cf":3}'></div>
+    <div class="tw"><table class="small"><thead><tr><th>Q</th><th>CF</th><th>CV</th><th>CT</th><th>CMg</th><th>CFP</th><th>CVP</th><th>CTP</th></tr></thead><tbody id="cafe"></tbody></table></div>
+    <p>El CTP mínimo (1,30) se alcanza entre 5 y 6 tazas, justo donde el CMg (1,30) lo cruza.</p>
+  </div>
+</section>
+
+<section id="tabla">
+  <h2>Completar tablas de costos</h2>
+  <div class="prob">
+    <h4>Caso de clase · Trabajadores, producción, salario S/ 100 por día y CF = S/ 200</h4>
+    <div class="viz" data-fig='{"t":"costs","q":[20,50,90,120,140,150,155],"cv":[100,200,300,400,500,600,700],"cf":200}'></div>
+    <details class="sol"><summary>Ver la tabla completa</summary><div>
+      <p>CT = 200 + 100·L; CTP = CT / Q; CMg = ΔCT / ΔQ = 100 / ΔQ.</p>
+      <div class="tw"><table class="small"><thead><tr><th>Trabajadores</th><th>Producción</th><th>CT</th><th>CTP</th><th>CMg</th></tr></thead><tbody>
+        <tr><td>0</td><td>0</td><td>200</td><td>–</td><td>–</td></tr>
+        <tr><td>1</td><td>20</td><td>300</td><td>15,00</td><td>5,00</td></tr>
+        <tr><td>2</td><td>50</td><td>400</td><td>8,00</td><td>3,33</td></tr>
+        <tr><td>3</td><td>90</td><td>500</td><td>5,56</td><td>2,50</td></tr>
+        <tr><td>4</td><td>120</td><td>600</td><td>5,00</td><td>3,33</td></tr>
+        <tr><td>5</td><td>140</td><td>700</td><td>5,00</td><td>5,00</td></tr>
+        <tr><td>6</td><td>150</td><td>800</td><td>5,33</td><td>10,00</td></tr>
+        <tr><td>7</td><td>155</td><td>900</td><td>5,81</td><td>20,00</td></tr>
+      </tbody></table></div>
+      <p>Observa que con 5 trabajadores CMg = CTP = 5: es el mínimo del CTP.</p>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Reforzamiento PC2 · CT = 4Q³ + 2Q² + Q + 12</h4>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <p>CF = 12; CV = 4Q³ + 2Q² + Q; CVP = CV/Q = 4Q² + 2Q + 1; CMg = ΔCT/ΔQ.</p>
+      <div class="tw"><table class="small"><thead><tr><th>Q</th><th>CF</th><th>CV</th><th>CT</th><th>CVP</th><th>CMg</th></tr></thead><tbody>
+        <tr><td>0</td><td>12</td><td>0</td><td>12</td><td>–</td><td>–</td></tr>
+        <tr><td>1</td><td>12</td><td>7</td><td>19</td><td>7</td><td>7</td></tr>
+        <tr><td>2</td><td>12</td><td>42</td><td>54</td><td>21</td><td>35</td></tr>
+        <tr><td>3</td><td>12</td><td>129</td><td>141</td><td>43</td><td>87</td></tr>
+        <tr><td>4</td><td>12</td><td>292</td><td>304</td><td>73</td><td>163</td></tr>
+        <tr><td>5</td><td>12</td><td>555</td><td>567</td><td>111</td><td>263</td></tr>
+      </tbody></table></div>
+      <div class="note"><strong>Revisa cada celda.</strong> En la captura de Excel compartida, la fila Q = 2 quedó a medio llenar (se estaba escribiendo la fórmula del CMg en la columna del CVP). Los valores correctos, como en la solución a mano, son CVP = 42/2 = <strong>21</strong> y CMg = 54 − 19 = <strong>35</strong>. En el gráfico, el CF es una recta horizontal en 12, el CV parte del origen y el CT es paralelo al CV pero 12 unidades más arriba.</div>
+      <div id="gCub"></div>
+    </div></details>
+  </div>
+</section>
+
+<section id="pedido">
+  <h2>¿Conviene aceptar un pedido adicional?</h2>
+  <p>La decisión se toma <strong>en el margen</strong>: se compara el precio que ofrecen por la unidad extra con lo que cuesta producirla, es decir, con el <strong>costo marginal</strong>, no con el costo promedio.</p>
+  <ol class="steps">
+    <li>Con el CTP de cada lote, calcula el CT: <span class="v">CT = CTP × Q</span>.</li>
+    <li>El CMg del lote extra es <span class="v">CT(Q+1) − CT(Q)</span>.</li>
+    <li>Si el precio ofrecido ≥ CMg, se acepta: la unidad extra genera ganancia.</li>
+  </ol>
+  <div class="grid2">
+    <div class="prob">
+      <h4>PC2 · Gimnasio ofrece S/ 550 por el lote 302</h4>
+    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,3],"y":[0,600],"xl":" ","yl":"S/","h":210,"xt":[],"areas":[{"pts":[[0.5,0],[0.5,50.89],[1.3,50.89],[1.3,0]],"c":"var(--red)","op":0.5,"lab":"CMg 50,89","lx":0.9,"ly":85},{"pts":[[1.7,0],[1.7,550],[2.5,550],[2.5,0]],"c":"var(--ok)","op":0.5,"lab":"Precio 550","lx":2.1,"ly":575}]}}'></div>
+      <div class="tw"><table class="small"><thead><tr><th>Lote</th><th>CTP</th><th>CT = CTP × lote</th><th>CMg</th></tr></thead><tbody>
+        <tr><td>300</td><td>60,00</td><td>18 000,00</td><td>–</td></tr><tr><td>301</td><td>59,95</td><td>18 044,95</td><td>44,95</td></tr><tr class="mark"><td>302</td><td>59,92</td><td>18 095,84</td><td>50,89</td></tr>
+      </tbody></table></div>
+      <p class="ans">El lote 302 cuesta S/ 50,89 y pagan S/ 550: sí conviene aceptar (ganancia de S/ 499,11).</p>
+    </div>
+    <div class="prob">
+      <h4>Reforzamiento · Memoria RAM a $ 550</h4>
+    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,3],"y":[0,1000],"xl":" ","yl":"$","h":210,"xt":[],"areas":[{"pts":[[0.5,0],[0.5,901],[1.3,901],[1.3,0]],"c":"var(--red)","op":0.5,"lab":"CMg 901","lx":0.9,"ly":940},{"pts":[[1.7,0],[1.7,550],[2.5,550],[2.5,0]],"c":"var(--ok)","op":0.5,"lab":"Precio 550","lx":2.1,"ly":590}]}}'></div>
+      <div class="tw"><table class="small"><thead><tr><th>Memorias</th><th>CTP</th><th>CT</th><th>CMg</th></tr></thead><tbody>
+        <tr><td>600</td><td>300</td><td>180 000</td><td>–</td></tr><tr class="mark"><td>601</td><td>301</td><td>180 901</td><td>901</td></tr>
+      </tbody></table></div>
+      <p class="ans">Producir la memoria 601 cuesta $ 901 y pagan $ 550: no conviene aceptar (perdería $ 351).</p>
+    </div>
+  </div>
+  <div class="note"><strong>Error típico.</strong> Comparar los S/ 550 con el CTP (59,92) da la respuesta correcta por casualidad en el primer caso, pero falla en el segundo: 550 &gt; 300 sugeriría aceptar, y en realidad se pierde dinero. Usa siempre el CMg.</div>
+</section>
+
+<section id="lagrange">
+  <h2>Minimización de costos con el método de Lagrange</h2>
+  <p>La empresa debe producir una cantidad exacta Q̄ (una orden de producción) y quiere gastar lo menos posible en trabajo (L, a un salario w) y capital (K, a una tasa r).</p>
+  <div class="eq left">Función objetivo: &nbsp; Min CT = wL + rK<br>Restricción: &nbsp; Q̄ = f(L, K)<br>Lagrangiana: &nbsp; <span class="box">𝓛 = wL + rK + λ[Q̄ − f(L, K)]</span></div>
+  <ol class="steps">
+    <li>Deriva 𝓛 respecto de L, K y λ, e iguala a cero: (1) ∂𝓛/∂L = w − λ·PMg<sub>L</sub> = 0; (2) ∂𝓛/∂K = r − λ·PMg<sub>K</sub> = 0; (3) ∂𝓛/∂λ = Q̄ − f(L, K) = 0.</li>
+    <li>Despeja λ en (1) y (2) e iguálalos. Llegas a la condición de tangencia: <div class="eq">TMgS = <span class="f"><span>PMg<sub>L</sub></span><span>PMg<sub>K</sub></span></span> = <span class="f"><span>w</span><span>r</span></span></div></li>
+    <li>De ahí obtienes una relación entre L y K (por ejemplo, L = 4K).</li>
+    <li>Reemplaza esa relación en la restricción (3) y despeja K; luego L.</li>
+    <li>Calcula el costo mínimo: CT = wL + rK.</li>
+  </ol>
+  <div class="ok"><strong>Artificio (atajo de clase).</strong> Puedes saltar directo al paso 2: deriva Q respecto de L y de K, iguala PMg<sub>L</sub>/PMg<sub>K</sub> = w/r y sigue. Da el mismo resultado.</div>
+
+  <div class="prob">
+    <h4>Ejemplo 1 · F(L, K) = K·L; w = 10; r = 40; Q = 100</h4>
+    <div class="viz" data-fig='{"t":"lag","A":1,"a":1,"b":1,"w":10,"r":40,"Q":100}'></div>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <div class="eq left">𝓛 = 10L + 40K + λ[100 − KL]<br>(1) ∂𝓛/∂L = 10 − λK = 0 → λ = 10/K<br>(2) ∂𝓛/∂K = 40 − λL = 0 → λ = 40/L<br>(3) ∂𝓛/∂λ = 100 − KL = 0<br>Igualamos (1) y (2): 10/K = 40/L → <strong>L = 4K</strong><br>En (3): 100 = K(4K) = 4K² → <strong>K* = 5</strong> y <strong>L* = 20</strong><br>Costo = 10(20) + 40(5) = <span class="box">400 soles</span></div>
+      <p><strong>Con el artificio:</strong> PMg<sub>L</sub> = K, PMg<sub>K</sub> = L → K/L = 10/40 → L = 4K. Mismo resultado.</p>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Ejemplo 2 · Industrias San Miguel: Q = 2LK²; w = S/ 20; r = S/ 80; Q = 4 000</h4>
+    <div class="viz" data-fig='{"t":"lag","A":2,"a":1,"b":2,"w":20,"r":80,"Q":4000}'></div>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <div class="eq left">𝓛 = 20L + 80K + λ[4 000 − 2LK²]<br>(1) 20 − λ·2K² = 0 → λ = 10/K²<br>(2) 80 − λ·4LK = 0 → λ = 20/(LK)<br>Igualamos: 10/K² = 20/(LK) → 10LK = 20K² → <strong>L = 2K</strong><br>En (3): 4 000 = 2(2K)K² = 4K³ → K³ = 1 000 → <strong>K* = 10</strong>, <strong>L* = 20</strong><br>Costo = 20(20) + 80(10) = <span class="box">1 200 soles</span></div>
+      <p class="ans">El contralor debe aprobar 20 horas-hombre y 10 horas-máquina; el presupuesto mínimo es S/ 1 200.</p>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Ejemplo 3 · Candelabros SAC: Q = 4KL; r = $ 10; w = $ 8; orden de 200</h4>
+    <div class="viz" data-fig='{"t":"lag","A":4,"a":1,"b":1,"w":8,"r":10,"Q":200,"kfix":10,"cap":"Rojo: corto plazo con K fijo en 10 (costo 140). Verde: largo plazo (costo 126,48)."}'></div>
+    <details class="sol"><summary>Ver solución (corto y largo plazo)</summary><div>
+      <p><strong>a) Corto plazo</strong> (capital fijo K = 10): 200 = 4(10)L → <strong>L = 5</strong>. Costo = 8(5) + 10(10) = <span class="ans">$ 140</span>.</p>
+      <p><strong>b) Largo plazo</strong> (todo variable): PMg<sub>L</sub> = 4K, PMg<sub>K</sub> = 4L → 4K/4L = 8/10 → <strong>K = 0,8L</strong>. En la producción: 200 = 4(0,8L)L = 3,2L² → L² = 62,5 → <strong>L = 7,91</strong>; K = 0,8(7,91) = <strong>6,32</strong>. Costo = 8(7,91) + 10(6,32) = <span class="ans">$ 126,48</span>.</p>
+      <p>A largo plazo el costo es menor porque la empresa puede ajustar también el capital. Nunca puede ser mayor que el de corto plazo.</p>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Ejemplo 4 · Repostería: Q = L<sup>0,5</sup>K<sup>0,5</sup>; w = 10; r = 40; pedido de 100 cajas</h4>
+    <div class="viz" data-fig='{"t":"lag","A":1,"a":0.5,"b":0.5,"w":10,"r":40,"Q":100}'></div>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <div class="eq left"><span class="f"><span>PMg<sub>L</sub></span><span>PMg<sub>K</sub></span></span> = <span class="f"><span>0,5L<sup>−0,5</sup>K<sup>0,5</sup></span><span>0,5L<sup>0,5</sup>K<sup>−0,5</sup></span></span> = <span class="f"><span>K</span><span>L</span></span> = <span class="f"><span>10</span><span>40</span></span> → <strong>L = 4K</strong><br>100 = (4K)<sup>0,5</sup>K<sup>0,5</sup> = 2K → <strong>K = 50</strong>, <strong>L = 200</strong><br>Costo = 10(200) + 40(50) = <span class="box">4 000 soles</span></div>
+    </div></details>
+  </div>
+</section>
+
+<section id="lab1">
+  <div class="lab">
+    <h3>Calculadora de tablas de costos</h3>
+    <p>Escribe las cantidades y los costos variables (o los costos totales), separados por comas, y el costo fijo.</p>
+    <div class="ctrls">
+      <label for="kx">Ejemplo<select id="kx">
+        <option value="1,2,3,4,5,6,7|10,20,40,80,160,320,640|200|cv">Fábrica de pintura (CF 200)</option>
+        <option value="10,30,60,80,90|400,800,1200,1600,2000|1200|cv">PC2 · bebidas energéticas</option>
+        <option value="30,70,120,160,190,210,220|500,1000,1500,2000,2500,3000,3500|1000|cv">Semana 11 · problema 1</option>
+        <option value="1,2,3,4,5,6|10,25,45,70,100,135|30|cv">Semana 11 · problema 4</option>
+        <option value="1,2,3,4,5,6,7,8,9,10|0.3,0.8,1.5,2.4,3.5,4.8,6.3,8,9.9,12|3|cv">Clase · café</option>
+      </select></label>
+      <label for="kq" style="grid-column:span 2">Cantidades Q<input type="text" id="kq" style="font:16px var(--sans);padding:9px 10px;border:1px solid var(--rule);border-radius:8px;min-height:44px;background:var(--bg);color:var(--ink)"></label>
+      <label for="kv" style="grid-column:span 2">Costos variables CV<input type="text" id="kv" style="font:16px var(--sans);padding:9px 10px;border:1px solid var(--rule);border-radius:8px;min-height:44px;background:var(--bg);color:var(--ink)"></label>
+      <label for="kf">Costo fijo CF<input type="number" id="kf" step="any"></label>
+    </div>
+    <div class="tw"><table class="small stack" id="kTab"></table></div>
+    <div id="kG"></div>
+    <p class="out" id="kOut"></p>
+  </div>
+</section>
+
+<section id="lab2">
+  <div class="lab">
+    <h3>Calculadora de Lagrange (Q = A·L<sup>a</sup>·K<sup>b</sup>)</h3>
+    <div class="ctrls">
+      <label for="lx">Ejemplo<select id="lx">
+        <option value="1,1,1,10,40,100">Q = KL; w 10; r 40; Q 100</option>
+        <option value="2,1,2,20,80,4000">Q = 2LK²; w 20; r 80; Q 4 000</option>
+        <option value="4,1,1,8,10,200">Q = 4KL; w 8; r 10; Q 200</option>
+        <option value="1,0.5,0.5,10,40,100">Q = L^0,5 K^0,5; w 10; r 40; Q 100</option>
+      </select></label>
+      <label for="lA">A<input type="number" id="lA" value="1" step="any"></label>
+      <label for="la">exponente de L (a)<input type="number" id="la" value="1" step="any"></label>
+      <label for="lb">exponente de K (b)<input type="number" id="lb" value="1" step="any"></label>
+      <label for="lw">salario w<input type="number" id="lw" value="10" step="any"></label>
+      <label for="lr">precio del capital r<input type="number" id="lr" value="40" step="any"></label>
+      <label for="lq">producción Q̄<input type="number" id="lq" value="100" step="any"></label>
+    </div>
+    <div class="kpis" id="lk"></div>
+    <p class="out" id="lOut"></p>
+  </div>
+</section>
+
+<section id="resumen">
+  <h2>Resumen del tema</h2>
+  <ol class="steps">
+    <li>Costo contable = explícitos; costo económico = explícitos + implícitos. El beneficio económico descuenta el costo de oportunidad.</li>
+    <li>CT = CF + CV; los promedios se obtienen dividiendo entre Q; el CMg es ΔCT/ΔQ y corta al CVP y al CTP en sus mínimos.</li>
+    <li>Para aceptar un pedido extra se compara el precio con el costo marginal.</li>
+    <li>Con Lagrange, el costo mínimo se cumple cuando PMg<sub>L</sub>/PMg<sub>K</sub> = w/r y se produce exactamente la cantidad pedida.</li>
+  </ol>
+</section>
+</main>
+
+<script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/base.js"></script>
+<script src="../recursos/js/figuras.js"></script>
+<script>
+{
+  const T = 'var(--teal)', R = 'var(--red)', B = 'var(--blue)', O = 'var(--ochre)', f = Graf.fmt;
+  const cv = [0, 0.3, 0.8, 1.5, 2.4, 3.5, 4.8, 6.3, 8, 9.9, 12], CF = 3;
+  const g2 = Graf.fmt2;
+  document.getElementById('cafe').innerHTML = cv.map((v, q) => `<tr${q === 5 || q === 6 ? ' class="mark"' : ''}><td>${q}</td><td>${g2(CF)}</td><td>${g2(v)}</td><td>${g2(CF + v)}</td><td>${q ? g2(v - cv[q - 1]) : '–'}</td><td>${q ? g2(CF / q) : '–'}</td><td>${q ? g2(v / q) : '–'}</td><td>${q ? g2((CF + v) / q) : '–'}</td></tr>`).join('');
+  const rng = a => a.map((v, q) => [q, v]).slice(1);
+  Graf.plot('heroG', { x: [0, 10.5], y: [0, 3.5], xl: 'Q (tazas)', yl: 'Costos ($)', alt: 'Curvas de costo marginal, costo total promedio, costo variable promedio y costo fijo promedio',
+    lines: [{ pts: rng(cv.map((v, q) => q ? v - cv[q - 1] : 0)).map(p => [p[0] - 0.5, p[1]]), c: R, lab: 'CMg' }, { pts: rng(cv.map((v, q) => q ? (CF + v) / q : 0)), c: T, lab: 'CTP' }, { pts: rng(cv.map((v, q) => q ? v / q : 0)), c: B, lab: 'CVP' }, { pts: rng(cv.map((v, q) => q ? CF / q : 0)), c: O, lab: 'CFP' }],
+    pts: [{ x: 5.5, y: 1.3, lab: 'mínimo del CTP', dy: 20 }] });
+  Graf.plot('gCub', { x: [0, 5.3], y: [0, 600], xl: 'Q', yl: 'Costos', h: 260, lines: [{ pts: [0, 1, 2, 3, 4, 5].map(q => [q, 12]), c: O, lab: 'CF' }, { pts: [0, 1, 2, 3, 4, 5].map(q => [q, 4 * q ** 3 + 2 * q * q + q]), c: B, dots: true, lab: 'CV', lpos: 'end', ldx: -24 }, { pts: [0, 1, 2, 3, 4, 5].map(q => [q, 4 * q ** 3 + 2 * q * q + q + 12]), c: T, dots: true, lab: 'CT', lpos: 'end', ldx: -30, ldy: -2 }] });
+
+  const $ = i => document.getElementById(i);
+  const nums = s => s.split(/[,;\s]+/).filter(Boolean).map(Number);
+  function costs() {
+    const Q = nums($('kq').value), V = nums($('kv').value), F = +$('kf').value;
+    if (!Q.length || Q.length !== V.length || Q.some(isNaN) || V.some(isNaN)) { $('kOut').textContent = 'Debe haber la misma cantidad de valores en Q y en CV.'; return; }
+    const rows = Q.map((q, i) => { const ct = F + V[i], pq = i ? Q[i - 1] : 0, pct = i ? F + V[i - 1] : F; return { q, cv: V[i], ct, cfp: F / q, cvp: V[i] / q, ctp: ct / q, cmg: (ct - pct) / (q - pq) }; });
+    const mn = rows.reduce((a, b) => b.ctp < a.ctp ? b : a);
+    const c2 = Graf.fmt2;
+    $('kTab').innerHTML = '<thead><tr><th>Q</th><th>CF</th><th>CV</th><th>CT</th><th>CFP</th><th>CVP</th><th>CTP</th><th>CMg</th></tr></thead><tbody>' +
+      `<tr><td>0</td><td>${c2(F)}</td><td>0,00</td><td>${c2(F)}</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>` +
+      rows.map(r => `<tr${r === mn ? ' class="mark"' : ''}><td>${f(r.q)}</td><td>${c2(F)}</td><td>${c2(r.cv)}</td><td>${c2(r.ct)}</td><td>${c2(r.cfp)}</td><td>${c2(r.cvp)}</td><td>${c2(r.ctp)}</td><td>${c2(r.cmg)}</td></tr>`).join('') + '</tbody>';
+    $('kOut').innerHTML = `<b>Escala eficiente</b> (CTP mínimo): Q = ${f(mn.q)} con CTP = ${c2(mn.ctp)}. Fórmulas usadas: CT = CF + CV; CFP = CF/Q; CVP = CV/Q; CTP = CT/Q; CMg = ΔCT/ΔQ (calculado entre filas consecutivas, partiendo de Q = 0).`;
+    const ym = Math.max(...rows.map(r => Math.max(r.ctp, r.cmg))) * 1.1;
+    const cap = Math.min(ym, Math.max(...rows.map(r => r.ctp)) * 1.6);
+    Graf.plot('kG', { x: [0, Q[Q.length - 1] * 1.05], y: [0, cap], xl: 'Q', yl: 'Costo por unidad', alt: 'Curvas CTP, CVP, CFP y CMg de la tabla',
+      lines: [{ pts: rows.map(r => [r.q, r.ctp]), c: T, dots: true, lab: 'CTP' }, { pts: rows.map(r => [r.q, r.cvp]), c: B, dots: true, lab: 'CVP' }, { pts: rows.map(r => [r.q, r.cfp]), c: O, dots: true, lab: 'CFP' }, { pts: rows.map(r => [r.q, r.cmg]), c: R, dots: true, lab: 'CMg' }] });
+  }
+  $('kx').addEventListener('input', () => { const [q, v, c] = $('kx').value.split('|'); $('kq').value = q.replace(/,/g, ', '); $('kv').value = v.replace(/,/g, ', '); $('kf').value = c; costs(); });
+  ['kq', 'kv', 'kf'].forEach(i => $(i).addEventListener('input', costs));
+  { const [q, v, c] = $('kx').value.split('|'); $('kq').value = q.replace(/,/g, ', '); $('kv').value = v.replace(/,/g, ', '); $('kf').value = c; costs(); }
+
+  function lag() {
+    const A = +$('lA').value, a = +$('la').value, b = +$('lb').value, w = +$('lw').value, r = +$('lr').value, Q = +$('lq').value;
+    if (!(A > 0 && a > 0 && b > 0 && w > 0 && r > 0 && Q > 0)) { $('lOut').textContent = 'Usa valores positivos.'; return; }
+    const c = (b * w) / (a * r);           // K = c·L
+    const L = Math.pow(Q / (A * Math.pow(c, b)), 1 / (a + b)), K = c * L, C = w * L + r * K;
+    $('lk').innerHTML = [['L* (trabajo)', f(L)], ['K* (capital)', f(K)], ['Costo mínimo', f(C)], ['Relación', 'K = ' + f(c) + '·L']].map(x => `<div class="kpi"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join('');
+    $('lOut').innerHTML = `PMg<sub>L</sub> = ${f(A * a)}·L<sup>${f(a - 1)}</sup>K<sup>${f(b)}</sup>; PMg<sub>K</sub> = ${f(A * b)}·L<sup>${f(a)}</sup>K<sup>${f(b - 1)}</sup>. Condición: PMg<sub>L</sub>/PMg<sub>K</sub> = (${f(a)}/${f(b)})·(K/L) = w/r = ${f(w)}/${f(r)} → <b>K = ${f(c)}·L</b>. Reemplazando en ${f(Q)} = ${f(A)}·L<sup>${f(a)}</sup>·(${f(c)}L)<sup>${f(b)}</sup> se obtiene L = <b>${f(L)}</b>, K = <b>${f(K)}</b> y CT = ${f(w)}(${f(L)}) + ${f(r)}(${f(K)}) = <b>${f(C)}</b>.`;
+  }
+  $('lx').addEventListener('input', () => { const v = $('lx').value.split(','); ['lA', 'la', 'lb', 'lw', 'lr', 'lq'].forEach((i, k) => $(i).value = v[k]); lag(); });
+  ['lA', 'la', 'lb', 'lw', 'lr', 'lq'].forEach(i => $(i).addEventListener('input', lag)); lag();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

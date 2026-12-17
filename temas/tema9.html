@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tema 9 · Competencia perfecta</title>
+<meta name="claude:search" content="Tema de microeconomía sobre el modelo de competencia perfecta: ingreso total, medio y marginal, maximización de beneficios con CMg = IMg = P, beneficio o pérdida, minimización de pérdidas y punto de cierre temporal, con casos resueltos y un simulador de la empresa competitiva.">
+<meta name="description" content="Tema de microeconomía sobre el modelo de competencia perfecta: ingreso total, medio y marginal, maximización de beneficios con CMg = IMg = P, beneficio o pérdida, minimización de pérdidas y punto de cierre temporal, con casos resueltos y un simulador de la empresa competitiva.">
+<meta name="theme-color" content="#0b5d63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../recursos/css/estilo.css">
+</head>
+<body>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Tema 9 · Semana 13</div>
+      <h1>Competencia perfecta: producir hasta que CMg = P</h1>
+      <p>En un mercado con muchísimos vendedores de un producto idéntico, ninguna empresa puede elegir su precio: lo toma del mercado. Lo único que decide es cuánto producir, y la regla es producir hasta que el costo de la última unidad iguale al precio.</p>
+      <p class="goal">Aprenderás a calcular la cantidad que maximiza el beneficio, el beneficio o la pérdida, el costo total promedio y el punto de cierre temporal, en forma gráfica y matemática.</p>
+    </div>
+    <div class="fig"><div id="heroG"></div></div>
+  </div>
+</section>
+<nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
+  <a href="#mercado">Mercado competitivo</a><a href="#ingresos">Ingresos</a><a href="#max">Maximizar beneficios</a><a href="#casos3">Beneficio, cero o pérdida</a><a href="#cierre">Punto de cierre</a><a href="#casos">Casos resueltos</a><a href="#lab">Simulador</a><a href="#resumen">Resumen</a>
+</div></nav>
+
+<main class="wrap">
+<section id="mercado">
+  <h2>El mercado competitivo</h2>
+  <div class="def"><b>Mercado competitivo (Mankiw, 2011).</b> Mercado con muchos compradores y vendedores que intercambian productos idénticos, de tal forma que cada comprador y vendedor es <strong>tomador de precios</strong>.</div>
+  <ul><li>Las empresas pueden entrar y salir libremente del mercado.</li><li>Las empresas no influyen en el precio.</li></ul>
+  <div class="grid2">
+    <div>
+      <div class="def"><b>Empresa (Graue, 2006).</b> Organización que produce bienes y servicios.</div>
+      <div class="def"><b>Industria (Graue, 2006).</b> Conjunto de empresas de un mismo sector o rama.</div>
+      <p>La <strong>industria</strong> (oferta y demanda de todo el mercado) fija el precio, por ejemplo P* = $ 45. Cada <strong>empresa</strong> enfrenta una demanda <strong>horizontal</strong> a ese precio: puede vender todo lo que quiera a $ 45, pero nada a $ 46. Por eso para ella <strong>P = D = IMg</strong>.</p>
+    </div>
+    <div class="grid2" style="gap:10px">
+      <figure class="card"><div id="gInd"></div><figcaption>Industria: se forma el precio.</figcaption></figure>
+      <figure class="card"><div id="gEmp"></div><figcaption>Empresa: toma el precio.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="ingresos">
+  <h2>Ingreso total, medio y marginal</h2>
+  <div class="grid3">
+    <div class="def"><b>Ingreso total.</b> Todas las entradas de dinero que recibe la empresa (Mankiw, 2011). <span class="v">IT = P × Q</span></div>
+    <div class="def"><b>Ingreso medio.</b> Lo que recibe la empresa por unidad vendida. <span class="v">IMe = IT / Q = P</span></div>
+    <div class="def"><b>Ingreso marginal.</b> Cambio en el IT al vender una unidad más. <span class="v">IMg = ΔIT / ΔQ = P</span></div>
+  </div>
+  <div class="tw"><table class="small"><thead><tr><th>Cantidad vendida</th><th>Precio</th><th>Ingreso total</th><th>Ingreso marginal</th></tr></thead><tbody>
+    <tr><td>8</td><td>25</td><td>200</td><td>–</td></tr><tr><td>9</td><td>25</td><td>225</td><td>25</td></tr><tr><td>10</td><td>25</td><td>250</td><td>25</td></tr>
+  </tbody></table></div>
+  <p>En competencia perfecta cada unidad extra se vende al mismo precio, así que el IMg siempre es igual al precio y el IT es una recta que sale del origen.</p>
+</section>
+
+<section id="max">
+  <h2>Maximización de beneficios</h2>
+  <div class="eq">Beneficio = IT − CT &nbsp;&nbsp;&nbsp; se maximiza cuando &nbsp;&nbsp; <span class="box">CMg = IMg = P</span></div>
+  <div class="grid2">
+    <div class="card"><h3>Si IMg &gt; CMg</h3><p>La última unidad aporta más de lo que cuesta. La empresa <strong>aumenta</strong> su producción y con ello sus ingresos y beneficios.</p></div>
+    <div class="card"><h3>Si IMg &lt; CMg</h3><p>La última unidad cuesta más de lo que aporta. La empresa <strong>disminuye</strong> su producción para no perder.</p></div>
+  </div>
+  <div class="prob">
+    <h4>Tabla de clase · Suéteres a $ 25</h4>
+    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,10.5],"y":[0,260],"xl":"Suéteres","yl":"$","h":260,"lines":[{"pts":[[0,0],[1,25],[2,50],[3,75],[4,100],[5,125],[6,150],[7,175],[8,200],[9,225],[10,250]],"c":"var(--blue)","lab":"IT"},{"pts":[[0,22],[1,45],[2,66],[3,85],[4,100],[5,114],[6,126],[7,141],[8,160],[9,183],[10,210]],"c":"var(--red)","dots":true,"lab":"CT","lpos":"end","ldx":-26,"ldy":14}],"vl":[{"x":9,"c":"var(--ok)","dash":true,"lab":"máx. 42"}]},"cap":"El beneficio es la distancia entre IT y CT; es máxima con 9 suéteres."}'></div>
+    <div class="tw"><table class="small"><thead><tr><th>Q</th><th>IT</th><th>CT</th><th>Beneficio = IT − CT</th></tr></thead><tbody id="sue"></tbody></table></div>
+    <p class="ans">El beneficio máximo es $ 42 con 9 suéteres diarios. Ahí el CMg del noveno suéter (183 − 160 = 23) todavía es menor que 25 y el del décimo (210 − 183 = 27) ya es mayor.</p>
+  </div>
+  <h3>Procedimiento matemático</h3>
+  <ol class="steps">
+    <li>Deriva el costo total: <span class="v">CMg = ∂CT/∂Q</span>.</li>
+    <li>Iguala <span class="v">P = CMg</span> y despeja la cantidad óptima Q*.</li>
+    <li>Calcula <span class="v">CTP = CT/Q</span> en Q*.</li>
+    <li>Beneficio = IT − CT = P·Q* − CT(Q*). Equivale a (P − CTP)·Q*.</li>
+    <li>Grafica: la línea horizontal P = IMg, la curva CMg, la curva CTP y el rectángulo de beneficio (o pérdida) entre P y CTP hasta Q*.</li>
+  </ol>
+</section>
+
+<section id="casos3">
+  <h2>Beneficio, beneficio cero o pérdida</h2>
+  <div class="grid3">
+    <figure class="card"><div id="s1"></div><h3>P &gt; CTP</h3><p><strong>Beneficio económico</strong> (π &gt; 0): rectángulo entre P y CTP.</p></figure>
+    <figure class="card"><div id="s2"></div><h3>P = CTP mínimo</h3><p><strong>Beneficio cero</strong>: la empresa cubre todos sus costos, incluido el de oportunidad.</p></figure>
+    <figure class="card"><div id="s3"></div><h3>P &lt; CTP</h3><p><strong>Pérdida económica</strong> (π &lt; 0): el rectángulo queda debajo del CTP.</p></figure>
+  </div>
+</section>
+
+<section id="cierre">
+  <h2>Minimización de pérdidas y punto de cierre temporal</h2>
+  <p>Si hay pérdida, ¿cerrar ya? No necesariamente. Si la empresa cierra, igual paga su costo fijo. Le conviene seguir mientras el precio cubra al menos el <strong>costo variable promedio</strong>.</p>
+  <div class="eq">Pérdida económica = CFT + (CVP − P) × Q</div>
+  <div class="tw"><table class="stack"><thead><tr><th class="t">Situación</th><th class="t">Decisión</th></tr></thead><tbody>
+    <tr><td>P &gt; CTP</td><td class="t">Hay beneficio: sigue operando.</td></tr>
+    <tr><td>CVP ≤ P &lt; CTP</td><td class="t">Hay pérdida, pero menor que el costo fijo: <strong>sigue operando</strong> en el corto plazo.</td></tr>
+    <tr><td>P &lt; CVP mínimo</td><td class="t">Ni siquiera cubre los costos variables: <strong>cierre temporal</strong>.</td></tr>
+  </tbody></table></div>
+  <div class="ok"><strong>Punto de cierre.</strong> Se encuentra en la intersección del CMg con el CVP, que es el <strong>mínimo del CVP</strong>. Para hallarlo: iguala CVP = CMg (o deriva el CVP e iguala a cero) y despeja Q; el precio de cierre es el CVP en ese Q.</div>
+  <figure><div id="gCierre"></div><figcaption>Ejemplo de Parkin: con P = $ 17 la empresa produce 7 suéteres, justo en el mínimo del CVP (punto de cierre). La zona sombreada es la pérdida, igual a su costo fijo.</figcaption></figure>
+</section>
+
+<section id="casos">
+  <h2>Casos resueltos</h2>
+  <div class="prob">
+    <h4>Caso de clase (aula 303) · CT = 100 + 2Q + 0,5Q²; P = 20</h4>
+    <div class="viz" data-fig='{"t":"cp","a":0,"b":0.5,"c":2,"F":100,"P":20}'></div>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li><strong>Cantidad óptima:</strong> CMg = ∂CT/∂Q = 2 + Q. P = CMg → 20 = 2 + Q → <strong>Q* = 18</strong>.</li>
+        <li><strong>CTP:</strong> CTP = 100/Q + 2 + 0,5Q = 100/18 + 2 + 9 = <strong>16,56</strong>.</li>
+        <li><strong>Beneficio:</strong> CT = 100 + 2(18) + 0,5(18)² = 298; IT = 20 × 18 = 360; Beneficio = 360 − 298 = <span class="ans">62</span>.</li>
+      </ol>
+      <p>Gráfico: es el de la portada de este tema. El rectángulo de beneficio mide (20 − 16,56) × 18 = 62.</p>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Práctica final · CT = 2Q² + 40Q + 200; P = 120</h4>
+    <div class="viz" data-fig='{"t":"cp","a":0,"b":2,"c":40,"F":200,"P":120,"cvp":true}'></div>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li>CMg = 4Q + 40 → 120 = 4Q + 40 → <strong>Q* = 20</strong>.</li>
+        <li>CTP = 2Q + 40 + 200/Q = 40 + 40 + 10 = <strong>90</strong>.</li>
+        <li>Beneficio = (120)(20) − [2(400) + 40(20) + 200] = 2 400 − 1 800 = <span class="ans">600</span>.</li>
+        <li>CVP = CV/Q = 2Q + 40 → en Q = 20 vale 80. Como P (120) &gt; CTP (90) &gt; CVP (80): hay beneficio y sigue operando.</li>
+        <li><strong>Punto de cierre:</strong> CVP = CMg → 2Q + 40 = 4Q + 40 → Q = 0 → P<sub>cierre</sub> = 2(0) + 40 = <span class="ans">40</span>. Si el precio cayera por debajo de 40, cerraría.</li>
+      </ol>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Semana 13 y 14 · CT = Q³ − 36Q² + 540Q + 600; P = 300 (también en el sustitutorio)</h4>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li>CMg = 3Q² − 72Q + 540. P = CMg → 3Q² − 72Q + 540 = 300 → Q² − 24Q + 80 = 0 → (Q − 20)(Q − 4) = 0.</li>
+        <li>Hay dos soluciones; se toma la del tramo <strong>creciente</strong> del CMg: <strong>Q* = 20</strong> (en Q = 4 el beneficio sería mínimo).</li>
+        <li>CT(20) = 8 000 − 14 400 + 10 800 + 600 = 5 000. IT = 300 × 20 = 6 000. <span class="ans">Beneficio = 1 000</span>. CTP = 5 000/20 = 250.</li>
+        <li><strong>Punto de cierre:</strong> CVP = Q² − 36Q + 540. Su mínimo: ∂CVP/∂Q = 2Q − 36 = 0 → <strong>Q = 18</strong>; CVP(18) = 324 − 648 + 540 = <strong>216</strong>. Comprueba: CMg(18) = 972 − 1 296 + 540 = 216 = CVP. ✔</li>
+      </ol>
+      <p class="ans">La cantidad de cierre temporal es 18 unidades y el precio de cierre, S/ 216.</p>
+      <div id="gCub"></div>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Semana 13 y 14 · Mercado: Q<sub>d</sub> = 656 − 4P, Q<sub>s</sub> = 10P − 240; empresa: CT = 3Q² + 24Q</h4>
+    <div class="viz" data-fig='{"t":"cp","a":0,"b":3,"c":24,"F":0,"P":64}'></div>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li><strong>Precio del mercado:</strong> 656 − 4P = 10P − 240 → 896 = 14P → <strong>P = 64</strong>; Q<sub>mercado</sub> = 656 − 256 = 400.</li>
+        <li><strong>Empresa:</strong> CMg = 6Q + 24 = 64 → <strong>Q* = 6,67</strong>.</li>
+        <li>CTP = 3Q + 24 = 44. Beneficio = (64 − 44) × 6,67 = <span class="ans">133,33</span>.</li>
+        <li><strong>Excedente del consumidor</strong> (del mercado): la demanda corta el eje de precios en P = 656/4 = 164. EC = (164 − 64) × 400 / 2 = <span class="ans">20 000</span>.</li>
+      </ol>
+    </div></details>
+  </div>
+</section>
+
+<section id="lab">
+  <div class="lab">
+    <h3>Simulador de la empresa competitiva</h3>
+    <p>Para CT = a·Q³ + b·Q² + c·Q + CF. Mueve el precio y mira cómo cambian la cantidad, el beneficio y la decisión de operar o cerrar.</p>
+    <div class="ctrls">
+      <label for="xe">Ejemplo<select id="xe">
+        <option value="0,0.5,2,100,20">Clase: 0,5Q² + 2Q + 100; P = 20</option>
+        <option value="0,2,40,200,120">Final: 2Q² + 40Q + 200; P = 120</option>
+        <option value="1,-36,540,600,300">Q³ − 36Q² + 540Q + 600; P = 300</option>
+      </select></label>
+      <label for="xa">a (Q³)<input type="number" id="xa" value="0" step="any"></label>
+      <label for="xb">b (Q²)<input type="number" id="xb" value="0.5" step="any"></label>
+      <label for="xc">c (Q)<input type="number" id="xc" value="2" step="any"></label>
+      <label for="xf">CF<input type="number" id="xf" value="100" step="any"></label>
+      <label for="xp">Precio P<input type="number" id="xp" value="20" step="any"></label>
+    </div>
+    <div class="kpis" id="xk"></div>
+    <div id="xG"></div>
+    <p class="out" id="xOut"></p>
+  </div>
+</section>
+
+<section id="resumen">
+  <h2>Resumen del tema</h2>
+  <ol class="steps">
+    <li>En competencia perfecta la empresa es precio-aceptante: P = IMe = IMg y su demanda es horizontal.</li>
+    <li>El beneficio se maximiza donde CMg = IMg = P (en el tramo creciente del CMg).</li>
+    <li>Si P &gt; CTP hay beneficio; si P = CTP mínimo, beneficio cero; si P &lt; CTP, pérdida.</li>
+    <li>Con pérdidas sigue operando mientras P ≥ CVP; el punto de cierre es el mínimo del CVP, donde CMg = CVP.</li>
+  </ol>
+</section>
+</main>
+
+<script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/base.js"></script>
+<script src="../recursos/js/figuras.js"></script>
+<script>
+{
+  const T = 'var(--teal)', R = 'var(--red)', B = 'var(--blue)', O = 'var(--ochre)', f = Graf.fmt;
+  Graf.plot('heroG', { x: [0, 32], y: [0, 34], xl: 'Q', yl: 'P, costos', alt: 'Empresa competitiva con P = 20, Q = 18 y beneficio de 62',
+    areas: [{ pts: [[0, 16.56], [18, 16.56], [18, 20], [0, 20]], c: 'var(--ok)', op: .3, lab: 'Beneficio = 62', lx: 9, ly: 17.7 }],
+    hl: [{ y: 20, c: B, lab: 'P = IMg = 20' }],
+    fn: [{ f: q => 2 + q, c: R, lab: 'CMg', from: 0, to: 31 }, { f: q => 100 / q + 2 + 0.5 * q, c: T, lab: 'CTP', from: 4, to: 31, lpos: 'start', ldx: 8, ldy: 4 }],
+    pts: [{ x: 18, y: 20, lab: 'Q* = 18', guide: true, anchor: 'end', dx: -8, dy: -10 }, { x: 18, y: 16.56, r: 4, lab: 'CTP = 16,56', dy: 16 }] });
+  Graf.plot('gInd', { x: [0, 10], y: [0, 10], h: 170, xt: [], yt: [], ml: 22, mr: 16, fy: [{ g: p => 10 - p, c: R, lab: 'D' }, { g: p => p, c: B, lab: 'S' }], pts: [{ x: 5, y: 5, lab: 'P*', guide: true }] });
+  Graf.plot('gEmp', { x: [0, 10], y: [0, 10], h: 170, xt: [], yt: [], ml: 22, mr: 16, hl: [{ y: 5, c: B, lab: 'P = D = IMg' }], fn: [{ f: q => 1 + q * 0.9, c: R, lab: 'S' }] });
+  // CT = 0,04Q³ + 0,6Q + 6 → CMg = 0,12Q² + 0,6 corta al CTP en su mínimo (Q ≈ 4,22; CTP ≈ 2,73)
+  const sit = (id, P) => Graf.plot(id, { x: [0, 10], y: [0, 7], h: 190, xt: [], yt: [], ml: 22, mr: 16,
+    fn: [{ f: q => 0.6 + 0.12 * q * q, c: R, lab: 'CMg', from: 0.5, to: 7.5 }, { f: q => 6 / q + 0.6 + 0.04 * q * q, c: T, lab: 'CTP', from: 1.2, to: 9.5 }], hl: [{ y: P, c: B, lab: 'P' }] });
+  sit('s1', 4.6); sit('s2', 2.73); sit('s3', 2.0);
+  // Ejemplo del cierre con CT = Q³ − 14Q² + 66Q + 22: CVP mínimo = 17 en Q = 7 y CTP(7) = 20,14
+  Graf.plot('gCierre', { x: [0, 13], y: [12, 32], xl: 'Suéteres por día', yl: '$', h: 300, alt: 'Punto de cierre en el mínimo del CVP',
+    fn: [{ f: q => 3 * q * q - 28 * q + 66, c: R, lab: 'CMg', from: 4, to: 10.5 }, { f: q => q * q - 14 * q + 66, c: B, lab: 'CVP', from: 2, to: 12 }, { f: q => q * q - 14 * q + 66 + 22 / q, c: T, lab: 'CTP', from: 2.6, to: 12 }],
+    hl: [{ y: 17, c: O, lab: 'IM = P = 17' }], areas: [{ pts: [[0, 17], [7, 17], [7, 20.14], [0, 20.14]], c: R, op: .18, lab: 'pérdida = CF', lx: 3.5, ly: 18.3 }],
+    pts: [{ x: 7, y: 17, lab: 'Punto de cierre', guide: true, dy: 18 }] });
+  const ct = [22, 45, 66, 85, 100, 114, 126, 141, 160, 183, 210];
+  document.getElementById('sue').innerHTML = ct.map((c, q) => `<tr${q === 9 ? ' class="mark"' : ''}><td>${q}</td><td>${25 * q}</td><td>${c}</td><td>${25 * q - c}</td></tr>`).join('');
+  Graf.plot('gCub', { x: [0, 30], y: [0, 600], xl: 'Q', yl: 'S/', h: 280,
+    fn: [{ f: q => 3 * q * q - 72 * q + 540, c: R, lab: 'CMg', from: 1, to: 28 }, { f: q => q * q - 36 * q + 540, c: B, lab: 'CVP', from: 1, to: 29 }, { f: q => q * q - 36 * q + 540 + 600 / q, c: T, lab: 'CTP', from: 2, to: 29 }],
+    hl: [{ y: 300, c: O, lab: 'P = 300' }], pts: [{ x: 20, y: 300, lab: 'Q* = 20', guide: true }, { x: 18, y: 216, lab: 'Cierre (18; 216)', dy: 18, anchor: 'end', dx: -8 }] });
+
+  const $ = i => document.getElementById(i);
+  function sim() {
+    const a = +$('xa').value, b = +$('xb').value, c = +$('xc').value, F = +$('xf').value, P = +$('xp').value;
+    const CT = q => a * q ** 3 + b * q * q + c * q + F, CMg = q => 3 * a * q * q + 2 * b * q + c, CVP = q => a * q * q + b * q + c;
+    let Q;
+    if (a === 0) Q = b > 0 ? (P - c) / (2 * b) : NaN;
+    else { const A = 3 * a, B2 = 2 * b, C = c - P, d = B2 * B2 - 4 * A * C; Q = d >= 0 ? (-B2 + Math.sqrt(d)) / (2 * A) : NaN; }
+    const qs = a > 0 ? Math.max(0, -b / (2 * a)) : 0, ps = CVP(qs);
+    if (!(Q > 0)) { $('xOut').textContent = 'Con estos datos no hay una cantidad positiva donde P = CMg en el tramo creciente.'; $('xk').innerHTML = ''; return; }
+    const ben = P * Q - CT(Q), ctp = CT(Q) / Q, cvp = CVP(Q);
+    const dec = P < ps ? 'cierra temporalmente (P &lt; CVP mínimo)' : ben >= 0 ? 'opera con beneficio' : 'opera con pérdida (cubre el CVP)';
+    $('xk').innerHTML = [['Q* (P = CMg)', f(Q)], ['CTP en Q*', f(ctp)], ['Beneficio', f(ben)], ['Precio de cierre', f(ps) + ' (Q = ' + f(qs) + ')']].map(x => `<div class="kpi"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join('');
+    $('xOut').innerHTML = `CMg = ${f(3 * a)}Q² + ${f(2 * b)}Q + ${f(c)} = ${f(P)} → Q* = <b>${f(Q)}</b>. IT = ${f(P)} × ${f(Q)} = ${f(P * Q)}; CT = ${f(CT(Q))}; beneficio = <b>${f(ben)}</b>. CVP en Q* = ${f(cvp)}. La empresa <b>${dec}</b>.`;
+    const qmax = Math.max(Q * 1.5, qs * 1.5, 5), top = Math.max(P * 1.6, ctp * 1.3);
+    Graf.plot('xG', { x: [0, qmax], y: [0, top], xl: 'Q', yl: 'P, costos', alt: 'Simulación de la empresa competitiva',
+      areas: [{ pts: [[0, ctp], [Q, ctp], [Q, P], [0, P]], c: ben >= 0 ? 'var(--ok)' : R, op: .28, lab: ben >= 0 ? 'beneficio' : 'pérdida', lx: Q / 2, ly: (P + ctp) / 2 }],
+      hl: [{ y: P, c: B, lab: 'P = IMg' }],
+      fn: [{ f: CMg, c: R, lab: 'CMg', from: Math.max(qs * 0.3, qmax * 0.02), to: qmax }, { f: q => CT(q) / q, c: T, lab: 'CTP', from: qmax * 0.06, to: qmax }, { f: CVP, c: O, lab: 'CVP', from: qmax * 0.02, to: qmax }],
+      pts: [{ x: Q, y: P, lab: 'Q*', guide: true }, { x: qs, y: ps, lab: 'cierre', dy: 16 }] });
+  }
+  $('xe').addEventListener('input', () => { const v = $('xe').value.split(','); ['xa', 'xb', 'xc', 'xf', 'xp'].forEach((i, k) => $(i).value = v[k]); sim(); });
+  ['xa', 'xb', 'xc', 'xf', 'xp'].forEach(i => $(i).addEventListener('input', sim)); sim();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

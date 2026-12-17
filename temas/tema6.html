@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tema 6 · Elasticidad de la demanda</title>
+<meta name="claude:search" content="Tema de microeconomía sobre la elasticidad precio, ingreso y cruzada de la demanda con el método del punto medio, la relación con el ingreso total y casos resueltos, más una calculadora de elasticidad que muestra cada paso.">
+<meta name="description" content="Tema de microeconomía sobre la elasticidad precio, ingreso y cruzada de la demanda con el método del punto medio, la relación con el ingreso total y casos resueltos, más una calculadora de elasticidad que muestra cada paso.">
+<meta name="theme-color" content="#0b5d63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../recursos/css/estilo.css">
+</head>
+<body>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Tema 6 · Semana 7</div>
+      <h1>Elasticidad: cuánto reacciona la cantidad</h1>
+      <p>Saber que la cantidad baja cuando sube el precio no basta: una empresa necesita saber <em>cuánto</em> baja. La elasticidad lo mide en porcentajes y dice si subir el precio aumentará o reducirá los ingresos.</p>
+      <p class="goal">Aprenderás a calcular la elasticidad precio, ingreso y cruzada con el método del punto medio, a clasificar la demanda y a predecir qué pasa con el ingreso total.</p>
+    </div>
+    <div class="fig"><div id="heroG"></div></div>
+  </div>
+</section>
+<nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
+  <a href="#def">Definición</a><a href="#tipos">Tipos</a><a href="#formula">Fórmula y punto medio</a><a href="#casosp">Casos: precio</a><a href="#it">Ingreso total</a><a href="#ingreso">Elasticidad ingreso</a><a href="#cruzada">Elasticidad cruzada</a><a href="#lab">Calculadora</a><a href="#resumen">Resumen</a>
+</div></nav>
+
+<main class="wrap">
+<section id="def">
+  <h2>¿Qué es la elasticidad?</h2>
+  <div class="def"><b>Elasticidad (Mankiw, 2006).</b> Medida de la capacidad de respuesta de la cantidad demandada o de la cantidad ofrecida ante un cambio en uno de sus determinantes.</div>
+  <div class="def"><b>Elasticidad precio de la demanda (Mankiw, 2006).</b> Mide qué tanto la cantidad demandada de un bien responde a un cambio en el precio de dicho bien.</div>
+</section>
+
+<section id="tipos">
+  <h2>Tipos de elasticidad precio</h2>
+  <p>Como la ley de la demanda hace que la elasticidad precio salga <strong>negativa</strong>, se clasifica usando su <strong>valor absoluto</strong> |E<sub>p</sub>|.</p>
+  <div class="grid3">
+    <figure class="card"><div id="t1"></div><h3>Elástica: |E<sub>p</sub>| &gt; 1</h3><p>Una variación en el precio provoca un <strong>gran cambio</strong> en la cantidad. Curva más plana. Ejemplo: bienes con muchos sustitutos.</p></figure>
+    <figure class="card"><div id="t2"></div><h3>Inelástica: |E<sub>p</sub>| &lt; 1</h3><p>Una gran variación en el precio provoca un <strong>ligero cambio</strong> en la cantidad. Curva más empinada. Ejemplo: medicinas, sal, gasolina.</p></figure>
+    <figure class="card"><div id="t3"></div><h3>Unitaria: |E<sub>p</sub>| = 1</h3><p>El precio y la cantidad varían en la <strong>misma proporción</strong>.</p></figure>
+  </div>
+  <p>Casos extremos: <strong>perfectamente elástica</strong> (|E<sub>p</sub>| = ∞, curva horizontal, como la que enfrenta una empresa en competencia perfecta) y <strong>perfectamente inelástica</strong> (|E<sub>p</sub>| = 0, curva vertical).</p>
+</section>
+
+<section id="formula">
+  <h2>La fórmula y el método del punto medio</h2>
+  <div class="eq">E<sub>p</sub> = <span class="f"><span>%ΔQ</span><span>%ΔP</span></span> = <span class="f"><span>ΔQ / Q</span><span>ΔP / P</span></span> = <span class="f"><span>ΔQ</span><span>ΔP</span></span> · <span class="f"><span>P</span><span>Q</span></span></div>
+  <p>El problema de la fórmula simple es que da distinto según el punto que tomes como base (subir de 10 a 20 no es el mismo porcentaje que bajar de 20 a 10). Por eso en el curso se usa el <strong>método del punto medio</strong>, que divide entre el promedio:</p>
+  <div class="eq">E<sub>p</sub> = <span class="f"><span>(Q₂ − Q₁) / [(Q₂ + Q₁)/2]</span><span>(P₂ − P₁) / [(P₂ + P₁)/2]</span></span> = <span class="f"><span>(Q₂ − Q₁)·(P₂ + P₁)</span><span>(P₂ − P₁)·(Q₂ + Q₁)</span></span></div>
+  <div class="note"><strong>Indicación del profesor en el parcial: «no se redondea».</strong> Trabaja con al menos tres o cuatro decimales en los porcentajes y en la elasticidad. Si redondeas el %ΔQ y el %ΔP antes de dividir, el resultado cambia y puede cambiar la clasificación.</div>
+</section>
+
+<section id="casosp">
+  <h2>Casos resueltos: elasticidad precio</h2>
+  <div class="prob">
+    <h4>Caso 1 · Dos precios y dos cantidades</h4>
+    <div class="viz" data-fig='{"t":"elas","p":[2,3],"q":[10,5]}'></div>
+    <p>El precio pasa de 3 a 2 soles y la cantidad demandada de 5 a 10 unidades. Determinar el tipo de elasticidad.</p>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <div class="eq left">E<sub>p</sub> = <span class="f"><span>(10 − 5) / [(10 + 5)/2]</span><span>(2 − 3) / [(2 + 3)/2]</span></span> = <span class="f"><span>5 / 7,5</span><span>−1 / 2,5</span></span> = <span class="f"><span>0,6667</span><span>−0,4</span></span> = −1,67</div>
+      <p class="ans">|E<sub>p</sub>| = 1,67 &gt; 1 → demanda elástica.</p>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Caso 2 · A partir de una función de demanda</h4>
+    <div class="viz" data-fig='{"t":"elas","p":[10,20],"q":[60,20],"cap":"Tramo de Qd = 100 − 4P entre P = 10 y P = 20."}'></div>
+    <p>Q<sub>d</sub> = 100 − 4P. Si el precio pasa de 10 a 20 soles, ¿cuál es la elasticidad precio?</p>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <p>P₁ = 10 → Q₁ = 100 − 4(10) = 60. &nbsp; P₂ = 20 → Q₂ = 100 − 4(20) = 20.</p>
+      <div class="eq left">E<sub>p</sub> = <span class="f"><span>(−40) / (80/2)</span><span>(10) / (30/2)</span></span> = <span class="f"><span>−1</span><span>0,6667</span></span> = −1,5</div>
+      <p class="ans">|E<sub>p</sub>| = 1,5 → demanda elástica.</p>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Caso 3 · Libros contables</h4>
+    <div class="viz" data-fig='{"t":"elas","p":[15,18],"q":[1200,900]}'></div>
+    <p>Se venden 1 200 libros al mes a S/ 15. El área contable sube el precio a S/ 18 y la cantidad cae a 900. Determinar la elasticidad.</p>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <div class="eq left">%ΔQ = <span class="f"><span>900 − 1 200</span><span>(900 + 1 200)/2</span></span> = <span class="f"><span>−300</span><span>1 050</span></span> = −0,2857<br>%ΔP = <span class="f"><span>18 − 15</span><span>(18 + 15)/2</span></span> = <span class="f"><span>3</span><span>16,5</span></span> = 0,1818<br>E<sub>p</sub> = −0,2857 / 0,1818 = −1,571</div>
+      <p class="ans">|E<sub>p</sub>| = 1,57 → demanda elástica.</p>
+      <p>Conclusión de negocio: el ingreso total pasa de 15 × 1 200 = S/ 18 000 a 18 × 900 = S/ 16 200. Subir el precio <strong>reduce</strong> los ingresos, justo lo que predice una demanda elástica.</p>
+    </div></details>
+  </div>
+</section>
+
+<section id="it">
+  <h2>Elasticidad e ingreso total (IT = P × Q)</h2>
+  <div class="grid2">
+    <div>
+      <ul>
+        <li>La demanda es <strong>elástica</strong> si una reducción del precio aumenta la cantidad vendida y el ingreso total <strong>se incrementa</strong>.</li>
+        <li>La demanda es <strong>inelástica</strong> si una reducción del precio aumenta la cantidad vendida y el ingreso total <strong>disminuye</strong>.</li>
+        <li>La demanda es <strong>unitaria</strong> si una reducción del precio aumenta la cantidad vendida y el ingreso total <strong>no cambia</strong>.</li>
+      </ul>
+      <div class="tw"><table class="stack"><thead><tr><th class="t">Tipo</th><th class="t">Cambio en el precio</th><th class="t">Efecto en el IT</th></tr></thead><tbody>
+        <tr><td>Elástica (|E<sub>p</sub>| &gt; 1)</td><td class="t">Bajar ↓ / Subir ↑</td><td class="t">Aumenta ↑ / Disminuye ↓</td></tr>
+        <tr><td>Inelástica (|E<sub>p</sub>| &lt; 1)</td><td class="t">Bajar ↓ / Subir ↑</td><td class="t">Disminuye ↓ / Aumenta ↑</td></tr>
+        <tr><td>Unitaria (|E<sub>p</sub>| = 1)</td><td class="t">Bajar o subir</td><td class="t">Se mantiene constante</td></tr>
+      </tbody></table></div>
+    </div>
+    <div><div id="gIT"></div><p style="font-size:14px;color:var(--mut)">Demanda lineal de pizzas (Parkin): en la mitad superior es elástica y en la inferior inelástica. El ingreso total es máximo (312,50) justo en el punto de elasticidad unitaria: P = 12,50 y Q = 25.</p></div>
+  </div>
+  <div class="note"><strong>Pregunta del sustitutorio.</strong> «Si disminuye el precio, se incrementa la cantidad vendida y el ingreso total disminuye; el enunciado hace referencia a…» → una <strong>demanda inelástica</strong>.</div>
+</section>
+
+<section id="ingreso">
+  <h2>Elasticidad ingreso de la demanda</h2>
+  <div class="def"><b>Elasticidad ingreso.</b> Medida de la capacidad de respuesta de la demanda de un bien o servicio ante un cambio en el ingreso.</div>
+  <div class="eq">E<sub>I</sub> = <span class="f"><span>ΔQ / Q</span><span>ΔI / I</span></span> &nbsp;&nbsp;→ punto medio: &nbsp; E<sub>I</sub> = <span class="f"><span>Q₂ − Q₁</span><span>I₂ − I₁</span></span> · <span class="f"><span>I₁ + I₂</span><span>Q₁ + Q₂</span></span></div>
+  <div class="tw"><table class="stack"><thead><tr><th class="t">Valor</th><th class="t">Tipo de bien</th><th class="t">Qué significa</th></tr></thead><tbody>
+    <tr><td>E<sub>I</sub> &gt; 1</td><td class="t">Normal de lujo (elástico al ingreso)</td><td class="t">La cantidad crece más que proporcionalmente al ingreso.</td></tr>
+    <tr><td>0 &lt; E<sub>I</sub> &lt; 1</td><td class="t">Normal necesario</td><td class="t">La cantidad crece, pero menos que el ingreso.</td></tr>
+    <tr><td>E<sub>I</sub> &lt; 0</td><td class="t">Inferior</td><td class="t">Si el ingreso sube, se compra menos.</td></tr>
+  </tbody></table></div>
+  <div class="prob">
+    <h4>Caso 1 · Q<sub>d</sub> = 729 − 35P y Q<sub>s</sub> = 46P</h4>
+    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,560],"y":[0,24],"h":250,"lines":[{"pts":[[729,0],[0,20.83]],"c":"var(--red)","lab":"D (I = 2 000)"},{"pts":[[815,0],[0,23.29]],"c":"var(--red)","dash":true,"lab":"D (I = 7 000)","lpos":"start","ldx":8,"ldy":4},{"pts":[[0,0],[552,12]],"c":"var(--blue)","lab":"S"}],"pts":[{"x":414,"y":9,"lab":"(414; 9)","guide":true,"anchor":"end","dx":-8},{"x":500,"y":9,"lab":"(500; 9)","dy":18}]},"cap":"Al subir el ingreso la demanda se desplaza; a P = 9 se compran 500 en vez de 414."}'></div>
+    <p>Con un ingreso de S/ 2 000 se tiene esa demanda y oferta. Luego el ingreso sube a S/ 7 000, el precio de equilibrio se mantiene y la cantidad demandada sube a 500 unidades.</p>
+    <details class="sol"><summary>Ver solución paso a paso</summary><div>
+      <ol class="steps">
+        <li>Equilibrio inicial: 729 − 35P = 46P → 729 = 81P → <strong>P* = 9</strong>; Q* = 46(9) = <strong>414</strong>.</li>
+        <li>Datos: I₁ = 2 000, I₂ = 7 000, Q₁ = 414, Q₂ = 500.</li>
+        <li><div class="eq left">E<sub>I</sub> = <span class="f"><span>500 − 414</span><span>7 000 − 2 000</span></span> · <span class="f"><span>2 000 + 7 000</span><span>414 + 500</span></span> = <span class="f"><span>86</span><span>5 000</span></span> · <span class="f"><span>9 000</span><span>914</span></span> = 0,169</div></li>
+      </ol>
+      <p class="ans">E<sub>I</sub> = 0,17: positiva y menor que 1 → bien normal necesario (inelástico al ingreso).</p>
+      <p>En el Excel de clase se usó la fórmula simple con base inicial: (86/5 000)·(2 000/414) = 0,083. Da otro número, pero la misma clasificación. El ingreso total pasa de 9 × 414 = S/ 3 726 a 9 × 500 = S/ 4 500.</p>
+    </div></details>
+  </div>
+  <div class="prob">
+    <h4>Caso 2 · Licencias de software de auditoría</h4>
+    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,15000],"y":[0,10],"xl":"Ingreso","yl":"Licencias","h":230,"ml":56,"lines":[{"pts":[[10000,5],[13000,8]],"c":"var(--teal)","dots":true,"lab":"Ei = 1,77"}],"pts":[{"x":10000,"y":5,"lab":"(10 000; 5)","guide":true,"anchor":"end","dx":-8},{"x":13000,"y":8,"lab":"(13 000; 8)","guide":true,"anchor":"end","dx":-8}]}}'></div>
+    <p>Con un ingreso de 10 000 el área de finanzas mantiene 5 licencias. Al subir su ingreso a 13 000, contrata 8. Calcular la elasticidad ingreso.</p>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <div class="eq left">E<sub>I</sub> = <span class="f"><span>8 − 5</span><span>13 000 − 10 000</span></span> · <span class="f"><span>10 000 + 13 000</span><span>5 + 8</span></span> = <span class="f"><span>3</span><span>3 000</span></span> · <span class="f"><span>23 000</span><span>13</span></span> = 1,77</div>
+      <p class="ans">E<sub>I</sub> = 1,77 &gt; 1 → bien normal de lujo: la contratación crece más rápido que el ingreso.</p>
+    </div></details>
+  </div>
+</section>
+
+<section id="cruzada">
+  <h2>Elasticidad precio cruzada</h2>
+  <div class="def"><b>Elasticidad cruzada.</b> Mide el cambio porcentual en la cantidad comprada de X debido a un cambio porcentual en el precio de Y.</div>
+  <div class="eq">e<sub>xy</sub> = <span class="f"><span>ΔQ<sub>x</sub> / Q<sub>x</sub></span><span>ΔP<sub>y</sub> / P<sub>y</sub></span></span> &nbsp;&nbsp;→ punto medio: &nbsp; e<sub>xy</sub> = <span class="f"><span>ΔQ<sub>x</sub></span><span>ΔP<sub>y</sub></span></span> · <span class="f"><span>P<sub>y1</sub> + P<sub>y2</sub></span><span>Q<sub>x1</sub> + Q<sub>x2</sub></span></span></div>
+  <div class="grid3">
+    <div class="card"><h3>e<sub>xy</sub> &gt; 0</h3><p><strong>Sustitutos.</strong> Si sube el precio de Y, se compra más X (café y té).</p></div>
+    <div class="card"><h3>e<sub>xy</sub> &lt; 0</h3><p><strong>Complementarios.</strong> Si sube el precio de Y, se compra menos X (impresora y tinta).</p></div>
+    <div class="card"><h3>e<sub>xy</sub> = 0</h3><p><strong>Independientes.</strong> El precio de Y no afecta a X.</p></div>
+  </div>
+  <div class="prob">
+    <h4>Caso · Café (Y) y té (X)</h4>
+    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,70],"y":[0,60],"xl":"Precio del café","yl":"Cantidad de té","h":230,"lines":[{"pts":[[40,40],[60,50]],"c":"var(--teal)","dots":true,"lab":"sustitutos"}],"pts":[{"x":40,"y":40,"lab":"antes","guide":true},{"x":60,"y":50,"lab":"después","guide":true}]},"cap":"Sube el precio del café y aumenta el consumo de té: pendiente positiva."}'></div>
+    <div class="tw"><table class="small"><thead><tr><th>Bien</th><th>Precio antes (cent./taza)</th><th>Cantidad antes</th><th>Precio después</th><th>Cantidad después</th></tr></thead><tbody>
+      <tr><td>Café (Y)</td><td>40</td><td>50</td><td>60</td><td>30</td></tr>
+      <tr><td>Té (X)</td><td>20</td><td>40</td><td>20</td><td>50</td></tr>
+    </tbody></table></div>
+    <details class="sol"><summary>Ver solución</summary><div>
+      <div class="eq left">Fórmula simple: e<sub>xy</sub> = <span class="f"><span>10</span><span>20</span></span> · <span class="f"><span>40</span><span>40</span></span> = 0,5<br>Punto medio: e<sub>xy</sub> = <span class="f"><span>10</span><span>20</span></span> · <span class="f"><span>40 + 60</span><span>40 + 50</span></span> = 0,56</div>
+      <p class="ans">e<sub>xy</sub> = 0,56 &gt; 0 → café y té son sustitutos.</p>
+      <p>Al subir el precio del café, los consumidores reducen su consumo de café y aumentan la demanda de té.</p>
+    </div></details>
+  </div>
+</section>
+
+<section id="lab">
+  <div class="lab">
+    <h3>Calculadora de elasticidad (método del punto medio)</h3>
+    <div class="ctrls">
+      <label for="et">Tipo<select id="et"><option value="p">Precio de la demanda</option><option value="i">Ingreso</option><option value="c">Cruzada</option></select></label>
+      <label for="e1" id="l1">P₁<input type="number" id="e1" value="15" step="any"></label>
+      <label for="e2" id="l2">P₂<input type="number" id="e2" value="18" step="any"></label>
+      <label for="q1">Q₁<input type="number" id="q1" value="1200" step="any"></label>
+      <label for="q2">Q₂<input type="number" id="q2" value="900" step="any"></label>
+    </div>
+    <div class="kpis" id="ek"></div>
+    <p class="out" id="eOut"></p>
+  </div>
+</section>
+
+<section id="resumen">
+  <h2>Resumen del tema</h2>
+  <ol class="steps">
+    <li>La elasticidad de la demanda mide qué tanto responde la cantidad demandada a un cambio en el precio.</li>
+    <li>Elástica (|E<sub>p</sub>| &gt; 1): un cambio en el precio provoca un gran cambio en la cantidad.</li>
+    <li>Inelástica (|E<sub>p</sub>| &lt; 1): un gran cambio en el precio provoca un ligero cambio en la cantidad.</li>
+    <li>Unitaria (|E<sub>p</sub>| = 1): precio y cantidad varían en la misma proporción. La elasticidad ingreso clasifica bienes normales e inferiores; la cruzada, sustitutos y complementarios.</li>
+  </ol>
+</section>
+</main>
+
+<script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/base.js"></script>
+<script src="../recursos/js/figuras.js"></script>
+<script>
+{
+  const T = 'var(--teal)', R = 'var(--red)', B = 'var(--blue)';
+  Graf.plot('heroG', { x: [0, 52], y: [0, 27], xl: 'Pizzas por hora', yl: 'Precio', alt: 'Demanda lineal: elástica en la parte alta, unitaria en el medio e inelástica abajo',
+    fn: [{ f: q => 25 - 0.5 * q, c: R, from: 0, to: 25, w: 4 }, { f: q => 25 - 0.5 * q, c: B, from: 25, to: 50, w: 4 }],
+    pts: [{ x: 25, y: 12.5, lab: 'Unitaria (25; 12,50)', guide: true }],
+    texts: [{ x: 14, y: 22, t: 'Elástica |Ep| > 1', c: R, b: true, a: 'start' }, { x: 37, y: 9.5, t: 'Inelástica |Ep| < 1', c: B, b: true, a: 'start' }] });
+  const sm = (id, f) => Graf.plot(id, { x: [0, 10], y: [0, 10], h: 170, xt: [], yt: [], ml: 20, mr: 14, fn: [{ f, c: R }] });
+  sm('t1', q => 7 - 0.3 * q); sm('t2', q => 30 - 7 * q); sm('t3', q => 9 - q);
+  Graf.plot('gIT', { x: [0, 52], y: [0, 340], xl: 'Cantidad', yl: 'IT', h: 260, fn: [{ f: q => q * (25 - 0.5 * q), c: T, lab: 'IT', from: 0, to: 50 }], pts: [{ x: 25, y: 312.5, lab: 'IT máximo 312,50', guide: true }] });
+
+  const $ = i => document.getElementById(i), f = Graf.fmt;
+  function lab() {
+    const t = $('et').value;
+    $('l1').firstChild.textContent = t === 'p' ? 'P₁' : t === 'i' ? 'Ingreso I₁' : 'Precio de Y: P₁';
+    $('l2').firstChild.textContent = t === 'p' ? 'P₂' : t === 'i' ? 'Ingreso I₂' : 'Precio de Y: P₂';
+  }
+  function run() {
+    lab();
+    const t = $('et').value, a1 = +$('e1').value, a2 = +$('e2').value, q1 = +$('q1').value, q2 = +$('q2').value;
+    if (a1 === a2 || a1 + a2 === 0 || q1 + q2 === 0) { $('eOut').textContent = 'Los dos valores de la variable no pueden ser iguales.'; $('ek').innerHTML = ''; return; }
+    const pq = (q2 - q1) / ((q1 + q2) / 2), pa = (a2 - a1) / ((a1 + a2) / 2), e = pq / pa;
+    let tipo;
+    if (t === 'p') { const ab = Math.abs(e); tipo = Math.abs(ab - 1) < 1e-9 ? 'demanda unitaria' : ab > 1 ? 'demanda elástica' : 'demanda inelástica'; }
+    else if (t === 'i') tipo = e > 1 ? 'bien normal de lujo' : e > 0 ? 'bien normal necesario' : e < 0 ? 'bien inferior' : 'independiente del ingreso';
+    else tipo = e > 0 ? 'bienes sustitutos' : e < 0 ? 'bienes complementarios' : 'bienes independientes';
+    const f4 = v => (v < 0 ? '−' : '') + Math.abs(v).toFixed(4).replace('.', ',');
+    const k = [['% var. cantidad', f4(pq * 100) + ' %'], ['% var. ' + (t === 'i' ? 'ingreso' : 'precio'), f4(pa * 100) + ' %'], ['Elasticidad', f4(e)], ['Clasificación', tipo]];
+    $('ek').innerHTML = k.map(x => `<div class="kpi"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join('');
+    let it = '';
+    if (t === 'p') it = ` Ingreso total: ${f(a1)} × ${f(q1)} = ${f(a1 * q1)} → ${f(a2)} × ${f(q2)} = ${f(a2 * q2)} (${a2 * q2 > a1 * q1 ? 'aumenta' : a2 * q2 < a1 * q1 ? 'disminuye' : 'no cambia'}).`;
+    $('eOut').innerHTML = `%ΔQ = (${f(q2)} − ${f(q1)}) / ${f((q1 + q2) / 2)} = ${f4(pq)}; %Δ${t === 'i' ? 'I' : 'P'} = (${f(a2)} − ${f(a1)}) / ${f((a1 + a2) / 2)} = ${f4(pa)}; E = ${f4(pq)} / ${f4(pa)} = <b>${f4(e)}</b> → <b>${tipo}</b>.` + it;
+  }
+  ['et', 'e1', 'e2', 'q1', 'q2'].forEach(i => $(i).addEventListener('input', run)); run();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

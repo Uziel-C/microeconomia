@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Autoevaluación</title>
+<meta name="claude:search" content="Cuestionario de autoevaluación de microeconomía con preguntas de opción múltiple y verdadero o falso de todos los temas del curso, con respuesta inmediata, explicación y puntaje.">
+<meta name="description" content="Cuestionario de autoevaluación de microeconomía con preguntas de opción múltiple y verdadero o falso de todos los temas del curso, con respuesta inmediata, explicación y puntaje.">
+<meta name="theme-color" content="#0b5d63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../recursos/css/estilo.css">
+</head>
+<body>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Pon a prueba lo aprendido</div>
+      <h1>Autoevaluación de todo el curso</h1>
+      <p>Más de treinta preguntas al estilo de las prácticas calificadas. Al responder verás si acertaste y por qué. Puedes filtrar por tema y reiniciar cuando quieras.</p>
+      <p class="goal">Si fallas una pregunta, el enlace de la explicación te lleva al tema donde se explica.</p>
+    </div>
+    <div class="fig">
+      <div class="kpis" style="margin:0">
+        <div class="kpi"><small>Preguntas</small><strong id="kT">0</strong></div>
+        <div class="kpi"><small>Respondidas</small><strong id="kR">0</strong></div>
+        <div class="kpi"><small>Aciertos</small><strong id="kA">0</strong></div>
+        <div class="kpi"><small>Nota sobre 20</small><strong id="kN">–</strong></div>
+      </div>
+      <div class="ctrls" style="margin-top:12px">
+        <label for="fil">Tema<select id="fil"><option value="0">Todos los temas</option></select></label>
+      </div>
+      <div class="btns"><button class="btn" type="button" id="reset">Reiniciar</button></div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section><div id="qs"></div></section>
+</main>
+
+<script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/base.js"></script>
+<script>
+{
+  const Q = [
+    [1, 'Las necesidades humanas son…', ['Limitadas e insaciables', 'Ilimitadas e insaciables', 'Limitadas y satisfechas'], 1, 'Son ilimitadas; lo escaso son los recursos.'],
+    [1, 'Vanessa trabaja en Entel y cobra S/ 2 500. ¿En qué mercado ocurre?', ['Mercado de bienes y servicios', 'Mercado de factores de producción', 'Gobierno: transferencias'], 1, 'Vanessa (familia) vende su trabajo; Entel (empresa) lo compra.'],
+    [1, 'Una beca del Estado a una estudiante es…', ['Un impuesto', 'Una transferencia del gobierno a una familia', 'Una compra en el mercado de bienes'], 1, 'El gobierno realiza transferencias: bonos, becas, subsidios, pensiones.'],
+    [2, 'Qd = 200 − 10P y Qs = 20 + 5P. El equilibrio es…', ['P = 12; Q = 80', 'P = 8; Q = 120', 'P = 15; Q = 50'], 0, '200 − 10P = 20 + 5P → 180 = 15P → P = 12; Q = 200 − 120 = 80.'],
+    [2, 'Con Qd = 600 − 30P y Qs = 120 + 30P, si P = 12 hay…', ['Escasez de 120', 'Exceso de oferta de 240', 'Equilibrio'], 1, 'Qd = 240 y Qs = 480: exceso de oferta de 240.'],
+    [2, '«Ceteris paribus» significa…', ['Todo lo demás constante', 'Todo cambia a la vez', 'Precio igual a costo'], 0, 'Se analiza una variable manteniendo fijas las demás.'],
+    [3, 'Un punto dentro de la FPP es…', ['Inalcanzable', 'Eficiente', 'Ineficiente'], 2, 'Hay recursos desempleados: se podría producir más de ambos bienes.'],
+    [3, 'Pasar de (4; 12) a (6; 9) en la FPP de espectáculos y comidas cuesta…', ['3 comidas por 2 espectáculos', '2 comidas por 3 espectáculos', 'Nada'], 0, 'Se ganan 2 espectáculos y se pierden 12 − 9 = 3 comidas.'],
+    [3, 'La cantidad eficiente de un bien se produce cuando…', ['BMg > CMg', 'BMg = CMg', 'CMg = 0'], 1, 'Si BMg > CMg conviene producir más; si es menor, menos.'],
+    [4, 'El humo de una fábrica que afecta la salud de los vecinos es…', ['Externalidad positiva', 'Externalidad negativa', 'Competencia imperfecta'], 1, 'Daña a terceros sin compensarlos.'],
+    [4, 'La «mano invisible» fue planteada por…', ['Adam Smith', 'Alfred Marshall', 'Gregory Mankiw'], 0, 'En «La riqueza de las naciones» (1776).'],
+    [4, 'Un mercado con pocas grandes empresas y barreras altas es…', ['Competencia perfecta', 'Oligopolio', 'Competencia monopolística'], 1, 'En el oligopolio las empresas pueden coludir.'],
+    [5, 'Un cambio en el número de productores genera…', ['Un movimiento a lo largo de la oferta', 'Un desplazamiento de la oferta', 'Un desplazamiento de la demanda'], 1, 'Solo el precio propio causa movimiento; el resto desplaza la curva.'],
+    [5, 'Una mejora tecnológica en la confección de prendas provoca…', ['P ↑ y Q ↓', 'P ↓ y Q ↑', 'P ↑ y Q ↑'], 1, 'La oferta se desplaza a la derecha.'],
+    [5, 'Un estudio muestra que el aceite de oliva es saludable. En ese mercado…', ['Aumenta la oferta', 'Aumenta la demanda: P ↑ y Q ↑', 'Disminuye la demanda'], 1, 'Cambian las preferencias: la demanda se desplaza a la derecha.'],
+    [5, 'U = X·Y, I = 40, Px = 2, Py = 4. La canasta óptima es…', ['X = 10; Y = 5', 'X = 5; Y = 10', 'X = 20; Y = 0'], 0, 'Y/X = 2/4 → X = 2Y; 40 = 4Y + 4Y → Y = 5, X = 10.'],
+    [5, 'En el óptimo del consumidor se cumple…', ['UMgx = UMgy', 'TMS = Px/Py', 'Px = Py'], 1, 'La curva de indiferencia es tangente a la recta de presupuesto.'],
+    [6, 'Si |Ep| = 1,5, la demanda es…', ['Inelástica', 'Unitaria', 'Elástica'], 2, 'Mayor que 1: elástica.'],
+    [6, 'Si baja el precio, sube la cantidad vendida y el ingreso total disminuye, la demanda es…', ['Elástica', 'Inelástica', 'Unitaria'], 1, 'Con demanda inelástica, bajar el precio reduce el ingreso total.'],
+    [6, 'Una elasticidad cruzada positiva indica bienes…', ['Complementarios', 'Sustitutos', 'Inferiores'], 1, 'Si sube el precio de Y y aumenta la compra de X, son sustitutos.'],
+    [6, 'Si el ingreso sube y se compran menos motocicletas, la moto es un bien…', ['Normal', 'De lujo', 'Inferior'], 2, 'Elasticidad ingreso negativa.'],
+    [7, 'El óptimo técnico es el punto donde…', ['El PT es máximo', 'El PMe es máximo (PMe = PMg)', 'El PMg es negativo'], 1, 'El PMg corta al PMe en su máximo.'],
+    [7, 'El máximo nivel de producción se alcanza cuando…', ['PMg = 0', 'PMe = 0', 'PMg = PMe'], 0, 'Un trabajador más ya no añade producción.'],
+    [7, 'Entre los métodos técnicamente eficientes, el económicamente eficiente es…', ['El que usa más capital', 'El de menor costo', 'El que usa menos trabajo'], 1, 'Se compara P_L·L + P_K·K.'],
+    [7, 'Con P = 10 y salario 500, ¿se contrata un trabajador con PMg = 40?', ['Sí', 'No'], 1, 'VPMg = 400 < 500.'],
+    [8, 'El costo de oportunidad del local propio que podría alquilarse es un costo…', ['Explícito', 'Implícito', 'Variable'], 1, 'No implica desembolso, pero se deja de ganar.'],
+    [8, 'Para decidir si aceptar un pedido de una unidad extra se compara el precio con…', ['El CTP', 'El CMg', 'El CF'], 1, 'La decisión es en el margen.'],
+    [8, 'Q = KL, w = 10, r = 40, Q = 100. El costo mínimo es…', ['400', '500', '1 200'], 0, 'L = 4K; 100 = 4K² → K = 5, L = 20 → 10(20) + 40(5) = 400.'],
+    [9, 'En competencia perfecta la empresa maximiza el beneficio donde…', ['IMg = CMg = P', 'P = CTP', 'CMg = 0'], 0, 'Es precio-aceptante: IMg = P.'],
+    [9, 'Una empresa competitiva cierra temporalmente si…', ['P < CTP', 'P < CVP mínimo', 'P > CMg'], 1, 'Si no cubre ni el costo variable, pierde menos cerrando.'],
+    [10, 'El monopolista elige la cantidad donde…', ['P = CMg', 'IMg = CMg', 'IMg = 0'], 1, 'Luego el precio se lee en la demanda.'],
+    [10, 'Si la demanda es P = 100 − Q, el ingreso marginal es…', ['IMg = 100 − Q', 'IMg = 100 − 2Q', 'IMg = 100'], 1, 'IT = 100Q − Q² → IMg = 100 − 2Q.']
+  ];
+  const box = document.getElementById('qs'), fil = document.getElementById('fil');
+  const names = ['', 'Introducción', 'Oferta, demanda y equilibrio', 'FPP y costo de oportunidad', 'Mercados y Estado', 'Demanda, oferta y consumidor', 'Elasticidad', 'Producción', 'Costos y Lagrange', 'Competencia perfecta', 'Monopolio'];
+  fil.innerHTML += names.slice(1).map((n, i) => `<option value="${i + 1}">Tema ${i + 1} · ${n}</option>`).join('');
+  let ans = {};
+  try { ans = JSON.parse(localStorage.getItem('micro-auto') || '{}'); } catch (e) { ans = {}; }
+  const save = () => { try { localStorage.setItem('micro-auto', JSON.stringify(ans)); } catch (e) {} };
+  function render() {
+    const t = +fil.value, list = Q.map((q, i) => [q, i]).filter(([q]) => !t || q[0] === t);
+    box.innerHTML = list.map(([q, i]) => {
+      const a = ans[i];
+      return `<div class="q${a !== undefined ? ' done' : ''}"><p><span class="tag">Tema ${q[0]}</span> ${q[1]}</p><div class="opts">${q[2].map((o, j) => `<button type="button" data-i="${i}" data-j="${j}" class="${a === undefined ? '' : j === q[3] ? 'right' : j === a ? 'wrong' : ''}">${o}</button>`).join('')}</div><div class="why">${q[4]} <a href="../temas/tema${q[0]}.html">Repasar el tema ${q[0]} →</a></div></div>`;
+    }).join('');
+    const ids = list.map(x => x[1]), r = ids.filter(i => ans[i] !== undefined), ok = r.filter(i => ans[i] === Q[i][3]);
+    document.getElementById('kT').textContent = ids.length;
+    document.getElementById('kR').textContent = r.length;
+    document.getElementById('kA').textContent = ok.length;
+    document.getElementById('kN').textContent = r.length ? Graf.fmt(Math.round(ok.length / ids.length * 200) / 10) : '–';
+  }
+  box.addEventListener('click', e => {
+    const b = e.target.closest('button[data-i]'); if (!b) return;
+    const i = +b.dataset.i; if (ans[i] !== undefined) return;
+    ans[i] = +b.dataset.j; save(); render();
+  });
+  fil.addEventListener('input', render);
+  document.getElementById('reset').addEventListener('click', () => { ans = {}; save(); render(); });
+  render();
+}
+</script>
+</body>
+</html>

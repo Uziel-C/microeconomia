@@ -32,6 +32,7 @@ secciones/ ........................ Páginas de práctica y consulta
 
 recursos/ ......................... Archivos que usan todas las páginas
     css/estilo.css ................ Diseño del sitio
+    img/ .......................... Escudo de la UNMSM (icono de la pestaña)
     js/base.js .................... Cabecera, menú, índice lateral y navegación
     js/graficos.js ................ Motor de gráficos (sin librerías externas)
     js/figuras.js ................. Gráficos listos para prácticas y exámenes

@@ -1,0 +1,490 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:00.825
+Hola.
+
+2
+00:00:00.825 --> 00:00:02.971
+En este video vemos el tema ocho:
+
+3
+00:00:02.971 --> 00:00:04.598
+los costos de producción.
+
+4
+00:00:04.598 --> 00:00:15.722
+Resolvemos el costo contable y el económico, cómo completar una tabla de costos, cuándo aceptar un pedido adicional, y la minimización de costos con el método de Lagrange.
+
+5
+00:00:15.722 --> 00:00:19.170
+Todo con los casos de clase y de la segunda práctica.
+
+6
+00:00:21.070 --> 00:00:23.720
+Caso de Daniel y su negocio de catering.
+
+7
+00:00:23.720 --> 00:00:25.708
+Ingresa quinientos mil al año.
+
+8
+00:00:25.708 --> 00:00:29.486
+Los costos explícitos son los que requieren pagar dinero:
+
+9
+00:00:29.486 --> 00:00:39.161
+suministros, ciento cincuenta mil; electricidad y agua, quince mil; salarios de los empleados, cincuenta mil; y el salario de Daniel, sesenta mil.
+
+10
+00:00:39.161 --> 00:00:41.613
+Suman doscientos setenta y cinco mil:
+
+11
+00:00:41.613 --> 00:00:43.269
+ese es el costo contable.
+
+12
+00:00:44.570 --> 00:00:49.818
+Los costos implícitos no requieren pagar, pero son lo que Daniel deja de ganar.
+
+13
+00:00:49.818 --> 00:00:52.342
+Podría alquilar su local por cien mil.
+
+14
+00:00:52.342 --> 00:00:54.402
+Y podría trabajar en otro lado:
+
+15
+00:00:54.402 --> 00:00:58.520
+tiene dos ofertas, cuarenta y cinco mil y setenta y cinco mil.
+
+16
+00:00:58.520 --> 00:01:04.167
+Solo se cuenta la mejor, setenta y cinco mil, porque no puede tener los dos trabajos.
+
+17
+00:01:04.167 --> 00:01:06.360
+Suman ciento setenta y cinco mil.
+
+18
+00:01:07.660 --> 00:01:11.340
+El costo económico suma los explícitos y los implícitos:
+
+19
+00:01:11.340 --> 00:01:13.180
+cuatrocientos cincuenta mil.
+
+20
+00:01:14.479 --> 00:01:15.679
+Beneficio contable:
+
+21
+00:01:15.679 --> 00:01:20.728
+quinientos mil menos doscientos setenta y cinco mil, doscientos veinticinco mil.
+
+22
+00:01:20.728 --> 00:01:21.990
+Beneficio económico:
+
+23
+00:01:21.990 --> 00:01:26.029
+quinientos mil menos cuatrocientos cincuenta mil, cincuenta mil.
+
+24
+00:01:26.029 --> 00:01:30.384
+Como el beneficio económico es positivo, a Daniel le conviene seguir:
+
+25
+00:01:30.384 --> 00:01:32.720
+gana más que en su mejor alternativa.
+
+26
+00:01:34.619 --> 00:01:37.428
+Ahora, cómo completar una tabla de costos.
+
+27
+00:01:37.428 --> 00:01:40.236
+El costo total es el fijo más el variable.
+
+28
+00:01:40.236 --> 00:01:43.847
+El costo total promedio es el total entre la cantidad.
+
+29
+00:01:43.847 --> 00:01:49.330
+Y el costo marginal es el cambio en el costo total entre el cambio en la cantidad.
+
+30
+00:01:49.330 --> 00:01:54.880
+En el caso, cada trabajador cuesta cien soles al día y el costo fijo es doscientos.
+
+31
+00:01:56.179 --> 00:01:56.849
+Paso uno:
+
+32
+00:01:56.849 --> 00:02:01.909
+el costo total es doscientos más cien por el número de trabajadores.
+
+33
+00:02:01.909 --> 00:02:04.439
+Con tres trabajadores, quinientos.
+
+34
+00:02:05.740 --> 00:02:06.414
+Paso dos:
+
+35
+00:02:06.414 --> 00:02:08.212
+el costo total promedio.
+
+36
+00:02:08.212 --> 00:02:12.033
+Con tres trabajadores se producen noventa unidades:
+
+37
+00:02:12.033 --> 00:02:15.630
+quinientos entre noventa, cinco coma cinco seis.
+
+38
+00:02:16.930 --> 00:02:17.699
+Paso tres:
+
+39
+00:02:17.699 --> 00:02:19.085
+el costo marginal.
+
+40
+00:02:19.085 --> 00:02:25.707
+Al pasar de dos a tres trabajadores, el costo sube cien y la producción sube cuarenta.
+
+41
+00:02:25.707 --> 00:02:27.247
+Cien entre cuarenta:
+
+42
+00:02:27.247 --> 00:02:28.710
+dos coma cincuenta.
+
+43
+00:02:30.010 --> 00:02:32.662
+Fíjate en la fila de cinco trabajadores:
+
+44
+00:02:32.662 --> 00:02:36.375
+el costo marginal y el costo total promedio valen cinco.
+
+45
+00:02:36.375 --> 00:02:38.496
+Es el mínimo del costo promedio.
+
+46
+00:02:38.496 --> 00:02:39.358
+Siempre pasa:
+
+47
+00:02:39.358 --> 00:02:43.535
+el costo marginal corta al costo promedio en su punto más bajo.
+
+48
+00:02:43.535 --> 00:02:50.630
+Mientras el marginal está por debajo, jala el promedio hacia abajo; cuando lo supera, lo jala hacia arriba.
+
+49
+00:02:52.530 --> 00:02:54.817
+¿Conviene aceptar un pedido adicional?
+
+50
+00:02:54.817 --> 00:02:56.803
+La decisión se toma en el margen:
+
+51
+00:02:56.803 --> 00:03:03.606
+comparas el precio que ofrecen por la unidad extra con lo que cuesta producirla, es decir, con el costo marginal.
+
+52
+00:03:03.606 --> 00:03:05.291
+Caso de la segunda práctica:
+
+53
+00:03:05.291 --> 00:03:09.746
+un gimnasio ofrece quinientos cincuenta soles por el lote trescientos dos.
+
+54
+00:03:09.746 --> 00:03:17.030
+Te dan el costo promedio de cada lote; primero calculas el costo total, multiplicando el promedio por el número de lotes.
+
+55
+00:03:18.330 --> 00:03:22.973
+El costo marginal del lote trescientos dos es la diferencia de costos totales:
+
+56
+00:03:22.973 --> 00:03:24.818
+cincuenta coma ochenta y nueve.
+
+57
+00:03:24.818 --> 00:03:28.093
+Pagan quinientos cincuenta, mucho más de lo que cuesta:
+
+58
+00:03:28.093 --> 00:03:32.320
+sí conviene aceptar, y se gana cuatrocientos noventa y nueve coma once.
+
+59
+00:03:33.620 --> 00:03:35.029
+Ahora el reforzamiento:
+
+60
+00:03:35.029 --> 00:03:39.196
+ofrecen quinientos cincuenta dólares por la memoria seiscientos uno.
+
+61
+00:03:39.196 --> 00:03:44.037
+El costo total pasa de ciento ochenta mil a ciento ochenta mil novecientos uno.
+
+62
+00:03:44.037 --> 00:03:47.591
+El costo marginal es novecientos uno, más de lo que pagan:
+
+63
+00:03:47.591 --> 00:03:50.900
+no conviene, se perderían trescientos cincuenta y uno.
+
+64
+00:03:52.200 --> 00:03:55.501
+El error típico es comparar con el costo promedio.
+
+65
+00:03:55.501 --> 00:04:03.558
+En la memoria, quinientos cincuenta es mayor que trescientos, y parecería que conviene, pero en realidad se pierde dinero.
+
+66
+00:04:03.558 --> 00:04:05.540
+Usa siempre el costo marginal.
+
+67
+00:04:07.440 --> 00:04:11.451
+Pasamos a la minimización de costos con el método de Lagrange.
+
+68
+00:04:11.451 --> 00:04:17.857
+La empresa debe producir una cantidad exacta y quiere gastar lo menos posible en trabajo y capital.
+
+69
+00:04:17.857 --> 00:04:18.634
+Ejemplo uno:
+
+70
+00:04:18.634 --> 00:04:24.975
+la producción es K por L, el salario es diez, el capital cuesta cuarenta, y hay que producir cien.
+
+71
+00:04:24.975 --> 00:04:29.570
+La lagrangiana es diez L más cuarenta K, más lambda por cien menos K L.
+
+72
+00:04:30.870 --> 00:04:32.675
+Derivamos respecto de L:
+
+73
+00:04:32.675 --> 00:04:37.040
+diez menos lambda K, igual a cero; lambda es diez entre K.
+
+74
+00:04:37.040 --> 00:04:38.093
+Respecto de K:
+
+75
+00:04:38.093 --> 00:04:43.060
+cuarenta menos lambda L, igual a cero; lambda es cuarenta entre L.
+
+76
+00:04:44.360 --> 00:04:46.161
+Igualamos las dos lambdas:
+
+77
+00:04:46.161 --> 00:04:48.795
+diez entre K igual a cuarenta entre L.
+
+78
+00:04:48.795 --> 00:04:50.389
+Entonces L es cuatro K.
+
+79
+00:04:50.389 --> 00:04:52.191
+Este es el atajo de clase:
+
+80
+00:04:52.191 --> 00:04:59.468
+igualar el producto marginal del trabajo entre el del capital con el salario entre el precio del capital.
+
+81
+00:04:59.468 --> 00:05:00.300
+Da lo mismo.
+
+82
+00:05:01.600 --> 00:05:03.853
+Reemplazamos en la restricción:
+
+83
+00:05:03.853 --> 00:05:07.488
+cien igual a K por cuatro K, cuatro K al cuadrado.
+
+84
+00:05:07.488 --> 00:05:11.560
+K al cuadrado es veinticinco, K es cinco, y L es veinte.
+
+85
+00:05:12.860 --> 00:05:16.748
+El costo mínimo es diez por veinte más cuarenta por cinco:
+
+86
+00:05:16.748 --> 00:05:18.090
+cuatrocientos soles.
+
+87
+00:05:19.990 --> 00:05:22.110
+Caso de Industrias San Miguel:
+
+88
+00:05:22.110 --> 00:05:28.541
+producción dos L K al cuadrado, salario veinte, capital ochenta, y una orden de cuatro mil.
+
+89
+00:05:28.541 --> 00:05:29.460
+Con el atajo:
+
+90
+00:05:29.460 --> 00:05:35.397
+el producto marginal del trabajo es dos K al cuadrado, y el del capital, cuatro L K.
+
+91
+00:05:35.397 --> 00:05:40.486
+Al dividir queda K entre dos L, igual a veinte entre ochenta, un cuarto.
+
+92
+00:05:40.486 --> 00:05:41.900
+Entonces L es dos K.
+
+93
+00:05:43.200 --> 00:05:44.437
+En la restricción:
+
+94
+00:05:44.437 --> 00:05:49.182
+cuatro mil igual a dos por dos K por K al cuadrado, cuatro K al cubo.
+
+95
+00:05:49.182 --> 00:05:52.139
+K al cubo es mil, K es diez, y L es veinte.
+
+96
+00:05:52.139 --> 00:05:56.128
+El costo mínimo es veinte por veinte más ochenta por diez:
+
+97
+00:05:56.128 --> 00:05:57.572
+mil doscientos soles.
+
+98
+00:05:57.572 --> 00:06:02.180
+El contralor debe aprobar veinte horas hombre y diez horas máquina.
+
+99
+00:06:03.480 --> 00:06:04.384
+Candelabros:
+
+100
+00:06:04.384 --> 00:06:10.188
+producción cuatro K L, salario ocho, capital diez, y una orden de doscientos.
+
+101
+00:06:10.188 --> 00:06:13.730
+En el corto plazo el capital está fijo en diez.
+
+102
+00:06:13.730 --> 00:06:16.670
+Entonces doscientos igual a cuarenta L:
+
+103
+00:06:16.670 --> 00:06:17.499
+L es cinco.
+
+104
+00:06:17.499 --> 00:06:20.891
+El costo es ocho por cinco más diez por diez:
+
+105
+00:06:20.891 --> 00:06:22.700
+ciento cuarenta dólares.
+
+106
+00:06:24.000 --> 00:06:26.489
+En el largo plazo todo es variable.
+
+107
+00:06:26.489 --> 00:06:27.200
+Tangencia:
+
+108
+00:06:27.200 --> 00:06:31.823
+K entre L igual a ocho entre diez, así que K es cero coma ocho L.
+
+109
+00:06:31.823 --> 00:06:33.032
+En la producción:
+
+110
+00:06:33.032 --> 00:06:36.375
+doscientos igual a tres coma dos L al cuadrado.
+
+111
+00:06:36.375 --> 00:06:40.002
+L es siete coma nueve uno, y K, seis coma tres dos.
+
+112
+00:06:40.002 --> 00:06:44.056
+El costo es de unos ciento veintiséis coma cinco dólares.
+
+113
+00:06:44.056 --> 00:06:50.030
+A largo plazo el costo es menor, porque la empresa también puede ajustar el capital.
+
+114
+00:06:50.030 --> 00:06:53.159
+Nunca puede ser mayor que el de corto plazo.
+
+115
+00:06:55.060 --> 00:06:55.739
+Resumiendo:
+
+116
+00:06:55.739 --> 00:07:01.795
+el costo contable son los explícitos, y el económico suma los implícitos, el costo de oportunidad.
+
+117
+00:07:01.795 --> 00:07:05.194
+El costo marginal corta al costo promedio en su mínimo.
+
+118
+00:07:05.194 --> 00:07:09.767
+Para aceptar un pedido adicional, compara el precio con el costo marginal.
+
+119
+00:07:09.767 --> 00:07:18.479
+Y con Lagrange, el costo mínimo se da cuando la relación de productos marginales es igual a la de precios, produciendo exactamente lo pedido.
+
+120
+00:07:19.780 --> 00:07:21.662
+Aquí tienes los resultados.
+
+121
+00:07:21.662 --> 00:07:30.444
+En la guía del curso, en el tema ocho, hay una calculadora de tablas de costos y otra de Lagrange con estos ejemplos cargados.
+
+122
+00:07:30.444 --> 00:07:31.560
+Gracias por ver.
+

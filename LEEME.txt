@@ -43,3 +43,6 @@ material/ ......................... Archivos para descargar
     03-examenes/ .................. Exámenes en PDF, sin resolver
     vistas/ ....................... Miniaturas de los exámenes
     zip/ .......................... Paquetes ZIP por categoría y completo
+
+videos/ ........................... Videos de ejercicios resueltos (MP4, subtítulos y portada)
+    fuente/ ....................... Programas que generan los videos (no se suben a GitHub)

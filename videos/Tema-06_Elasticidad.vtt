@@ -1,0 +1,502 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:00.843
+Hola.
+
+2
+00:00:00.843 --> 00:00:03.108
+En este video vemos el tema seis:
+
+3
+00:00:03.108 --> 00:00:04.138
+la elasticidad.
+
+4
+00:00:04.138 --> 00:00:14.297
+Calculamos la elasticidad precio con el método del punto medio, vemos su relación con el ingreso total, y luego la elasticidad ingreso y la cruzada.
+
+5
+00:00:14.297 --> 00:00:16.219
+Todo con los casos de clase.
+
+6
+00:00:18.119 --> 00:00:24.436
+La elasticidad precio de la demanda mide qué tanto responde la cantidad demandada a un cambio en el precio.
+
+7
+00:00:24.436 --> 00:00:29.100
+Es el cambio porcentual en la cantidad entre el cambio porcentual en el precio.
+
+8
+00:00:29.100 --> 00:00:34.059
+Por la ley de la demanda, sale negativa, así que se clasifica con su valor absoluto.
+
+9
+00:00:35.360 --> 00:00:39.455
+Si el valor absoluto es mayor que uno, la demanda es elástica:
+
+10
+00:00:39.455 --> 00:00:43.484
+un cambio en el precio provoca un gran cambio en la cantidad.
+
+11
+00:00:43.484 --> 00:00:44.937
+La curva es más plana.
+
+12
+00:00:44.937 --> 00:00:47.910
+Pasa con bienes que tienen muchos sustitutos.
+
+13
+00:00:49.210 --> 00:00:51.660
+Si es menor que uno, es inelástica:
+
+14
+00:00:51.660 --> 00:00:55.510
+aunque el precio cambie mucho, la cantidad cambia poco.
+
+15
+00:00:55.510 --> 00:01:00.200
+La curva es empinada, como con las medicinas, la sal o la gasolina.
+
+16
+00:01:00.200 --> 00:01:02.790
+Y si es exactamente uno, es unitaria:
+
+17
+00:01:02.790 --> 00:01:06.150
+precio y cantidad varían en la misma proporción.
+
+18
+00:01:07.450 --> 00:01:08.620
+Los casos extremos:
+
+19
+00:01:08.620 --> 00:01:15.087
+una curva horizontal es perfectamente elástica, como la que enfrenta una empresa en competencia perfecta.
+
+20
+00:01:15.087 --> 00:01:17.735
+Y una vertical es perfectamente inelástica:
+
+21
+00:01:17.735 --> 00:01:19.830
+la cantidad no responde al precio.
+
+22
+00:01:21.730 --> 00:01:24.661
+¿Por qué usamos el método del punto medio?
+
+23
+00:01:24.661 --> 00:01:28.221
+Porque la fórmula simple da distinto según la base.
+
+24
+00:01:28.221 --> 00:01:32.200
+Si el precio sube de diez a veinte, sube cien por ciento.
+
+25
+00:01:32.200 --> 00:01:36.179
+Pero si baja de veinte a diez, baja cincuenta por ciento.
+
+26
+00:01:36.179 --> 00:01:39.390
+Es el mismo tramo y da dos números diferentes.
+
+27
+00:01:40.690 --> 00:01:45.911
+El método del punto medio divide el cambio entre el promedio de los dos valores.
+
+28
+00:01:45.911 --> 00:01:52.307
+El cambio porcentual en la cantidad es Q dos menos Q uno, entre el promedio de las dos cantidades.
+
+29
+00:01:52.307 --> 00:01:54.004
+Y lo mismo para el precio.
+
+30
+00:01:54.004 --> 00:01:56.550
+Así da igual si vas de ida o de vuelta.
+
+31
+00:01:57.850 --> 00:02:00.777
+Y una indicación del profesor en el parcial:
+
+32
+00:02:00.777 --> 00:02:01.775
+no se redondea.
+
+33
+00:02:01.775 --> 00:02:04.170
+Trabaja con tres o cuatro decimales.
+
+34
+00:02:04.170 --> 00:02:11.290
+Si redondeas los porcentajes antes de dividir, el resultado cambia, y hasta puede cambiar la clasificación.
+
+35
+00:02:13.190 --> 00:02:13.845
+Caso uno.
+
+36
+00:02:13.845 --> 00:02:18.945
+El precio baja de tres a dos soles y la cantidad sube de cinco a diez.
+
+37
+00:02:18.945 --> 00:02:21.349
+Cambio porcentual en la cantidad:
+
+38
+00:02:21.349 --> 00:02:25.283
+diez menos cinco, entre el promedio, siete coma cinco.
+
+39
+00:02:25.283 --> 00:02:27.760
+Da cero coma seis seis seis siete.
+
+40
+00:02:29.060 --> 00:02:31.379
+Cambio porcentual en el precio:
+
+41
+00:02:31.379 --> 00:02:35.944
+dos menos tres, menos uno, entre el promedio, dos coma cinco.
+
+42
+00:02:35.944 --> 00:02:37.890
+Da menos cero coma cuatro.
+
+43
+00:02:39.190 --> 00:02:39.862
+Dividimos:
+
+44
+00:02:39.862 --> 00:02:45.848
+cero coma seis seis seis siete entre menos cero coma cuatro da menos uno coma seis siete.
+
+45
+00:02:45.848 --> 00:02:48.202
+El valor absoluto es mayor que uno:
+
+46
+00:02:48.202 --> 00:02:49.750
+la demanda es elástica.
+
+47
+00:02:51.050 --> 00:02:51.759
+Caso dos:
+
+48
+00:02:51.759 --> 00:02:59.010
+ahora tenemos una función, Q igual a cien menos cuatro P, y el precio pasa de diez a veinte.
+
+49
+00:02:59.010 --> 00:03:01.532
+Primero hallamos las cantidades.
+
+50
+00:03:01.532 --> 00:03:03.896
+Con precio diez, Q es sesenta.
+
+51
+00:03:03.896 --> 00:03:06.340
+Con precio veinte, Q es veinte.
+
+52
+00:03:07.640 --> 00:03:12.351
+El cambio en la cantidad es menos cuarenta, entre el promedio cuarenta:
+
+53
+00:03:12.351 --> 00:03:13.014
+menos uno.
+
+54
+00:03:13.014 --> 00:03:16.797
+El cambio en el precio es diez, entre el promedio quince:
+
+55
+00:03:16.797 --> 00:03:18.854
+cero coma seis seis seis siete.
+
+56
+00:03:18.854 --> 00:03:21.441
+La elasticidad es menos uno coma cinco:
+
+57
+00:03:21.441 --> 00:03:22.570
+también elástica.
+
+58
+00:03:24.470 --> 00:03:25.176
+Caso tres.
+
+59
+00:03:25.176 --> 00:03:28.991
+Se venden mil doscientos libros al mes a quince soles.
+
+60
+00:03:28.991 --> 00:03:34.359
+El área contable sube el precio a dieciocho y la cantidad cae a novecientos.
+
+61
+00:03:34.359 --> 00:03:36.690
+Cambio porcentual en la cantidad:
+
+62
+00:03:36.690 --> 00:03:40.364
+menos trescientos, entre el promedio, mil cincuenta.
+
+63
+00:03:40.364 --> 00:03:43.190
+Da menos cero coma dos ocho cinco siete.
+
+64
+00:03:44.490 --> 00:03:46.666
+Cambio porcentual en el precio:
+
+65
+00:03:46.666 --> 00:03:50.950
+tres entre dieciséis coma cinco, cero coma uno ocho uno ocho.
+
+66
+00:03:52.250 --> 00:03:56.563
+La elasticidad es menos uno coma cinco siete uno.
+
+67
+00:03:56.563 --> 00:03:58.060
+Demanda elástica.
+
+68
+00:03:59.360 --> 00:04:03.425
+Ahora miremos el ingreso total, precio por cantidad.
+
+69
+00:04:03.425 --> 00:04:03.895
+Antes:
+
+70
+00:04:03.895 --> 00:04:07.570
+quince por mil doscientos, dieciocho mil soles.
+
+71
+00:04:08.870 --> 00:04:09.368
+Después:
+
+72
+00:04:09.368 --> 00:04:12.605
+dieciocho por novecientos, dieciséis mil doscientos.
+
+73
+00:04:12.605 --> 00:04:14.722
+Subir el precio redujo el ingreso.
+
+74
+00:04:14.722 --> 00:04:17.524
+Es justo lo que predice una demanda elástica:
+
+75
+00:04:17.524 --> 00:04:23.750
+los clientes responden tanto que la empresa pierde más por la cantidad de lo que gana por el precio.
+
+76
+00:04:25.650 --> 00:04:26.913
+La regla general.
+
+77
+00:04:26.913 --> 00:04:33.304
+Si la demanda es elástica, bajar el precio sube el ingreso total, y subirlo lo reduce.
+
+78
+00:04:33.304 --> 00:04:35.682
+Si es inelástica, pasa al revés:
+
+79
+00:04:35.682 --> 00:04:39.844
+bajar el precio reduce el ingreso, y subirlo lo aumenta.
+
+80
+00:04:39.844 --> 00:04:45.789
+Y si es unitaria, el ingreso no cambia; ahí, además, el ingreso total es máximo.
+
+81
+00:04:47.090 --> 00:04:49.742
+Esto salió en el examen sustitutorio.
+
+82
+00:04:49.742 --> 00:04:55.979
+Si disminuye el precio, se incrementa la cantidad vendida y el ingreso total disminuye.
+
+83
+00:04:55.979 --> 00:04:57.270
+¿A qué se refiere?
+
+84
+00:04:58.570 --> 00:05:01.580
+El precio bajó y el ingreso también bajó:
+
+85
+00:05:01.580 --> 00:05:04.150
+la cantidad no subió lo suficiente.
+
+86
+00:05:04.150 --> 00:05:06.060
+Es una demanda inelástica.
+
+87
+00:05:07.960 --> 00:05:13.255
+La elasticidad ingreso mide cuánto responde la demanda a un cambio en el ingreso.
+
+88
+00:05:13.255 --> 00:05:14.301
+Con punto medio:
+
+89
+00:05:14.301 --> 00:05:20.512
+Q dos menos Q uno entre I dos menos I uno, por la suma de ingresos entre la suma de cantidades.
+
+90
+00:05:20.512 --> 00:05:27.900
+Si es mayor que uno, es un bien de lujo; entre cero y uno, un bien necesario; y si es negativa, un bien inferior.
+
+91
+00:05:29.200 --> 00:05:29.666
+Caso A.
+
+92
+00:05:29.666 --> 00:05:37.726
+Con un ingreso de dos mil, la demanda es setecientos veintinueve menos treinta y cinco P, y la oferta, cuarenta y seis P.
+
+93
+00:05:37.726 --> 00:05:38.392
+Igualamos:
+
+94
+00:05:38.392 --> 00:05:41.590
+ochenta y uno P igual a setecientos veintinueve.
+
+95
+00:05:41.590 --> 00:05:46.119
+P es nueve, y Q es cuarenta y seis por nueve, cuatrocientos catorce.
+
+96
+00:05:47.420 --> 00:05:51.183
+El ingreso sube a siete mil y la cantidad a quinientos.
+
+97
+00:05:51.183 --> 00:05:52.004
+Elasticidad:
+
+98
+00:05:52.004 --> 00:05:56.931
+ochenta y seis entre cinco mil, por nueve mil entre novecientos catorce.
+
+99
+00:05:56.931 --> 00:05:58.847
+Da cero coma uno seis nueve.
+
+100
+00:05:58.847 --> 00:06:00.763
+Es positiva y menor que uno:
+
+101
+00:06:00.763 --> 00:06:02.474
+un bien normal necesario.
+
+102
+00:06:02.474 --> 00:06:10.959
+En el Excel de clase se usó la fórmula simple y salió cero coma cero ocho tres; es otro número, pero la misma clasificación.
+
+103
+00:06:12.260 --> 00:06:12.759
+Caso B.
+
+104
+00:06:12.759 --> 00:06:21.467
+Con un ingreso de diez mil, el área de finanzas mantiene cinco licencias de software; al subir a trece mil, contrata ocho.
+
+105
+00:06:21.467 --> 00:06:22.324
+Elasticidad:
+
+106
+00:06:22.324 --> 00:06:26.035
+tres entre tres mil, por veintitrés mil entre trece.
+
+107
+00:06:26.035 --> 00:06:27.748
+Da uno coma siete siete.
+
+108
+00:06:27.748 --> 00:06:28.962
+Es mayor que uno:
+
+109
+00:06:28.962 --> 00:06:34.030
+un bien de lujo, porque las licencias crecen más rápido que el ingreso.
+
+110
+00:06:35.930 --> 00:06:42.772
+La elasticidad cruzada mide cuánto cambia la cantidad de un bien X cuando cambia el precio de otro bien Y.
+
+111
+00:06:42.772 --> 00:06:51.100
+Si es positiva, son sustitutos; si es negativa, complementarios, como una impresora y su tinta; y si es cero, son independientes.
+
+112
+00:06:52.400 --> 00:07:01.067
+En el caso, el café sube de cuarenta a sesenta céntimos por taza, y el té, que no cambió de precio, pasa de cuarenta a cincuenta tazas.
+
+113
+00:07:01.067 --> 00:07:06.460
+El cambio en la cantidad de té es diez, y el cambio en el precio del café es veinte.
+
+114
+00:07:07.760 --> 00:07:09.035
+Con punto medio:
+
+115
+00:07:09.035 --> 00:07:12.382
+diez entre veinte, por cien entre noventa.
+
+116
+00:07:12.382 --> 00:07:15.091
+Da cero coma cinco seis, positiva.
+
+117
+00:07:15.091 --> 00:07:17.562
+El café y el té son sustitutos:
+
+118
+00:07:17.562 --> 00:07:20.670
+al subir el café, la gente toma más té.
+
+119
+00:07:22.570 --> 00:07:23.290
+Resumiendo:
+
+120
+00:07:23.290 --> 00:07:27.940
+la elasticidad se calcula con el método del punto medio, sin redondear.
+
+121
+00:07:27.940 --> 00:07:34.686
+Si el valor absoluto es mayor que uno, la demanda es elástica, y subir el precio baja el ingreso total.
+
+122
+00:07:34.686 --> 00:07:42.350
+La elasticidad ingreso clasifica bienes de lujo, necesarios e inferiores, y la cruzada, sustitutos y complementarios.
+
+123
+00:07:43.650 --> 00:07:45.615
+Aquí tienes los resultados.
+
+124
+00:07:45.615 --> 00:07:53.185
+En la guía del curso, en el tema seis, hay una calculadora de elasticidad con el método del punto medio.
+
+125
+00:07:53.185 --> 00:07:54.349
+Gracias por ver.
+

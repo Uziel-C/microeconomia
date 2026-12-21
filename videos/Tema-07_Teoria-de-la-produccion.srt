@@ -1,0 +1,396 @@
+1
+00:00:00,500 --> 00:00:00,818
+Hola.
+
+2
+00:00:00,818 --> 00:00:02,982
+En este video vemos el tema siete:
+
+3
+00:00:02,982 --> 00:00:04,701
+la teoría de la producción.
+
+4
+00:00:04,701 --> 00:00:06,611
+Resolvemos los casos de clase:
+
+5
+00:00:06,611 --> 00:00:20,300
+eficiencia técnica y económica, el producto total, medio y marginal, las tres etapas de la producción, la zona eficiente con una función continua, y cuántos trabajadores contratar con el valor del producto marginal.
+
+6
+00:00:22,200 --> 00:00:24,020
+Empecemos con la eficiencia.
+
+7
+00:00:24,020 --> 00:00:28,570
+La eficiencia técnica es producir usando la menor cantidad de insumos.
+
+8
+00:00:28,570 --> 00:00:34,615
+La eficiencia económica es producir al menor costo, y depende de los precios de los factores.
+
+9
+00:00:34,615 --> 00:00:40,920
+En el caso, hay cuatro métodos para producir dos unidades, con capital a siete y trabajo a cinco.
+
+10
+00:00:42,220 --> 00:00:42,890
+Paso uno:
+
+11
+00:00:42,890 --> 00:00:44,752
+comparamos de dos en dos.
+
+12
+00:00:44,752 --> 00:00:48,625
+El método A usa cinco de capital y siete de trabajo.
+
+13
+00:00:48,625 --> 00:00:50,859
+El método C usa cuatro y seis:
+
+14
+00:00:50,859 --> 00:00:51,976
+menos de ambos.
+
+15
+00:00:51,976 --> 00:00:54,881
+Entonces A es técnicamente ineficiente.
+
+16
+00:00:54,881 --> 00:01:03,000
+Los métodos B, C y D usan más de un factor pero menos del otro, así que los tres son técnicamente eficientes.
+
+17
+00:01:04,300 --> 00:01:04,922
+Paso dos:
+
+18
+00:01:04,922 --> 00:01:09,485
+solo entre los técnicamente eficientes, calculamos el costo total:
+
+19
+00:01:09,485 --> 00:01:12,250
+siete por capital más cinco por trabajo.
+
+20
+00:01:12,250 --> 00:01:18,542
+B cuesta sesenta y seis, D sesenta y cuatro, y C, veintiocho más treinta, cincuenta y ocho.
+
+21
+00:01:18,542 --> 00:01:20,892
+El método C tiene el costo mínimo:
+
+22
+00:01:20,892 --> 00:01:23,520
+es técnica y económicamente eficiente.
+
+23
+00:01:25,419 --> 00:01:28,186
+Ahora el producto total, medio y marginal.
+
+24
+00:01:28,186 --> 00:01:29,898
+Estamos en el corto plazo:
+
+25
+00:01:29,898 --> 00:01:33,389
+el capital está fijo en diez y solo varía el trabajo.
+
+26
+00:01:33,389 --> 00:01:38,789
+El producto total es la producción que se obtiene con cada número de trabajadores.
+
+27
+00:01:40,089 --> 00:01:44,221
+El producto medio es cuánto produce en promedio cada trabajador:
+
+28
+00:01:44,221 --> 00:01:47,449
+el producto total entre el número de trabajadores.
+
+29
+00:01:47,449 --> 00:01:49,837
+Por ejemplo, con cuatro trabajadores:
+
+30
+00:01:49,837 --> 00:01:51,709
+ochenta entre cuatro, veinte.
+
+31
+00:01:53,009 --> 00:01:56,416
+El producto marginal es lo que añade un trabajador más:
+
+32
+00:01:56,416 --> 00:01:58,336
+el cambio en el producto total.
+
+33
+00:01:58,336 --> 00:02:02,919
+Del tercero al cuarto trabajador, la producción sube de sesenta a ochenta:
+
+34
+00:02:02,919 --> 00:02:04,840
+el producto marginal es veinte.
+
+35
+00:02:06,139 --> 00:02:09,682
+El óptimo técnico es donde el producto medio es máximo.
+
+36
+00:02:09,682 --> 00:02:14,898
+Pasa con cuatro trabajadores, donde el producto medio y el marginal valen veinte.
+
+37
+00:02:14,898 --> 00:02:19,600
+La curva del producto marginal corta a la del medio en su punto más alto.
+
+38
+00:02:20,899 --> 00:02:25,480
+Y el máximo nivel de producción es donde el producto total es máximo:
+
+39
+00:02:25,480 --> 00:02:28,400
+con ocho trabajadores, ciento doce unidades.
+
+40
+00:02:28,400 --> 00:02:30,591
+Ahí el producto marginal es cero:
+
+41
+00:02:30,591 --> 00:02:33,179
+el octavo trabajador ya no aporta nada.
+
+42
+00:02:33,179 --> 00:02:38,489
+Después, con nueve y diez, el producto marginal es negativo y la producción cae.
+
+43
+00:02:40,390 --> 00:02:43,506
+Grafiquemos el producto medio y el marginal.
+
+44
+00:02:43,506 --> 00:02:49,739
+El marginal sube primero, llega a treinta, y luego baja hasta cero en ocho trabajadores.
+
+45
+00:02:49,739 --> 00:02:54,485
+Corta al producto medio justo en su máximo, en cuatro trabajadores.
+
+46
+00:02:54,485 --> 00:02:56,609
+Con eso definimos tres etapas.
+
+47
+00:02:57,910 --> 00:03:01,480
+La etapa uno va desde cero hasta el óptimo técnico.
+
+48
+00:03:01,480 --> 00:03:05,329
+El producto medio sube, y el capital está subutilizado:
+
+49
+00:03:05,329 --> 00:03:07,290
+conviene seguir contratando.
+
+50
+00:03:08,590 --> 00:03:13,718
+La etapa dos va desde el máximo producto medio hasta el máximo producto total:
+
+51
+00:03:13,718 --> 00:03:15,691
+de cuatro a ocho trabajadores.
+
+52
+00:03:15,691 --> 00:03:20,097
+Cada trabajador todavía aumenta la producción, pero cada vez menos.
+
+53
+00:03:20,097 --> 00:03:24,240
+Es la zona eficiente, donde debe producir una empresa racional.
+
+54
+00:03:25,540 --> 00:03:29,165
+Y la etapa tres empieza después del máximo producto total.
+
+55
+00:03:29,165 --> 00:03:31,227
+El producto marginal es negativo:
+
+56
+00:03:31,227 --> 00:03:37,040
+sobran trabajadores para la maquinaria disponible, y cada uno adicional reduce la producción.
+
+57
+00:03:38,940 --> 00:03:42,613
+Ahora con una función continua, de la práctica final.
+
+58
+00:03:42,613 --> 00:03:46,702
+El producto total es sesenta L al cuadrado menos L al cubo.
+
+59
+00:03:46,702 --> 00:03:50,376
+Con una función, el producto marginal es la derivada:
+
+60
+00:03:50,376 --> 00:03:53,218
+ciento veinte L menos tres L al cuadrado.
+
+61
+00:03:53,218 --> 00:03:55,990
+Y el producto medio es el total entre L:
+
+62
+00:03:55,990 --> 00:03:58,069
+sesenta L menos L al cuadrado.
+
+63
+00:03:59,370 --> 00:04:00,057
+Paso dos:
+
+64
+00:04:00,057 --> 00:04:04,259
+la etapa dos empieza donde el producto medio es máximo.
+
+65
+00:04:04,259 --> 00:04:06,398
+Derivamos el producto medio:
+
+66
+00:04:06,398 --> 00:04:08,996
+sesenta menos dos L, igual a cero.
+
+67
+00:04:08,996 --> 00:04:09,989
+L es treinta.
+
+68
+00:04:09,989 --> 00:04:10,906
+Comprobamos:
+
+69
+00:04:10,906 --> 00:04:16,712
+el producto marginal en treinta es novecientos, igual que el producto medio.
+
+70
+00:04:16,712 --> 00:04:18,470
+Se cortan en el máximo.
+
+71
+00:04:19,769 --> 00:04:20,437
+Paso tres:
+
+72
+00:04:20,437 --> 00:04:27,174
+la etapa dos termina donde el producto total es máximo, es decir, donde el producto marginal es cero.
+
+73
+00:04:27,174 --> 00:04:30,776
+Ciento veinte L menos tres L al cuadrado igual a cero:
+
+74
+00:04:30,776 --> 00:04:33,577
+factorizamos, tres L por cuarenta menos L.
+
+75
+00:04:33,577 --> 00:04:34,511
+L es cuarenta.
+
+76
+00:04:34,511 --> 00:04:37,580
+Ahí la producción máxima es treinta y dos mil.
+
+77
+00:04:38,880 --> 00:04:43,040
+La zona de producción eficiente va de treinta a cuarenta trabajadores.
+
+78
+00:04:43,040 --> 00:04:51,480
+En la resolución en Excel de clase se reporta cuarenta trabajadores, que es el límite superior de esa zona, donde el producto total es máximo.
+
+79
+00:04:53,380 --> 00:04:56,090
+Por último, ¿cuántos trabajadores contratar?
+
+80
+00:04:56,090 --> 00:05:00,896
+El valor del producto marginal es el producto marginal por el precio del bien:
+
+81
+00:05:00,896 --> 00:05:03,545
+lo que aporta un trabajador más, en dinero.
+
+82
+00:05:03,545 --> 00:05:07,919
+Conviene contratar mientras ese valor sea mayor o igual que el salario.
+
+83
+00:05:09,219 --> 00:05:13,885
+Calculamos el valor del producto marginal multiplicando por diez dólares.
+
+84
+00:05:13,885 --> 00:05:22,130
+El primer trabajador aporta mil, el segundo ochocientos, el tercero seiscientos, el cuarto cuatrocientos, y el quinto doscientos.
+
+85
+00:05:23,429 --> 00:05:24,123
+Paso dos:
+
+86
+00:05:24,123 --> 00:05:27,819
+comparamos con el salario de quinientos dólares.
+
+87
+00:05:29,119 --> 00:05:33,447
+El tercer trabajador aporta seiscientos y cuesta quinientos:
+
+88
+00:05:33,447 --> 00:05:34,096
+conviene.
+
+89
+00:05:34,096 --> 00:05:38,063
+El cuarto aporta cuatrocientos, menos de lo que cuesta:
+
+90
+00:05:38,063 --> 00:05:38,929
+no conviene.
+
+91
+00:05:38,929 --> 00:05:41,669
+La empresa contrata tres trabajadores.
+
+92
+00:05:43,569 --> 00:05:44,265
+Resumiendo:
+
+93
+00:05:44,265 --> 00:05:50,837
+la eficiencia técnica descarta los métodos que usan más insumos, y la económica elige el de menor costo.
+
+94
+00:05:50,837 --> 00:05:57,725
+El óptimo técnico es donde el producto medio es máximo, y el máximo de producción, donde el marginal es cero.
+
+95
+00:05:57,725 --> 00:06:00,063
+Entre los dos está la zona eficiente.
+
+96
+00:06:00,063 --> 00:06:04,549
+Y se contrata mientras el valor del producto marginal cubra el salario.
+
+97
+00:06:05,849 --> 00:06:07,695
+Aquí tienes los resultados.
+
+98
+00:06:07,695 --> 00:06:15,896
+En la guía del curso, en el tema siete, hay una calculadora de tablas de producción con los ejercicios de las prácticas.
+
+99
+00:06:15,896 --> 00:06:16,989
+Gracias por ver.
+

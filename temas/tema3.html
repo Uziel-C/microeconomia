@@ -22,7 +22,7 @@
       <p>Con recursos limitados no se puede producir todo. La frontera de posibilidades de producción (FPP) dibuja ese límite, y su pendiente nos dice cuánto cuesta realmente producir una unidad más.</p>
       <p class="goal">Aprenderás a construir una FPP, a reconocer puntos eficientes, ineficientes e inalcanzables, a calcular el costo de oportunidad y a encontrar la cantidad eficiente donde el beneficio marginal iguala al costo marginal.</p>
     </div>
-    <div class="fig"><div id="heroG"></div></div>
+    <div class="fig" data-escena="3"></div>
   </div>
 </section>
 <nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
@@ -44,6 +44,7 @@
 
 <section id="puntos">
   <h2>Tres tipos de puntos</h2>
+  <figure class="card cartel"><div id="heroG"></div><figcaption>La FPP de espectáculos y comidas, con un punto eficiente (C), uno ineficiente (U) y uno inalcanzable (F).</figcaption></figure>
   <div class="grid3">
     <div class="card"><h3>Sobre la curva</h3><p><strong>Eficiente (óptimo).</strong> Se usan todos los recursos. Para producir más de un bien hay que producir menos del otro.</p></div>
     <div class="card"><h3>Dentro de la curva</h3><p><strong>Ineficiente (punto U).</strong> Hay capacidad productiva, pero hay recursos desempleados o mal usados. Se podría producir más de ambos bienes.</p></div>
@@ -68,6 +69,8 @@
   <p>En una FPP, el costo de oportunidad de ganar unidades de X es lo que se pierde de Y:</p>
   <div class="eq">Costo de oportunidad de X = <span class="f"><span>− ΔY (lo que se sacrifica)</span><span>ΔX (lo que se gana)</span></span></div>
   <div class="ok"><strong>Truco.</strong> El costo de oportunidad siempre se expresa en unidades del <em>otro</em> bien. «Producir 2 espectáculos más cuesta 3 comidas».</div>
+  <h3 class="mira-h">Míralo en movimiento: qué cuesta avanzar por la frontera</h3>
+  <div data-historia="fpp"></div>
 </section>
 
 <section id="cmg">
@@ -119,7 +122,7 @@
     </tbody></table></div>
     <p>a) Elaborar la FPP. b) ¿Puede producir 4 espectáculos y 14 comidas? c) Si produce 4 espectáculos y 9 comidas, ¿es eficiente? d) Si produce 4 espectáculos y 12 comidas, ¿cuál es el costo de oportunidad de 2 espectáculos adicionales?</p>
     <details class="sol"><summary>Ver solución</summary><div>
-      <p><strong>a)</strong> Se grafican los puntos A(0, 15), B(2, 14), C(4, 12), D(6, 9), E(8, 5) y F(10, 0) y se unen: esa curva es la FPP (portada de este tema).</p>
+      <p><strong>a)</strong> Se grafican los puntos A(0, 15), B(2, 14), C(4, 12), D(6, 9), E(8, 5) y F(10, 0) y se unen: esa curva es la FPP (la misma de «Tres tipos de puntos»).</p>
       <p><strong>b)</strong> Con 4 espectáculos lo máximo son 12 comidas (punto C). El punto (4, 14) está <strong>fuera</strong> de la FPP: <span class="ans">no es alcanzable.</span></p>
       <p><strong>c)</strong> El punto (4, 9) está <strong>dentro</strong> de la FPP: <span class="ans">la empresa tiene capacidad productiva, pero no es eficiente</span> (podría hacer 12 comidas con esos 4 espectáculos).</p>
       <p><strong>d)</strong> Pasar de C(4, 12) a D(6, 9): ΔX = +2 espectáculos, ΔY = −3 comidas. <span class="ans">Para producir 2 espectáculos adicionales se sacrifican 3 comidas</span> (1,5 comidas por espectáculo).</p>
@@ -208,6 +211,7 @@
 
 <script src="../recursos/js/mercado.js"></script>
 <script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/animar.js"></script>
 <script src="../recursos/js/base.js"></script>
 <script src="../recursos/js/figuras.js"></script>
 <script>
@@ -261,6 +265,7 @@
   run();
 }
 </script>
+<script src="../recursos/js/escenas.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

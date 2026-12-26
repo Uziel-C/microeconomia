@@ -32,7 +32,7 @@
   const yo = ID(P[i]);
   if (yo) { const k = Mercado.color(yo), z = document.documentElement.style; z.setProperty('--fondo', k.fondo); z.setProperty('--toldo', k.toldo); }
   const fig = document.querySelector('.hero .fig');
-  if (yo && fig) { const st = document.createElement('div'); st.className = 'stall'; fig.replaceWith(st); st.innerHTML = Mercado.puesto(yo, 560); st.append(fig); }
+  if (yo && fig) { const st = document.createElement('div'); st.className = 'stall'; fig.replaceWith(st); st.innerHTML = Mercado.puesto(yo, fig.dataset.escena ? 760 : 560); st.append(fig); }
   document.querySelectorAll('.lab').forEach(x => x.insertAdjacentHTML('afterbegin', '<span class="toldo" aria-hidden="true"></span>'));
 
   const top = document.createElement('header');

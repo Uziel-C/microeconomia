@@ -474,3 +474,82 @@ input[type=range]{accent-color:#d42a14}
 .timeline{display:grid;margin:20px 0}
 .wk b{display:block;color:var(--pri)}
 @media(max-width:600px){th{white-space:normal;vertical-align:bottom}th,td{padding:8px 7px}}
+
+/* ===== Escena que abre cada tema ===== */
+.hero .wrap:has([data-escena]){grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:44px}
+.stall [data-escena]{padding:18px 18px 16px}
+.stall [data-escena]>h2{font-size:clamp(21px,2vw,27px);margin:0 0 10px;text-align:center}
+.stall [data-escena]>svg{display:block;width:100%;height:auto}
+[data-escena] .mando{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 12px;margin-top:14px}
+[data-escena] .mm{width:46px;height:46px;border-radius:50%;border:0;background:#d42a14;color:#fff;font:800 27px/1 var(--serif);cursor:pointer}
+[data-escena] .mm:disabled{opacity:.3;cursor:default}
+[data-escena] output{font:800 23px/1 var(--serif);min-width:5.4em;text-align:center}
+[data-escena] input[type=range]{flex:1 1 140px;width:auto;max-width:230px}
+[data-escena] .op{font:700 15px var(--sans);min-height:44px;padding:0 16px;border-radius:999px;border:2px solid #1b2340;background:#fff;color:#1b2340;cursor:pointer}
+[data-escena] .op[aria-pressed=true]{background:#1747c9;border-color:#1747c9;color:#fff}
+.hero [data-escena] .dice{font-size:16.5px;line-height:1.45;margin:12px auto 0;max-width:34em;min-height:4.4em;text-align:center;color:#1b2340}
+[data-escena] .dice b{color:#c8201a}
+[data-escena] small,.hp small{color:#4d5674;font-size:.86em}
+@media(max-width:1080px){.hero .wrap:has([data-escena]){grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.stall [data-escena]{padding:14px 8px 12px}[data-escena] output{min-width:4.6em;font-size:20px}[data-escena] .op{padding:0 12px;font-size:14px}}
+.cartel{max-width:640px;padding:18px 18px 12px}
+.cartel>svg{width:100%;height:auto;color-scheme:light;background:#fff;color:#1b2340;border-radius:10px;padding:8px}
+
+/* ===== Historias: el gráfico se queda y los pasos lo mueven ===== */
+.mira-h{margin-top:44px!important;font-size:clamp(23px,2.6vw,30px)!important;font-weight:800!important}
+.historia{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:34px;margin:8px 0 30px}
+.hpasos{padding:12vh 0 26vh}
+.hp{border-radius:14px;padding:18px 20px;margin-bottom:30vh;background:var(--bg2);opacity:.45;transition:opacity .3s,background .3s;cursor:pointer}
+.hp:last-child{margin-bottom:0}
+.hp.on{opacity:1;background:var(--sol);color:#1b2340}
+.hp b{display:block;font:800 22px/1.15 var(--serif);margin-bottom:8px}
+.hp p{margin:0;font-size:17px;line-height:1.5}
+.hp p strong{font-weight:800}
+.hgraf{position:sticky;top:92px;align-self:start}
+.hmarco{height:min(66vh,540px);background:light-dark(#fffdf4,#0d1429);border-radius:12px;box-shadow:inset 0 0 0 8px #b5773c;padding:20px 18px;--gr:light-dark(#fffdf4,#0d1429)}
+.hmarco svg{display:block;width:100%;height:100%}
+.hmarco text{font-family:var(--sans);font-weight:700;paint-order:stroke;stroke:var(--gr);stroke-width:5px;stroke-linejoin:round}
+.hmarco text:not([fill]){fill:currentColor}
+.hmarco text[font-family]{font-family:Sansita,sans-serif;font-weight:800}
+.hmarco .tk{font-size:13px;font-weight:600;opacity:.8}
+.hmarco .nx{font-size:15px;font-weight:800}
+.hmarco .nc{font-size:18px;font-weight:800}
+.hmarco .ep{fill:#1b2340;stroke:none;font-weight:800}
+.hmarco .ep2{font-size:15px;font-weight:800}
+.hmarco .ax{stroke:currentColor;stroke-width:3;stroke-linecap:round}
+.hmarco .grid{stroke:currentColor;stroke-opacity:.09}
+.hmarco .gd{stroke:currentColor;stroke-opacity:.5;stroke-width:2;stroke-dasharray:4 6}
+.hmarco .pt2{stroke:var(--gr);stroke-width:3}
+.hpt{display:flex;gap:6px;justify-content:center;margin-top:12px}
+.hpt i{width:28px;height:6px;border-radius:3px;background:var(--bg3);transition:background .3s}
+.hpt i.on{background:#d42a14}
+.va{animation:4.8s linear infinite}
+.vd{animation-name:va-d}.vi{animation-name:va-i}
+@keyframes va-d{0%{transform:none;opacity:0}12%,88%{opacity:1}100%{transform:translateX(240px);opacity:0}}
+@keyframes va-i{0%{transform:none;opacity:0}12%,88%{opacity:1}100%{transform:translateX(-240px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.va{animation:none}.va:nth-of-type(3n+2){transform:translateX(80px)}}
+@media(max-width:899px){
+  .historia{display:block}
+  .hgraf{position:sticky;top:64px;z-index:5;background:var(--bg);padding:8px 0 10px;margin-inline:-6px}
+  .historia{display:flex;flex-direction:column-reverse}
+  .hmarco{height:44vh;min-height:270px;padding:14px 10px;box-shadow:inset 0 0 0 6px #b5773c}
+  .hpasos{padding:20px 0 6vh}
+  .hp{margin-bottom:34vh}
+  .hmarco .nc{font-size:15px}
+}
+
+/* ===== Soluciones paso a paso ===== */
+.vela{display:none!important}
+.lin{display:block}
+.pasoa{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:18px;padding-top:14px;border-top:2px dashed var(--rule)}
+.pasoa .cuenta{font-size:15px;font-weight:600;color:var(--mut)}
+.eq .lin{padding:2px 6px;border-radius:5px}
+@media(prefers-reduced-motion:no-preference){.llega{animation:llega .45s ease-out}.eq .lin.llega{animation:llega .45s ease-out,marca 1.6s ease-out}}
+@keyframes llega{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes marca{0%,40%{background:#ffd22e3d}100%{background:#ffd22e00}}
+@media print{.hp{margin-bottom:12px;opacity:1}.hgraf{position:static}.pasoa{display:none}}
+.stall [data-escena]{margin-inline:2.4%}
+.hmarco text[fill="#fff"],.hmarco g[class^=va] text{stroke:none}
+.hmarco text[fill="#1b2340"],.hmarco text[fill="#7a4b00"]{stroke:none}
+@media(max-width:899px){.hgraf{align-self:stretch}}
+@media(min-width:1081px){.hero .wrap:has([data-escena]){padding-top:22px;padding-bottom:30px}.stall [data-escena]>svg{max-height:max(250px,calc(100vh - 505px))}}

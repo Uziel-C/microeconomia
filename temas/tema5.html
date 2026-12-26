@@ -22,7 +22,7 @@
       <p>Primero, qué mueve a compradores y vendedores y qué pasa con el precio cuando algo cambia. Después, cómo un consumidor con un presupuesto limitado elige la mejor canasta posible.</p>
       <p class="goal">Aprenderás a distinguir un movimiento a lo largo de la curva de un desplazamiento, a analizar shocks con gráficos, a escribir la restricción presupuestaria y a calcular el óptimo del consumidor.</p>
     </div>
-    <div class="fig"><div id="heroG"></div></div>
+    <div class="fig" data-escena="5"></div>
   </div>
 </section>
 <nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
@@ -77,10 +77,13 @@
     <figure class="card"><div id="gDes"></div><figcaption><strong>Desplazamiento:</strong> cambia cualquier otro factor. La curva entera se mueve: D₁ → D₂ (aumento) o D₁ → D₃ (disminución).</figcaption></figure>
   </div>
   <div class="note"><strong>Pregunta de PC1.</strong> «Cambios en el número de productores generan un movimiento en la curva de oferta». Es <strong>falso</strong>: el número de productores es un determinante distinto del precio, así que <strong>desplaza</strong> la curva de oferta. Solo el precio del propio bien produce un movimiento a lo largo de ella.</div>
+  <h3 class="mira-h">Míralo en movimiento: ¿se mueve el punto o la curva?</h3>
+  <div data-historia="demanda"></div>
 </section>
 
 <section id="shocks">
   <h2>Cómo analizar un shock en cuatro pasos</h2>
+  <figure class="card cartel"><div id="heroG"></div><figcaption>Un aumento de la demanda: suben el precio y la cantidad.</figcaption></figure>
   <ol class="steps">
     <li>¿El hecho afecta a la <strong>demanda</strong> (compradores) o a la <strong>oferta</strong> (vendedores)? Busca el determinante en las tablas de arriba.</li>
     <li>¿La curva se desplaza a la <strong>derecha</strong> (aumenta) o a la <strong>izquierda</strong> (disminuye)?</li>
@@ -205,6 +208,8 @@
     <li>Grafica: recta de presupuesto, curva de indiferencia tangente y el punto óptimo.</li>
   </ol>
 
+  <h3 class="mira-h">Míralo en movimiento: la mejor canasta</h3>
+  <div data-historia="optimo"></div>
   <div class="prob">
     <h4>Caso de clase · Café (X) y empanadas (Y)</h4>
     <div class="viz" data-fig='{"t":"opt","c":[[1,1,1,40,2,4,""]],"xl":"Café","yl":"Empanadas"}'></div>
@@ -291,6 +296,7 @@
 
 <script src="../recursos/js/mercado.js"></script>
 <script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/animar.js"></script>
 <script src="../recursos/js/base.js"></script>
 <script src="../recursos/js/figuras.js"></script>
 <script>
@@ -363,6 +369,7 @@
   ['cA', 'ca', 'cb', 'cI', 'cpx', 'cpy'].forEach(i => $(i).addEventListener('input', opt)); opt();
 }
 </script>
+<script src="../recursos/js/escenas.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

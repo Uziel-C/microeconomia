@@ -22,7 +22,7 @@
       <p>Cuando una sola empresa vende un bien sin sustitutos cercanos, ya no toma el precio: lo fija. Para vender más debe bajar el precio a todos, por eso produce menos que un mercado competitivo y la sociedad pierde bienestar.</p>
       <p class="goal">Aprenderás a hallar la cantidad y el precio del monopolista con IMg = CMg, su beneficio, el excedente del consumidor, la pérdida irrecuperable de eficiencia y el efecto de discriminar precios.</p>
     </div>
-    <div class="fig"><div id="heroG"></div></div>
+    <div class="fig" data-escena="10"></div>
   </div>
 </section>
 <nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
@@ -49,6 +49,7 @@
 
 <section id="max">
   <h2>Maximización del beneficio</h2>
+  <figure class="card cartel"><div id="heroG"></div><figcaption>Monopolio y competencia con P = 140 − 2Q y CMg = 20 + 2Q.</figcaption></figure>
   <ol class="steps">
     <li>Escribe IT = P·Q usando la demanda inversa y deriva: IMg.</li>
     <li>Deriva el costo total: CMg = ∂CT/∂Q.</li>
@@ -106,6 +107,8 @@
     <li>PIE = área del triángulo entre la demanda y el CMg, de Q<sub>m</sub> a Q<sub>c</sub>: <div class="eq">PIE = <span class="f"><span>(Q<sub>c</sub> − Q<sub>m</sub>) · (P<sub>m</sub> − CMg(Q<sub>m</sub>))</span><span>2</span></span></div></li>
   </ol>
   <div class="note"><strong>Atención con la altura del triángulo.</strong> Es P<sub>m</sub> menos el <strong>CMg en Q<sub>m</sub></strong>, no menos el CTP. En una resolución en Excel de la práctica final se usó el CTP (20,25) y salió PIE = 119,5; con el CMg (60) el resultado correcto es <strong>40</strong> (ver el caso 3).</div>
+  <h3 class="mira-h">Míralo en movimiento: así elige el monopolista</h3>
+  <div data-historia="monopolio"></div>
 </section>
 
 <section id="video">
@@ -141,7 +144,7 @@
         <li>Competencia: 140 − 2Q = 20 + 2Q → <strong>Q<sub>c</sub> = 30</strong>; P<sub>c</sub> = 80.</li>
         <li>CMg(20) = 60. PIE = (30 − 20)(100 − 60)/2 = <span class="ans">200</span>.</li>
       </ol>
-      <p>Es el gráfico de la portada de este tema.</p>
+      <p>Es el gráfico de la sección «Maximización del beneficio».</p>
     </div></details>
   </div>
   <div class="prob">
@@ -226,6 +229,7 @@
 
 <script src="../recursos/js/mercado.js"></script>
 <script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/animar.js"></script>
 <script src="../recursos/js/base.js"></script>
 <script src="../recursos/js/figuras.js"></script>
 <script>
@@ -260,6 +264,7 @@
   ['ma', 'mb', 'mc', 'md', 'mf'].forEach(i => $(i).addEventListener('input', run)); run();
 }
 </script>
+<script src="../recursos/js/escenas.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

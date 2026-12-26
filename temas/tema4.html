@@ -22,8 +22,27 @@
       <p>El mercado reúne a compradores y vendedores y fija los precios. Cuando funciona bien, el interés de cada uno termina beneficiando a todos; cuando falla, el Estado interviene.</p>
       <p class="goal">Aprenderás qué es un mercado, cómo se clasifican, qué propuso Adam Smith, cuáles son las fallas del mercado y con qué instrumentos actúa el Estado.</p>
     </div>
-    <div class="fig">
-      <svg viewBox="0 0 560 330" role="img" aria-label="Espectro de estructuras de mercado, de muchas empresas a una sola">
+    <div class="fig" data-escena="4"></div>
+  </div>
+</section>
+<nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
+  <a href="#mercado">El mercado</a><a href="#tipos">Tipos de mercado</a><a href="#smith">Mano invisible</a><a href="#fallas">Fallas del mercado</a><a href="#ext">Externalidades</a><a href="#estado">El Estado</a><a href="#video">Video</a><a href="#practica">Practica tú</a><a href="#resumen">Resumen</a>
+</div></nav>
+
+<main class="wrap">
+<section id="mercado">
+  <h2>¿Qué es un mercado?</h2>
+  <div class="def"><b>Mercado (Mankiw, 2010).</b> Mercado en el que hay múltiples compradores y vendedores y, por tanto, individualmente ninguno de ellos tiene un impacto significativo en el precio de mercado.</div>
+  <p>Puede ser un lugar <strong>físico</strong> (un mercado de abastos) o <strong>virtual</strong> (una tienda en línea). Su función principal es <strong>determinar el precio</strong> de los bienes.</p>
+  <div class="grid2">
+    <div class="def"><b>Equilibrio de mercado (Samuelson y Nordhaus, 2010).</b> Representa el balance entre todos los compradores y vendedores.</div>
+    <div class="def"><b>Economía de mercado (Mankiw, 2010).</b> Asigna sus recursos mediante las decisiones descentralizadas de numerosos hogares y empresas que interactúan en el mercado. Se mueve por tres fuerzas: <strong>utilidades</strong>, <strong>competencia</strong> y <strong>oferta y demanda</strong>.</div>
+  </div>
+</section>
+
+<section id="tipos">
+  <h2>Tipos de mercado</h2>
+  <figure class="card cartel"><svg viewBox="0 0 560 330" role="img" aria-label="Espectro de estructuras de mercado, de muchas empresas a una sola">
         <g font-family="Asap,Arial,sans-serif" fill="currentColor">
           <text x="280" y="28" text-anchor="middle" font-size="15" font-weight="700">Del más competitivo al menos competitivo</text>
           <defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#1747c9"/><stop offset="1" stop-color="#c8201a"/></linearGradient></defs>
@@ -50,27 +69,7 @@
             <text x="479" y="205" text-anchor="middle" fill="#14161a">Una empresa</text><text x="479" y="222" text-anchor="middle" fill="#14161a">sin sustitutos</text><text x="479" y="239" text-anchor="middle" fill="#14161a">fija el precio</text>
           </g>
         </g>
-      </svg>
-    </div>
-  </div>
-</section>
-<nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
-  <a href="#mercado">El mercado</a><a href="#tipos">Tipos de mercado</a><a href="#smith">Mano invisible</a><a href="#fallas">Fallas del mercado</a><a href="#ext">Externalidades</a><a href="#estado">El Estado</a><a href="#video">Video</a><a href="#practica">Practica tú</a><a href="#resumen">Resumen</a>
-</div></nav>
-
-<main class="wrap">
-<section id="mercado">
-  <h2>¿Qué es un mercado?</h2>
-  <div class="def"><b>Mercado (Mankiw, 2010).</b> Mercado en el que hay múltiples compradores y vendedores y, por tanto, individualmente ninguno de ellos tiene un impacto significativo en el precio de mercado.</div>
-  <p>Puede ser un lugar <strong>físico</strong> (un mercado de abastos) o <strong>virtual</strong> (una tienda en línea). Su función principal es <strong>determinar el precio</strong> de los bienes.</p>
-  <div class="grid2">
-    <div class="def"><b>Equilibrio de mercado (Samuelson y Nordhaus, 2010).</b> Representa el balance entre todos los compradores y vendedores.</div>
-    <div class="def"><b>Economía de mercado (Mankiw, 2010).</b> Asigna sus recursos mediante las decisiones descentralizadas de numerosos hogares y empresas que interactúan en el mercado. Se mueve por tres fuerzas: <strong>utilidades</strong>, <strong>competencia</strong> y <strong>oferta y demanda</strong>.</div>
-  </div>
-</section>
-
-<section id="tipos">
-  <h2>Tipos de mercado</h2>
+      </svg><figcaption>De muchas empresas sin poder sobre el precio a una sola que lo fija.</figcaption></figure>
   <div class="grid3">
     <div class="card"><h3>Competencia perfecta</h3><ul><li>Numerosas pequeñas empresas venden productos <strong>idénticos</strong>.</li><li>Ninguna tiene poder para influir en el precio.</li><li>Muchos competidores.</li><li>Facilidad de entrada y salida.</li></ul><p><a href="tema9.html">Se estudia a fondo en el tema 9 →</a></p></div>
     <div class="card"><h3>Competencia monopolística</h3><ul><li>Numerosas empresas con productos <strong>diferenciados</strong> (marca, calidad, ubicación).</li><li>Tienen cierto poder para fijar precios gracias a esa diferenciación.</li></ul><p>Ejemplos: restaurantes, peluquerías, marcas de ropa.</p></div>
@@ -124,6 +123,8 @@
       </ul>
     </div>
   </div>
+  <h3 class="mira-h">Míralo en movimiento: el humo que nadie paga</h3>
+  <div data-historia="externalidad"></div>
 </section>
 
 <section id="video">
@@ -154,6 +155,7 @@
 
 <script src="../recursos/js/mercado.js"></script>
 <script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/animar.js"></script>
 <script src="../recursos/js/base.js"></script>
 <script>
 {
@@ -176,5 +178,6 @@
   });
 }
 </script>
+<script src="../recursos/js/escenas.js"></script>
 </body>
 </html>

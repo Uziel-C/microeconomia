@@ -92,12 +92,12 @@
   function puesto(id, w = 340, o = {}) {
     const [, a, f, centro, lados] = E[id], h = w / 2, wide = w > 400;
     return `<svg class="puesto" viewBox="${-h} -232 ${w} 234" role="img" aria-hidden="true" focusable="false">` + r(-h + 16, -180, w - 32, 182, f) + p(`M${-h + 16},-120 H${h - 16} M${-h + 16},-60 H${h - 16}`, 'none', 'stroke="#0001" stroke-width="3"')
-      + (wide ? lados() : '') + centro() + r(-h + 10, -190, 11, 192, MADERA) + r(h - 21, -190, 11, 192, MAD2) + toldo(-h, -226, w, 48, a) + (o.mas || '') + r(-h, -2, w, 4, '#0003') + `</svg>`;
+      + (w > 700 ? cajon(-318, 0, 84, 36, pila(naranja, 0, -38, 3, 27, 20, .9)) + cajon(318, 0, 84, 36, pila(limon, 0, -39, 4, 20, 16, .9)) : '') + (wide ? lados() : '') + centro() + r(-h + 10, -190, 11, 192, MADERA) + r(h - 21, -190, 11, 192, MAD2) + toldo(-h, -226, w, 48, a) + (o.mas || '') + r(-h, -2, w, 4, '#0003') + `</svg>`;
   }
   // Fila de productos para el pie de página
   const fila = () => `<svg viewBox="0 -74 1200 76" aria-hidden="true" preserveAspectRatio="xMidYMax slice">` + rep(12, i => { const x = 50 + i * 100; return [() => cajon(x, 0, 84, 28, pila(limon, 0, -31, 4, 20, 14, .82)), () => cajon(x, 0, 84, 28, pila(naranja, 0, -30, 3, 26, 18, .8)), () => saco(x, 0, .78), () => cajon(x, 0, 84, 28, pila(pan, 0, -33, 2, 34, 17, .82))][i % 4](); }) + `</svg>`;
 
   // Los colores de cada página salen de su puesto
   const color = id => ({ fondo: E[id][0], toldo: E[id][1] });
-  window.Mercado = { puesto, fila, color, gente, cajon, pila, limon, naranja, toldo, letrero, r, c, p, l, t, g, el, rep, INK, MADERA, MAD2 };
+  window.Mercado = { puesto, fila, color, gente, cajon, pila, limon, naranja, papa, pan, vaso, flor, saco, toldo, letrero, r, c, p, l, t, g, el, rep, INK, MADERA, MAD2 };
 })();

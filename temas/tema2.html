@@ -22,7 +22,7 @@
       <p>Un modelo simplifica la realidad para poder calcularla. Con dos ecuaciones, una de demanda y otra de oferta, encontramos el precio al que el mercado se pone de acuerdo.</p>
       <p class="goal">Aprenderás a leer gráficas económicas, a sacar la ecuación de una recta a partir de una tabla y a calcular el precio y la cantidad de equilibrio, además del exceso o la escasez.</p>
     </div>
-    <div class="fig"><div id="heroG"></div></div>
+    <div class="fig" data-escena="2"></div>
   </div>
 </section>
 <nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
@@ -85,11 +85,14 @@
     <li><strong>Reemplaza P*</strong> en la demanda (o en la oferta; deben dar lo mismo). Ese es Q*.</li>
     <li><strong>Grafica</strong>: marca P* en el eje vertical, Q* en el horizontal y el punto E = (Q*, P*).</li>
   </ol>
+  <figure class="card cartel"><div id="heroG"></div><figcaption>Equilibrio del mercado de software: 360 licencias a S/ 8.</figcaption></figure>
   <h3>¿Y si el precio no es el de equilibrio?</h3>
   <div class="grid2">
     <div class="card"><h3>Precio por encima de P*</h3><p>Q<sub>s</sub> &gt; Q<sub>d</sub>: hay <strong>exceso de oferta</strong> (excedente). Los vendedores tienen sobrantes y el precio tiende a bajar.</p><div class="eq">Exceso = Q<sub>s</sub> − Q<sub>d</sub></div></div>
     <div class="card"><h3>Precio por debajo de P*</h3><p>Q<sub>d</sub> &gt; Q<sub>s</sub>: hay <strong>escasez</strong> (exceso de demanda). Faltan productos y el precio tiende a subir.</p><div class="eq">Escasez = Q<sub>d</sub> − Q<sub>s</sub></div></div>
   </div>
+  <h3 class="mira-h">Míralo en movimiento: cómo el precio encuentra su lugar</h3>
+  <div data-historia="equilibrio"></div>
 </section>
 
 <section id="tabla">
@@ -205,6 +208,7 @@
 
 <script src="../recursos/js/mercado.js"></script>
 <script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/animar.js"></script>
 <script src="../recursos/js/base.js"></script>
 <script src="../recursos/js/figuras.js"></script>
 <script>
@@ -263,6 +267,7 @@
   calc();
 }
 </script>
+<script src="../recursos/js/escenas.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

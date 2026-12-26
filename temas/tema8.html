@@ -22,7 +22,7 @@
       <p>Para un contador, el costo es lo que se paga. Para un economista, también cuenta lo que se deja de ganar. Luego veremos cómo se comportan los costos al producir más y cómo elegir la combinación de trabajo y capital más barata.</p>
       <p class="goal">Aprenderás a separar costos explícitos e implícitos, a completar tablas de CF, CV, CT, CFP, CVP, CTP y CMg, a decidir si aceptar un pedido y a minimizar costos con el método de Lagrange.</p>
     </div>
-    <div class="fig"><div id="heroG"></div></div>
+    <div class="fig" data-escena="8"></div>
   </div>
 </section>
 <nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
@@ -69,12 +69,15 @@
 
 <section id="rel">
   <h2>Cómo se relacionan las curvas</h2>
+  <figure class="card cartel"><div id="heroG"></div><figcaption>Curvas de costo por taza de café (los datos están en la tabla de abajo).</figcaption></figure>
   <ul>
     <li>El <strong>CFP</strong> siempre baja: el mismo costo fijo se reparte entre más unidades.</li>
     <li>El <strong>CVP</strong> y el <strong>CTP</strong> tienen forma de U. La distancia vertical entre ellos es el CFP, que se achica.</li>
     <li>El <strong>CMg corta al CVP y al CTP en sus puntos mínimos</strong>. Mientras el CMg está por debajo del CTP, lo jala hacia abajo; cuando lo supera, lo jala hacia arriba.</li>
     <li>El mínimo del CTP es la <strong>escala eficiente</strong> de la empresa.</li>
   </ul>
+  <h3 class="mira-h">Míralo en movimiento: por qué la curva tiene forma de U</h3>
+  <div data-historia="costos"></div>
   <div class="prob">
     <h4>Tabla de clase · Producción de café (en dólares)</h4>
     <div class="viz" data-fig='{"t":"costs","q":[1,2,3,4,5,6,7,8,9,10],"cv":[0.3,0.8,1.5,2.4,3.5,4.8,6.3,8,9.9,12],"cf":3}'></div>
@@ -261,6 +264,7 @@
 
 <script src="../recursos/js/mercado.js"></script>
 <script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/animar.js"></script>
 <script src="../recursos/js/base.js"></script>
 <script src="../recursos/js/figuras.js"></script>
 <script>
@@ -308,6 +312,7 @@
   ['lA', 'la', 'lb', 'lw', 'lr', 'lq'].forEach(i => $(i).addEventListener('input', lag)); lag();
 }
 </script>
+<script src="../recursos/js/escenas.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

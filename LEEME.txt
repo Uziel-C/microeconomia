@@ -35,6 +35,8 @@ recursos/ ......................... Archivos que usan todas las páginas
     js/base.js .................... Cabecera, menú, índice lateral y navegación
     fuentes/ ...................... Tipografías Sansita y Asap (con su licencia)
     js/mercado.js ................. Ilustraciones: puestos, caseras y productos
+    js/animar.js .................. Motor: escenas, historias y soluciones por pasos
+    js/escenas.js ................. Las escenas y las historias de cada tema
     js/graficos.js ................ Motor de gráficos (sin librerías externas)
     js/figuras.js ................. Gráficos listos para prácticas y exámenes
 

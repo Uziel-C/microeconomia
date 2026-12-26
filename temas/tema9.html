@@ -22,7 +22,7 @@
       <p>En un mercado con muchísimos vendedores de un producto idéntico, ninguna empresa puede elegir su precio: lo toma del mercado. Lo único que decide es cuánto producir, y la regla es producir hasta que el costo de la última unidad iguale al precio.</p>
       <p class="goal">Aprenderás a calcular la cantidad que maximiza el beneficio, el beneficio o la pérdida, el costo total promedio y el punto de cierre temporal, en forma gráfica y matemática.</p>
     </div>
-    <div class="fig"><div id="heroG"></div></div>
+    <div class="fig" data-escena="9"></div>
   </div>
 </section>
 <nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
@@ -62,6 +62,7 @@
 
 <section id="max">
   <h2>Maximización de beneficios</h2>
+  <figure class="card cartel"><div id="heroG"></div><figcaption>Beneficio máximo con P = 20 y CT = 100 + 2Q + 0,5Q².</figcaption></figure>
   <div class="eq">Beneficio = IT − CT &nbsp;&nbsp;&nbsp; se maximiza cuando &nbsp;&nbsp; <span class="box">CMg = IMg = P</span></div>
   <div class="grid2">
     <div class="card"><h3>Si IMg &gt; CMg</h3><p>La última unidad aporta más de lo que cuesta. La empresa <strong>aumenta</strong> su producción y con ello sus ingresos y beneficios.</p></div>
@@ -103,6 +104,8 @@
   </tbody></table></div>
   <div class="ok"><strong>Punto de cierre.</strong> Se encuentra en la intersección del CMg con el CVP, que es el <strong>mínimo del CVP</strong>. Para hallarlo: iguala CVP = CMg (o deriva el CVP e iguala a cero) y despeja Q; el precio de cierre es el CVP en ese Q. Cuándo usar cada método: en el <a href="#video">video</a>.</div>
   <figure><div id="gCierre"></div><figcaption>Ejemplo de Parkin: con P = $ 17 la empresa produce 7 suéteres, justo en el mínimo del CVP (punto de cierre). La zona sombreada es la pérdida, igual a su costo fijo.</figcaption></figure>
+  <h3 class="mira-h">Míralo en movimiento: la empresa y un precio que no controla</h3>
+  <div data-historia="competencia"></div>
 </section>
 
 <section id="video">
@@ -123,7 +126,7 @@
         <li><strong>CTP:</strong> CTP = 100/Q + 2 + 0,5Q = 100/18 + 2 + 9 = <strong>16,56</strong>.</li>
         <li><strong>Beneficio:</strong> CT = 100 + 2(18) + 0,5(18)² = 298; IT = 20 × 18 = 360; Beneficio = 360 − 298 = <span class="ans">62</span>.</li>
       </ol>
-      <p>Gráfico: es el de la portada de este tema. El rectángulo de beneficio mide (20 − 16,56) × 18 = 62.</p>
+      <p>Gráfico: es el de la sección «Maximización de beneficios». El rectángulo de beneficio mide (20 − 16,56) × 18 = 62.</p>
     </div></details>
   </div>
   <div class="prob">
@@ -201,6 +204,7 @@
 
 <script src="../recursos/js/mercado.js"></script>
 <script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/animar.js"></script>
 <script src="../recursos/js/base.js"></script>
 <script src="../recursos/js/figuras.js"></script>
 <script>
@@ -252,6 +256,7 @@
   ['xa', 'xb', 'xc', 'xf', 'xp'].forEach(i => $(i).addEventListener('input', sim)); sim();
 }
 </script>
+<script src="../recursos/js/escenas.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

@@ -22,7 +22,7 @@
       <p>Saber que la cantidad baja cuando sube el precio no basta: una empresa necesita saber <em>cuánto</em> baja. La elasticidad lo mide en porcentajes y dice si subir el precio aumentará o reducirá los ingresos.</p>
       <p class="goal">Aprenderás a calcular la elasticidad precio, ingreso y cruzada con el método del punto medio, a clasificar la demanda y a predecir qué pasa con el ingreso total.</p>
     </div>
-    <div class="fig"><div id="heroG"></div></div>
+    <div class="fig" data-escena="6"></div>
   </div>
 </section>
 <nav class="secnav" aria-label="Secciones del tema"><div class="wrap">
@@ -109,10 +109,13 @@
         <tr><td>Inelástica (|E<sub>p</sub>| &lt; 1)</td><td class="t">Bajar ↓ / Subir ↑</td><td class="t">Disminuye ↓ / Aumenta ↑</td></tr>
         <tr><td>Unitaria (|E<sub>p</sub>| = 1)</td><td class="t">Bajar o subir</td><td class="t">Se mantiene constante</td></tr>
       </tbody></table></div>
+  <figure class="card cartel"><div id="heroG"></div><figcaption>Demanda lineal de pizzas: elástica arriba, inelástica abajo y unitaria en el medio.</figcaption></figure>
     </div>
     <div><div id="gIT"></div><p style="font-size:14px;color:var(--mut)">Demanda lineal de pizzas (Parkin): en la mitad superior es elástica y en la inferior inelástica. El ingreso total es máximo (312,50) justo en el punto de elasticidad unitaria: P = 12,50 y Q = 25.</p></div>
   </div>
   <div class="note"><strong>Pregunta del sustitutorio.</strong> «Si disminuye el precio, se incrementa la cantidad vendida y el ingreso total disminuye; el enunciado hace referencia a…» → una <strong>demanda inelástica</strong>.</div>
+  <h3 class="mira-h">Míralo en movimiento: el rectángulo del ingreso</h3>
+  <div data-historia="ingreso"></div>
 </section>
 
 <section id="ingreso">
@@ -201,6 +204,7 @@
 
 <script src="../recursos/js/mercado.js"></script>
 <script src="../recursos/js/graficos.js"></script>
+<script src="../recursos/js/animar.js"></script>
 <script src="../recursos/js/base.js"></script>
 <script src="../recursos/js/figuras.js"></script>
 <script>
@@ -239,6 +243,7 @@
   ['et', 'e1', 'e2', 'q1', 'q2'].forEach(i => $(i).addEventListener('input', run)); run();
 }
 </script>
+<script src="../recursos/js/escenas.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

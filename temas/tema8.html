@@ -6,13 +6,11 @@
 <title>Tema 8 · Costos y minimización (Lagrange)</title>
 <meta name="claude:search" content="Tema de microeconomía sobre costos explícitos e implícitos, beneficio contable y económico, costos fijos, variables, totales, promedio y marginal, decisión de aceptar pedidos y minimización de costos con el método de Lagrange, con calculadoras de tablas de costos y de combinación óptima de factores.">
 <meta name="description" content="Tema de microeconomía sobre costos explícitos e implícitos, beneficio contable y económico, costos fijos, variables, totales, promedio y marginal, decisión de aceptar pedidos y minimización de costos con el método de Lagrange, con calculadoras de tablas de costos y de combinación óptima de factores.">
-<meta name="theme-color" content="#0b5d63">
+<meta name="theme-color" content="#1747c9">
 <link rel="icon" href="../recursos/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="../recursos/img/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="../recursos/img/icono-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="preload" href="../recursos/fuentes/sansita-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../recursos/css/estilo.css">
 </head>
 <body>
@@ -41,7 +39,7 @@
   <div class="eq left">Costo contable = costos explícitos<br>Costo económico = costos explícitos + costos implícitos<br>Beneficio contable = ingresos − costo contable<br>Beneficio económico = ingresos − costo económico</div>
   <div class="prob">
     <h4>Caso de clase · El negocio de catering de Daniel</h4>
-    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,4],"y":[0,560000],"xl":" ","yl":"Soles","h":250,"ml":66,"xt":[],"areas":[{"pts":[[0.3,0],[0.3,500000],[1.1,500000],[1.1,0]],"c":"var(--teal)","op":0.5,"lab":"Ingresos 500 000","lx":0.7,"ly":520000},{"pts":[[1.5,0],[1.5,275000],[2.3,275000],[2.3,0]],"c":"var(--blue)","op":0.5,"lab":"Contable 275 000","lx":1.9,"ly":295000},{"pts":[[2.7,0],[2.7,450000],[3.5,450000],[3.5,0]],"c":"var(--red)","op":0.5,"lab":"Económico 450 000","lx":3.1,"ly":470000}]},"cap":"Beneficio contable 225 000; beneficio económico 50 000."}'></div>
+    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,4],"y":[0,560000],"xl":" ","yl":"Soles","h":250,"ml":66,"xt":[],"areas":[{"pts":[[0.3,0],[0.3,500000],[1.1,500000],[1.1,0]],"c":"var(--pri)","op":0.5,"lab":"Ingresos 500 000","lx":0.7,"ly":520000},{"pts":[[1.5,0],[1.5,275000],[2.3,275000],[2.3,0]],"c":"var(--blue)","op":0.5,"lab":"Contable 275 000","lx":1.9,"ly":295000},{"pts":[[2.7,0],[2.7,450000],[3.5,450000],[3.5,0]],"c":"var(--red)","op":0.5,"lab":"Económico 450 000","lx":3.1,"ly":470000}]},"cap":"Beneficio contable 225 000; beneficio económico 50 000."}'></div>
     <p>Ingresos: 500 000; suministros: 150 000; electricidad y agua: 15 000; salarios de empleados: 50 000; salario de Daniel: 60 000. Podría cerrar y alquilar su local por 100 000 al año. Tiene ofertas de trabajo de otra empresa de catering (45 000) y de un restaurante de lujo (75 000), y solo puede tener un trabajo a la vez. a) Costo contable. b) Costo económico. c) Beneficio contable y económico.</p>
     <details class="sol"><summary>Ver solución paso a paso</summary><div>
       <ol class="steps">
@@ -261,12 +259,13 @@
 </section>
 </main>
 
+<script src="../recursos/js/mercado.js"></script>
 <script src="../recursos/js/graficos.js"></script>
 <script src="../recursos/js/base.js"></script>
 <script src="../recursos/js/figuras.js"></script>
 <script>
 {
-  const T = 'var(--teal)', R = 'var(--red)', B = 'var(--blue)', O = 'var(--ochre)', f = Graf.fmt;
+  const T = 'var(--morado)', R = 'var(--red)', B = 'var(--blue)', O = 'var(--ochre)', f = Graf.fmt;
   const cv = [0, 0.3, 0.8, 1.5, 2.4, 3.5, 4.8, 6.3, 8, 9.9, 12], CF = 3;
   const g2 = Graf.fmt2;
   document.getElementById('cafe').innerHTML = cv.map((v, q) => `<tr${q === 5 || q === 6 ? ' class="mark"' : ''}><td>${q}</td><td>${g2(CF)}</td><td>${g2(v)}</td><td>${g2(CF + v)}</td><td>${q ? g2(v - cv[q - 1]) : '–'}</td><td>${q ? g2(CF / q) : '–'}</td><td>${q ? g2(v / q) : '–'}</td><td>${q ? g2((CF + v) / q) : '–'}</td></tr>`).join('');

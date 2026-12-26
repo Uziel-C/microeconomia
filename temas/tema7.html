@@ -6,13 +6,11 @@
 <title>Tema 7 · Producción y productividad</title>
 <meta name="claude:search" content="Tema de microeconomía sobre la función de producción, corto y largo plazo, etapas de la producción, eficiencia técnica y económica, producto total, medio y marginal, rendimientos y valor del producto marginal, con una calculadora de tablas de producción.">
 <meta name="description" content="Tema de microeconomía sobre la función de producción, corto y largo plazo, etapas de la producción, eficiencia técnica y económica, producto total, medio y marginal, rendimientos y valor del producto marginal, con una calculadora de tablas de producción.">
-<meta name="theme-color" content="#0b5d63">
+<meta name="theme-color" content="#1747c9">
 <link rel="icon" href="../recursos/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="../recursos/img/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="../recursos/img/icono-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="preload" href="../recursos/fuentes/sansita-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../recursos/css/estilo.css">
 </head>
 <body>
@@ -146,7 +144,7 @@
   <p>Conviene contratar un trabajador más mientras lo que aporta en soles (VPMg) sea <strong>mayor o igual</strong> que lo que cuesta (salario). Se deja de contratar cuando el VPMg cae por debajo del salario.</p>
   <div class="prob">
     <h4>Caso de clase · Cajas a $ 10 cada una, salario $ 500</h4>
-    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,5.5],"y":[0,1100],"xl":"Trabajadores","yl":"$","h":250,"ml":56,"lines":[{"pts":[[1,1000],[2,800],[3,600],[4,400],[5,200]],"c":"var(--teal)","dots":true,"lab":"VPMg"}],"hl":[{"y":500,"c":"var(--red)","lab":"Salario 500"}],"vl":[{"x":3,"c":"var(--ok)","dash":true,"lab":"contratar 3"}]},"cap":"Se contrata mientras el VPMg está por encima del salario."}'></div>
+    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,5.5],"y":[0,1100],"xl":"Trabajadores","yl":"$","h":250,"ml":56,"lines":[{"pts":[[1,1000],[2,800],[3,600],[4,400],[5,200]],"c":"var(--pri)","dots":true,"lab":"VPMg"}],"hl":[{"y":500,"c":"var(--red)","lab":"Salario 500"}],"vl":[{"x":3,"c":"var(--ok)","dash":true,"lab":"contratar 3"}]},"cap":"Se contrata mientras el VPMg está por encima del salario."}'></div>
     <div class="tw"><table class="small"><thead><tr><th>Trabajadores</th><th>Producción</th><th>PMg</th><th>VPMg = P × PMg</th><th>Salario</th><th class="t">¿Contratar?</th></tr></thead><tbody>
       <tr><td>1</td><td>100</td><td>100</td><td>1 000</td><td>500</td><td class="t">Sí</td></tr>
       <tr><td>2</td><td>180</td><td>80</td><td>800</td><td>500</td><td class="t">Sí</td></tr>
@@ -200,17 +198,18 @@
 </section>
 </main>
 
+<script src="../recursos/js/mercado.js"></script>
 <script src="../recursos/js/graficos.js"></script>
 <script src="../recursos/js/base.js"></script>
 <script src="../recursos/js/figuras.js"></script>
 <script>
 {
-  const T = 'var(--teal)', R = 'var(--red)', B = 'var(--blue)';
+  const T = 'var(--morado)', R = 'var(--red)', B = 'var(--blue)';
   Graf.plot('heroG', { x: [0, 48], y: [0, 36000], xl: 'L', yl: 'PT', ml: 60, alt: 'Producto total PT = 60L² − L³ con las tres etapas de la producción',
-    areas: [{ pts: [[30, 0], [30, 36000], [40, 36000], [40, 0]], c: T, op: .14, lab: 'Etapa II', lx: 35, ly: 34000, tc: 'var(--teal)' }],
+    areas: [{ pts: [[30, 0], [30, 36000], [40, 36000], [40, 0]], c: T, op: .14, lab: 'Etapa II', lx: 35, ly: 2500, tc: 'var(--pri)' }],
     fn: [{ f: L => 60 * L * L - L ** 3, c: T, from: 0, to: 46, lab: 'PT' }],
     pts: [{ x: 30, y: 27000, lab: 'Óptimo técnico (L = 30)', anchor: 'end', dx: -8 }, { x: 40, y: 32000, lab: 'Máximo (L = 40)', anchor: 'end', dx: -8, dy: -10 }],
-    texts: [{ x: 15, y: 34000, t: 'Etapa I', b: true }, { x: 44.5, y: 34000, t: 'Etapa III', b: true }] });
+    texts: [{ x: 23, y: 2500, t: 'Etapa I', b: true }, { x: 44.5, y: 2500, t: 'Etapa III', b: true }] });
   const pk = [0, 10, 30, 60, 80, 95, 108, 112, 112, 108, 100];
   Graf.plot('gK10', { x: [0, 10.5], y: [0, 32], xl: 'L', yl: 'Producción por trabajador', h: 260,
     lines: [{ pts: pk.slice(1).map((v, i) => [i + 1, v / (i + 1)]), c: T, dots: true, lab: 'PMe' }, { pts: pk.slice(1).map((v, i) => [i + 1, v - pk[i]]), c: R, dots: true, lab: 'PMg', lpos: 'end' }],

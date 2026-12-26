@@ -2,7 +2,7 @@
    <div class="viz" data-fig='{"t":"eq","d":[200,10],"s":[20,5]}'></div>
    y este archivo dibuja el gráfico. Requiere graficos.js. */
 (function () {
-  const T = 'var(--teal)', R = 'var(--red)', B = 'var(--blue)', O = 'var(--ochre)', M = 'var(--mut)', G = 'var(--ok)';
+  const T = 'var(--morado)', R = 'var(--red)', B = 'var(--blue)', O = 'var(--ochre)', M = 'var(--mut)', G = 'var(--ok)';
   const f = Graf.fmt;
   const sub = (el, n) => { el.innerHTML = Array.from({ length: n }, () => '<div></div>').join(''); return [...el.children]; };
   const cap = (el, t) => { if (t) el.insertAdjacentHTML('beforeend', `<div class="vcap">${t}</div>`); };

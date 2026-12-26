@@ -6,13 +6,11 @@
 <title>Tema 6 · Elasticidad de la demanda</title>
 <meta name="claude:search" content="Tema de microeconomía sobre la elasticidad precio, ingreso y cruzada de la demanda con el método del punto medio, la relación con el ingreso total y casos resueltos, más una calculadora de elasticidad que muestra cada paso.">
 <meta name="description" content="Tema de microeconomía sobre la elasticidad precio, ingreso y cruzada de la demanda con el método del punto medio, la relación con el ingreso total y casos resueltos, más una calculadora de elasticidad que muestra cada paso.">
-<meta name="theme-color" content="#0b5d63">
+<meta name="theme-color" content="#1747c9">
 <link rel="icon" href="../recursos/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="../recursos/img/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="../recursos/img/icono-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="preload" href="../recursos/fuentes/sansita-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../recursos/css/estilo.css">
 </head>
 <body>
@@ -142,7 +140,7 @@
   </div>
   <div class="prob">
     <h4>Caso 2 · Licencias de software de auditoría</h4>
-    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,15000],"y":[0,10],"xl":"Ingreso","yl":"Licencias","h":230,"ml":56,"lines":[{"pts":[[10000,5],[13000,8]],"c":"var(--teal)","dots":true,"lab":"Ei = 1,77"}],"pts":[{"x":10000,"y":5,"lab":"(10 000; 5)","guide":true,"anchor":"end","dx":-8},{"x":13000,"y":8,"lab":"(13 000; 8)","guide":true,"anchor":"end","dx":-8}]}}'></div>
+    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,15000],"y":[0,10],"xl":"Ingreso","yl":"Licencias","h":230,"ml":56,"lines":[{"pts":[[10000,5],[13000,8]],"c":"var(--pri)","dots":true,"lab":"Ei = 1,77"}],"pts":[{"x":10000,"y":5,"lab":"(10 000; 5)","guide":true,"anchor":"end","dx":-8},{"x":13000,"y":8,"lab":"(13 000; 8)","guide":true,"anchor":"end","dx":-8}]}}'></div>
     <p>Con un ingreso de 10 000 el área de finanzas mantiene 5 licencias. Al subir su ingreso a 13 000, contrata 8. Calcular la elasticidad ingreso.</p>
     <details class="sol"><summary>Ver solución</summary><div>
       <div class="eq left">E<sub>I</sub> = <span class="f"><span>8 − 5</span><span>13 000 − 10 000</span></span> · <span class="f"><span>10 000 + 13 000</span><span>5 + 8</span></span> = <span class="f"><span>3</span><span>3 000</span></span> · <span class="f"><span>23 000</span><span>13</span></span> = 1,77</div>
@@ -162,7 +160,7 @@
   </div>
   <div class="prob">
     <h4>Caso · Café (Y) y té (X)</h4>
-    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,70],"y":[0,60],"xl":"Precio del café","yl":"Cantidad de té","h":230,"lines":[{"pts":[[40,40],[60,50]],"c":"var(--teal)","dots":true,"lab":"sustitutos"}],"pts":[{"x":40,"y":40,"lab":"antes","guide":true},{"x":60,"y":50,"lab":"después","guide":true}]},"cap":"Sube el precio del café y aumenta el consumo de té: pendiente positiva."}'></div>
+    <div class="viz" data-fig='{"t":"raw","o":{"x":[0,70],"y":[0,60],"xl":"Precio del café","yl":"Cantidad de té","h":230,"lines":[{"pts":[[40,40],[60,50]],"c":"var(--pri)","dots":true,"lab":"sustitutos"}],"pts":[{"x":40,"y":40,"lab":"antes","guide":true},{"x":60,"y":50,"lab":"después","guide":true}]},"cap":"Sube el precio del café y aumenta el consumo de té: pendiente positiva."}'></div>
     <div class="tw"><table class="small"><thead><tr><th>Bien</th><th>Precio antes (cent./taza)</th><th>Cantidad antes</th><th>Precio después</th><th>Cantidad después</th></tr></thead><tbody>
       <tr><td>Café (Y)</td><td>40</td><td>50</td><td>60</td><td>30</td></tr>
       <tr><td>Té (X)</td><td>20</td><td>40</td><td>20</td><td>50</td></tr>
@@ -201,12 +199,13 @@
 </section>
 </main>
 
+<script src="../recursos/js/mercado.js"></script>
 <script src="../recursos/js/graficos.js"></script>
 <script src="../recursos/js/base.js"></script>
 <script src="../recursos/js/figuras.js"></script>
 <script>
 {
-  const T = 'var(--teal)', R = 'var(--red)', B = 'var(--blue)';
+  const T = 'var(--morado)', R = 'var(--red)', B = 'var(--blue)';
   Graf.plot('heroG', { x: [0, 52], y: [0, 27], xl: 'Pizzas por hora', yl: 'Precio', alt: 'Demanda lineal: elástica en la parte alta, unitaria en el medio e inelástica abajo',
     fn: [{ f: q => 25 - 0.5 * q, c: R, from: 0, to: 25, w: 4 }, { f: q => 25 - 0.5 * q, c: B, from: 25, to: 50, w: 4 }],
     pts: [{ x: 25, y: 12.5, lab: 'Unitaria (25; 12,50)', guide: true }],

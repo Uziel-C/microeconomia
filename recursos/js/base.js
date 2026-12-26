@@ -1,7 +1,7 @@
 /* Cabecera, menú, navegación entre temas y pie de página, comunes a todo el sitio. */
 (function () {
   const P = [
-    { f: 'index.html', t: 'Inicio', s: 'Mapa del curso' },
+    { f: 'index.html', t: 'Inicio', s: 'Los diez puestos' },
     { f: 'temas/tema1.html', n: 1, t: 'Introducción a la microeconomía', s: 'Semana 1' },
     { f: 'temas/tema2.html', n: 2, t: 'Modelos, oferta, demanda y equilibrio', s: 'Semana 2' },
     { f: 'temas/tema3.html', n: 3, t: 'FPP, costo de oportunidad y costo marginal', s: 'Semana 3' },
@@ -27,10 +27,18 @@
   const here = P[i].f;
   const cur = f => (f === here ? ' aria-current="page"' : '');
 
+  // Cada página usa los colores de su puesto
+  const ID = p => p.n || (p.f.match(/secciones\/(\w+)/) || [])[1] || null;
+  const yo = ID(P[i]);
+  if (yo) { const k = Mercado.color(yo), z = document.documentElement.style; z.setProperty('--fondo', k.fondo); z.setProperty('--toldo', k.toldo); }
+  const fig = document.querySelector('.hero .fig');
+  if (yo && fig) { const st = document.createElement('div'); st.className = 'stall'; fig.replaceWith(st); st.innerHTML = Mercado.puesto(yo, 560); st.append(fig); }
+  document.querySelectorAll('.lab').forEach(x => x.insertAdjacentHTML('afterbegin', '<span class="toldo" aria-hidden="true"></span>'));
+
   const top = document.createElement('header');
   top.className = 'top';
   top.innerHTML = `<div class="wrap">
-    <a class="brand" href="${L('index.html')}"><b>Micro</b>economía<span class="bsub"> · guía del curso</span></a>
+    <a class="brand" href="${L('index.html')}"><svg viewBox="0 0 40 34" aria-hidden="true"><path d="M5 14H35V32H5Z" fill="#ffd22e"/><path d="M8 2H32L38 14H2Z" fill="#e5341d"/><path d="M16 2H24L26 14H14Z" fill="#fff"/><path d="M2 14a6 5 0 0 0 12 0a6 5 0 0 0 12 0a6 5 0 0 0 12 0Z" fill="#b3200f"/><path d="M14 14a6 5 0 0 0 12 0Z" fill="#dfe5f2"/></svg><span><b>Micro</b>economía</span></a>
     <nav class="toplinks" aria-label="Accesos rápidos">
       <a href="${L('secciones/practicas.html')}"${cur('secciones/practicas.html')}>Prácticas</a>
       <a href="${L('secciones/examenes.html')}"${cur('secciones/examenes.html')}>Exámenes</a>
@@ -46,9 +54,9 @@
   dr.className = 'drawer';
   dr.id = 'drawer';
   dr.innerHTML = `<div class="shade" data-close></div><nav aria-label="Todos los temas">
-    <button class="close-btn" data-close aria-label="Cerrar menú">×</button>
+    <span class="toldo" aria-hidden="true"></span><button class="close-btn" data-close aria-label="Cerrar menú">×</button>
     <h2>Contenido del curso</h2>
-    <ol>${P.map(p => `<li><a href="${L(p.f)}"${cur(p.f)}><span>${p.n ? 'Tema ' + p.n : '·'}</span><div>${p.t}<small>${p.s}</small></div></a></li>`).join('')}</ol>
+    <ol>${P.map(p => `<li><a href="${L(p.f)}"${cur(p.f)}><span class="mini">${Mercado.puesto(ID(p) || 1)}</span><div>${p.n ? p.n + '. ' : ''}${p.t}<small>${p.s}</small></div></a></li>`).join('')}</ol>
   </nav>`;
   document.body.append(dr);
   const btn = document.getElementById('menuBtn');
@@ -102,8 +110,8 @@
     const prev = P[i - 1], next = P[i + 1];
     const pg = document.createElement('div');
     pg.innerHTML = `<nav class="pager" aria-label="Anterior y siguiente">
-      ${prev ? `<a href="${L(prev.f)}"><small>← Anterior</small>${prev.t}</a>` : '<span></span>'}
-      ${next ? `<a class="nx" href="${L(next.f)}"><small>Siguiente →</small>${next.t}</a>` : ''}
+      ${prev ? `<a href="${L(prev.f)}">${Mercado.puesto(ID(prev) || 1)}<span><small>← Anterior</small>${prev.t}</span></a>` : '<span></span>'}
+      ${next ? `<a class="nx" href="${L(next.f)}">${Mercado.puesto(ID(next) || 1)}<span><small>Siguiente →</small>${next.t}</span></a>` : ''}
     </nav>`;
     (main.querySelector('.mcontent') || main).append(pg);
   }
@@ -138,7 +146,7 @@
   spy();
   const ft = document.createElement('footer');
   ft.className = 'foot';
-  ft.innerHTML = `<div class="wrap">Guía de estudio elaborada a partir de las sesiones, prácticas dirigidas y evaluaciones del curso de Microeconomía, semestre 2026-II (Facultad de Ciencias Contables). Bibliografía del curso: Parkin (2020), Pindyck y Rubinfeld (2018), Mankiw (2004, 2011), Samuelson y Nordhaus (2010). · <a href="${L('secciones/descargas.html')}">Descargar material</a> · <a href="${L('index.html')}">Volver al inicio</a></div>`;
+  ft.innerHTML = `${Mercado.fila()}<div><div class="wrap"><p>Guía de estudio elaborada a partir de las sesiones, prácticas dirigidas y evaluaciones del curso de Microeconomía, semestre 2026-II (Facultad de Ciencias Contables). Bibliografía del curso: Parkin (2020), Pindyck y Rubinfeld (2018), Mankiw (2004, 2011), Samuelson y Nordhaus (2010).</p><a href="${L('secciones/descargas.html')}">Descargar material</a> · <a href="${L('index.html')}">Volver al inicio</a></div></div>`;
   document.body.append(ft);
 
   // Los gráficos cambian la altura al dibujarse: volver a ubicar el ancla del enlace

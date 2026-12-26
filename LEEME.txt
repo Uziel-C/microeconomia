@@ -2,14 +2,13 @@ MICROECONOMÍA · GUÍA COMPLETA DEL CURSO (2026-II)
 ==================================================
 
 Para abrir el sitio: doble clic en index.html.
-No necesita internet ni servidor (solo la tipografía se descarga de internet;
-sin conexión se usa una tipografía del sistema).
+No necesita internet ni servidor: las tipografías vienen incluidas.
 
 
 ORGANIZACIÓN DE LA CARPETA
 --------------------------
 
-index.html ........................ Portada: mapa del curso y calendario
+index.html ........................ Portada: los diez puestos y el calendario
 
 temas/ ............................ Los 10 temas del curso
     tema1.html .................... Introducción a la microeconomía (semana 1)
@@ -34,6 +33,8 @@ recursos/ ......................... Archivos que usan todas las páginas
     css/estilo.css ................ Diseño del sitio
     img/ .......................... Escudo de la UNMSM (icono de la pestaña)
     js/base.js .................... Cabecera, menú, índice lateral y navegación
+    fuentes/ ...................... Tipografías Sansita y Asap (con su licencia)
+    js/mercado.js ................. Ilustraciones: puestos, caseras y productos
     js/graficos.js ................ Motor de gráficos (sin librerías externas)
     js/figuras.js ................. Gráficos listos para prácticas y exámenes
 

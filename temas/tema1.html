@@ -6,13 +6,11 @@
 <title>Tema 1 · Introducción a la microeconomía</title>
 <meta name="claude:search" content="Primer tema de una guía de microeconomía: definición, escasez, elementos (familias, empresas, gobierno, mercados) y flujo circular de la economía, con casos resueltos y un ejercicio interactivo para clasificar transacciones.">
 <meta name="description" content="Primer tema de una guía de microeconomía: definición, escasez, elementos (familias, empresas, gobierno, mercados) y flujo circular de la economía, con casos resueltos y un ejercicio interactivo para clasificar transacciones.">
-<meta name="theme-color" content="#0b5d63">
+<meta name="theme-color" content="#1747c9">
 <link rel="icon" href="../recursos/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="../recursos/img/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="../recursos/img/icono-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="preload" href="../recursos/fuentes/sansita-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../recursos/css/estilo.css">
 </head>
 <body>
@@ -27,40 +25,40 @@
     <div class="fig">
       <svg viewBox="0 0 560 380" role="img" aria-label="Flujo circular: familias y empresas conectadas por el mercado de bienes y el mercado de factores, con el gobierno al centro">
         <defs>
-          <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#c2410c"/></marker>
-          <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#0b5d63"/></marker>
+          <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#e5341d"/></marker>
+          <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#1747c9"/></marker>
         </defs>
-        <g font-family="Inter,Arial" font-size="13" fill="currentColor">
-          <rect x="190" y="14" width="180" height="52" rx="10" fill="#e3eeee" stroke="#0b5d63"/>
-          <text x="280" y="37" text-anchor="middle" font-weight="700" fill="#0b5d63">Mercado de bienes</text>
-          <text x="280" y="55" text-anchor="middle" fill="#0b5d63">y servicios</text>
-          <rect x="190" y="314" width="180" height="52" rx="10" fill="#e3eeee" stroke="#0b5d63"/>
-          <text x="280" y="337" text-anchor="middle" font-weight="700" fill="#0b5d63">Mercado de factores</text>
-          <text x="280" y="355" text-anchor="middle" fill="#0b5d63">de producción</text>
-          <rect x="14" y="160" width="130" height="60" rx="10" fill="#0b5d63"/>
+        <g font-family="Asap,Arial,sans-serif" font-size="13" fill="currentColor">
+          <rect x="190" y="14" width="180" height="52" rx="10" fill="#dfe8ff" stroke="#1747c9"/>
+          <text x="280" y="37" text-anchor="middle" font-weight="700" fill="#1747c9">Mercado de bienes</text>
+          <text x="280" y="55" text-anchor="middle" fill="#1747c9">y servicios</text>
+          <rect x="190" y="314" width="180" height="52" rx="10" fill="#dfe8ff" stroke="#1747c9"/>
+          <text x="280" y="337" text-anchor="middle" font-weight="700" fill="#1747c9">Mercado de factores</text>
+          <text x="280" y="355" text-anchor="middle" fill="#1747c9">de producción</text>
+          <rect x="14" y="160" width="130" height="60" rx="10" fill="#1747c9"/>
           <text x="79" y="196" text-anchor="middle" font-weight="700" fill="#fff" font-size="16">Empresas</text>
-          <rect x="416" y="160" width="130" height="60" rx="10" fill="#0b5d63"/>
+          <rect x="416" y="160" width="130" height="60" rx="10" fill="#1747c9"/>
           <text x="481" y="196" text-anchor="middle" font-weight="700" fill="#fff" font-size="16">Familias</text>
-          <rect x="220" y="166" width="120" height="48" rx="10" fill="#fff4e5" stroke="#8a4b00"/>
-          <text x="280" y="195" text-anchor="middle" font-weight="700" fill="#8a4b00">Gobierno</text>
-          <path d="M60,160 C60,80 120,40 188,40" fill="none" stroke="#c2410c" stroke-width="2.5" marker-end="url(#ar)"/>
-          <text x="40" y="92" fill="#c2410c">venden bienes</text>
-          <path d="M372,40 C440,40 500,80 500,158" fill="none" stroke="#c2410c" stroke-width="2.5" marker-end="url(#ar)"/>
-          <text x="430" y="92" fill="#c2410c">compran</text>
-          <path d="M470,160 C470,100 430,66 374,58" fill="none" stroke="#0b5d63" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ag)"/>
-          <text x="388" y="128" fill="#0b5d63">gasto S/</text>
-          <path d="M500,222 C500,300 440,340 374,340" fill="none" stroke="#c2410c" stroke-width="2.5" marker-end="url(#ar)"/>
-          <text x="420" y="300" fill="#c2410c">venden trabajo,</text>
-          <text x="420" y="316" fill="#c2410c">tierra, capital</text>
-          <path d="M188,340 C120,340 60,300 60,222" fill="none" stroke="#c2410c" stroke-width="2.5" marker-end="url(#ar)"/>
-          <text x="20" y="300" fill="#c2410c">contratan factores</text>
-          <path d="M100,222 C110,280 150,316 188,326" fill="none" stroke="#0b5d63" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ag)"/>
-          <text x="118" y="268" fill="#0b5d63">salarios,</text>
-          <text x="118" y="283" fill="#0b5d63">alquileres</text>
-          <path d="M146,184 L216,184" stroke="#8a4b00" stroke-width="2" marker-end="url(#ar)"/>
-          <text x="150" y="176" fill="#8a4b00">impuestos</text>
-          <path d="M342,196 L412,196" stroke="#8a4b00" stroke-width="2" marker-end="url(#ar)"/>
-          <text x="300" y="236" fill="#8a4b00">bonos, becas</text>
+          <rect x="220" y="166" width="120" height="48" rx="10" fill="#ffe9a8" stroke="#7a4b00"/>
+          <text x="280" y="195" text-anchor="middle" font-weight="700" fill="#7a4b00">Gobierno</text>
+          <path d="M60,160 C60,80 120,40 188,40" fill="none" stroke="#e5341d" stroke-width="2.5" marker-end="url(#ar)"/>
+          <text x="40" y="92" fill="#e5341d">venden bienes</text>
+          <path d="M372,40 C440,40 500,80 500,158" fill="none" stroke="#e5341d" stroke-width="2.5" marker-end="url(#ar)"/>
+          <text x="430" y="92" fill="#e5341d">compran</text>
+          <path d="M470,160 C470,100 430,66 374,58" fill="none" stroke="#1747c9" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+          <text x="388" y="128" fill="#1747c9">gasto S/</text>
+          <path d="M500,222 C500,300 440,340 374,340" fill="none" stroke="#e5341d" stroke-width="2.5" marker-end="url(#ar)"/>
+          <text x="420" y="300" fill="#e5341d">venden trabajo,</text>
+          <text x="420" y="316" fill="#e5341d">tierra, capital</text>
+          <path d="M188,340 C120,340 60,300 60,222" fill="none" stroke="#e5341d" stroke-width="2.5" marker-end="url(#ar)"/>
+          <text x="20" y="300" fill="#e5341d">contratan factores</text>
+          <path d="M100,222 C110,280 150,316 188,326" fill="none" stroke="#1747c9" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+          <text x="118" y="268" fill="#1747c9">salarios,</text>
+          <text x="118" y="283" fill="#1747c9">alquileres</text>
+          <path d="M146,184 L216,184" stroke="#7a4b00" stroke-width="2" marker-end="url(#ar)"/>
+          <text x="150" y="176" fill="#7a4b00">impuestos</text>
+          <path d="M342,196 L412,196" stroke="#7a4b00" stroke-width="2" marker-end="url(#ar)"/>
+          <text x="300" y="236" fill="#7a4b00">bonos, becas</text>
         </g>
       </svg>
     </div>
@@ -251,6 +249,7 @@
 </section>
 </main>
 
+<script src="../recursos/js/mercado.js"></script>
 <script src="../recursos/js/graficos.js"></script>
 <script src="../recursos/js/base.js"></script>
 <script>
